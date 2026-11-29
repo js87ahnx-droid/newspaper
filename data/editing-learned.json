@@ -1,20 +1,20 @@
 {
   "v": 1,
-  "week": "2026-W48",
-  "edition": "2026-11-23",
-  "applied": "2026-11-22T20:34:36+00:00",
+  "week": "2026-W49",
+  "edition": "2026-11-30",
+  "applied": "2026-11-29T20:34:40+00:00",
   "reviews": 24,
   "weights": {
-    "attention": 0.36,
-    "importance": 0.29,
-    "headline": 0.264,
-    "continuity": 0.104
+    "attention": 0.365,
+    "importance": 0.285,
+    "headline": 0.271,
+    "continuity": 0.106
   },
   "topic_importance": {
-    "economy": 0.8,
-    "semis_ai": 1.0,
+    "economy": 0.7,
+    "semis_ai": 1.1,
     "politics": 1.0,
-    "international": 0.754,
+    "international": 0.681,
     "industry": 0.7,
     "society": 0.6,
     "entertainment_sports": 0.2,
@@ -27,52 +27,52 @@
       "kind": "weight",
       "key": "attention",
       "label": "주목도",
-      "from": 0.355,
-      "to": 0.36
+      "from": 0.36,
+      "to": 0.365
     },
     {
       "kind": "weight",
       "key": "importance",
       "label": "중요도",
-      "from": 0.295,
-      "to": 0.29
+      "from": 0.29,
+      "to": 0.285
     },
     {
       "kind": "weight",
       "key": "headline",
       "label": "머리기사",
-      "from": 0.257,
-      "to": 0.264
+      "from": 0.264,
+      "to": 0.271
     },
     {
       "kind": "weight",
       "key": "continuity",
       "label": "연속성",
-      "from": 0.102,
-      "to": 0.104
+      "from": 0.104,
+      "to": 0.106
     },
     {
       "kind": "topic",
       "key": "economy",
       "label": "경제·증시",
-      "from": 0.9,
-      "to": 0.8,
+      "from": 0.8,
+      "to": 0.7,
       "reviews": 5
     },
     {
       "kind": "topic",
       "key": "semis_ai",
       "label": "반도체·AI",
-      "from": 0.9,
-      "to": 1.0,
+      "from": 1.0,
+      "to": 1.1,
       "reviews": 3
     },
     {
       "kind": "topic",
       "key": "international",
       "label": "국제",
-      "from": 0.827,
-      "to": 0.754,
+      "from": 0.754,
+      "to": 0.681,
       "reviews": 15
     }
   ],
@@ -191,6 +191,65 @@
           "label": "국제",
           "from": 0.827,
           "to": 0.754,
+          "reviews": 15
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "edition": "2026-11-30",
+      "reviews": 24,
+      "changes": [
+        {
+          "kind": "weight",
+          "key": "attention",
+          "label": "주목도",
+          "from": 0.36,
+          "to": 0.365
+        },
+        {
+          "kind": "weight",
+          "key": "importance",
+          "label": "중요도",
+          "from": 0.29,
+          "to": 0.285
+        },
+        {
+          "kind": "weight",
+          "key": "headline",
+          "label": "머리기사",
+          "from": 0.264,
+          "to": 0.271
+        },
+        {
+          "kind": "weight",
+          "key": "continuity",
+          "label": "연속성",
+          "from": 0.104,
+          "to": 0.106
+        },
+        {
+          "kind": "topic",
+          "key": "economy",
+          "label": "경제·증시",
+          "from": 0.8,
+          "to": 0.7,
+          "reviews": 5
+        },
+        {
+          "kind": "topic",
+          "key": "semis_ai",
+          "label": "반도체·AI",
+          "from": 1.0,
+          "to": 1.1,
+          "reviews": 3
+        },
+        {
+          "kind": "topic",
+          "key": "international",
+          "label": "국제",
+          "from": 0.754,
+          "to": 0.681,
           "reviews": 15
         }
       ]
