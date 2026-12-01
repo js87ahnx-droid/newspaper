@@ -1,12 +1,12 @@
 {
  "date": "2026-12-02",
  "state": "running",
- "step": 4,
+ "step": 5,
  "steps": 7,
- "label": "AI 요약·분석",
+ "label": "지면 만들기",
  "message": "",
  "started": "2026-12-01T21:34:42Z",
- "updated": "2026-12-01T21:39:31Z",
+ "updated": "2026-12-01T21:58:36Z",
  "run": "https://github.com/js87ahnx-droid/newspaper/actions/runs/46750169216",
  "recent": [
   {
