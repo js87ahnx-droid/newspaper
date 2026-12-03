@@ -1,19 +1,14 @@
 {
  "date": "2026-12-04",
- "state": "running",
- "step": 5,
+ "state": "done",
+ "step": 7,
  "steps": 7,
- "label": "지면 만들기",
+ "label": "올리기",
  "message": "",
  "started": "2026-12-03T21:34:34Z",
- "updated": "2026-12-03T21:58:13Z",
+ "updated": "2026-12-03T21:58:27Z",
  "run": "https://github.com/js87ahnx-droid/newspaper/actions/runs/47207884227",
  "recent": [
-  {
-   "date": "2026-11-27",
-   "started": "2026-11-26T20:34:45Z",
-   "finished": "2026-11-26T20:41:35Z"
-  },
   {
    "date": "2026-11-28",
    "started": "2026-11-27T21:34:38Z",
@@ -43,6 +38,11 @@
    "date": "2026-12-03",
    "started": "2026-12-02T21:34:43Z",
    "finished": "2026-12-02T22:00:02Z"
+  },
+  {
+   "date": "2026-12-04",
+   "started": "2026-12-03T21:34:34Z",
+   "finished": "2026-12-03T21:58:27Z"
   }
  ]
 }
