@@ -1,13 +1,13 @@
 {
- "date": "2026-12-08",
- "state": "done",
- "step": 7,
+ "date": "2026-12-09",
+ "state": "running",
+ "step": 1,
  "steps": 7,
- "label": "올리기",
+ "label": "시작",
  "message": "",
- "started": "2026-12-07T21:34:36Z",
- "updated": "2026-12-07T22:00:05Z",
- "run": "https://github.com/js87ahnx-droid/newspaper/actions/runs/47924233668",
+ "started": "2026-12-08T21:34:34Z",
+ "updated": "2026-12-08T21:34:34Z",
+ "run": "https://github.com/js87ahnx-droid/newspaper/actions/runs/48166539591",
  "recent": [
   {
    "date": "2026-12-02",
