@@ -253,3 +253,13 @@ def test_after_hours_report_does_not_push_out_close():
     kept, _ = apply(scored, arts, kst("2026-12-09 05:30"))
     assert len(kept) == 1 and "c" in kept[0].issue.article_ids
     assert kept[0].issue.extra["asof"] == "뉴욕증시 8일(현지) 마감"
+
+
+def test_early_close_day():
+    """S63: 12/24 은 13:00(뉴욕) 조기 폐장 — 그 뒤 기사는 마감 소식, 마감 기준도 13:00."""
+    us = MARKETS["us"]
+    assert last_closed(us, kst("2026-12-25 02:59")) == date(2026, 12, 23)
+    assert last_closed(us, kst("2026-12-25 03:01")) == date(2026, 12, 24)
+    assert session_of("us", "뉴욕증시, 기술주 강세…나스닥 1.1%↑(종합)", kst("2026-12-25 03:20")) == (date(2026, 12, 24), "close")
+    assert session_of("us", "뉴욕증시, 기술주 강세…나스닥 1.1%↑(종합)", kst("2026-12-25 02:30")) == (date(2026, 12, 24), "intraday")
+    assert session_of("us", "뉴욕증시, 기술주 강세…나스닥 1.1%↑(종합)", kst("2026-12-23 06:20")) == (date(2026, 12, 22), "close")   # 평일은 16:00

@@ -15,7 +15,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from pipeline.market import MARKETS, SEOUL, _at, _trading  # noqa: E402
+from pipeline.market import MARKETS, SEOUL, _trading, close_at  # noqa: E402
 
 MARGIN = timedelta(minutes=30)
 
@@ -26,7 +26,7 @@ def ready_at(edition: date) -> datetime | None:
     ny_day = edition - timedelta(days=1)
     if not _trading(us, ny_day):
         return None
-    return _at(us, ny_day, us.close) + MARGIN
+    return close_at(us, ny_day) + MARGIN   # 조기 폐장일은 13:00 (S63)
 
 
 def main(argv: list[str]) -> int:

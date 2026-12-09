@@ -27,6 +27,9 @@ NY, SEOUL = ZoneInfo("America/New_York"), ZoneInfo("Asia/Seoul")
 US_HOLIDAYS = {date.fromisoformat(d) for d in (
     "2026-01-01 2026-01-19 2026-02-16 2026-04-03 2026-05-25 2026-06-19 2026-07-03 2026-09-07 2026-11-26 2026-12-25 "
     "2027-01-01 2027-01-18 2027-02-15 2027-03-26 2027-05-31 2027-06-18 2027-07-05 2027-09-06 2027-11-25 2027-12-24").split()}
+# 정규장 조기 폐장 (13:00 뉴욕, S63): 추수감사절 다음 날·성탄 전날. 모르는 해는 16:00 으로 본다
+US_EARLY_CLOSE = {date.fromisoformat(d): time(13, 0) for d in "2026-11-27 2026-12-24 2027-11-26".split()}
+EARLY_CLOSE = {"us": US_EARLY_CLOSE, "kr": {}}
 KR_HOLIDAYS = {date.fromisoformat(d) for d in (
     "2026-01-01 2026-02-16 2026-02-17 2026-02-18 2026-03-02 2026-05-01 2026-05-05 2026-05-25 2026-06-03 2026-08-17 "
     "2026-09-24 2026-09-25 2026-10-05 2026-10-09 2026-12-25 2026-12-31").split()}
@@ -95,10 +98,15 @@ def _at(m: Market, d: date, t: time) -> datetime:
     return datetime.combine(d, t, m.tz)
 
 
+def close_at(m: Market, d: date) -> datetime:
+    """d 의 정규장 마감 시각 (조기 폐장일 반영, S63)."""
+    return _at(m, d, EARLY_CLOSE.get(m.id, {}).get(d, m.close))
+
+
 def last_closed(m: Market, when: datetime) -> date:
     """when 에 이미 끝난 가장 최근 거래일."""
     d = when.astimezone(m.tz).date()
-    while not (_trading(m, d) and _at(m, d, m.close) <= when):
+    while not (_trading(m, d) and close_at(m, d) <= when):
         d -= timedelta(days=1)
     return d
 
@@ -117,7 +125,7 @@ def session_of(market: str, title: str, published: datetime) -> tuple[date, str]
     d = local.date()
     if (_PRE.search(title) and not _CLOSE.search(title)) or _night(m, title, published):
         return _next_open(m, published), "pre"
-    if _trading(m, d) and _at(m, d, m.open) <= published < _at(m, d, m.close):
+    if _trading(m, d) and _at(m, d, m.open) <= published < close_at(m, d):
         return d, ("close" if _CLOSE.search(title) and not _INTRA.search(title) else "intraday")
     return last_closed(m, published), "close"
 

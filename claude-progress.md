@@ -862,3 +862,7 @@
 - S61(2026-11-25) 발행 전 1면 덮개·목록 예정 시각: 시안 build/mockup-s61.html → 사용자 1면 A·목록 ②. 계획 금붕어 리뷰 B3·M7·N6 — 모두 계획에 반영(B1 recent 키 없음 이어받기, B2 render_only·시간 밖 실행 제외, B3 자동 새로 고침 탭마다 1번, M2 상태 못 읽으면 안 덮음 등)
 - S61 구현: 0d07a52(S61a recent)·cd1acb3(S61b~d 화면). 전체 시험 742 통과. 구현 금붕어 리뷰 B0·M5·N5 — 모두 고침(implementation-notes 44차). 남은 것: 푸시 뒤 render_only 로 오늘 호 다시 발행, 11/26 아침 6시 화면 확인
 - S61 푸시·render_only(11/25) 성공. S59 보완(두 장 자세히 창 최소 2/3) 뒤 다시 render_only
+
+## 2026-12-10 — S62·S63
+- S62 뉴욕 23시간 거래: 발행은 정규장 마감+30분 유지, 야간장 시황은 "야간" 표시. 금붕어 리뷰 1차 Blocker 3·Major 4·Nit 3 → Blocker 모두 고침, 2차 Blocker 0·Major 4·Nit 4 → "overnight market" 고침, 나머지는 implementation-notes 45차. 전체 시험 768 통과. 올림(7ed1fb3).
+- S63 조기 폐장(12/24 등 13:00 마감) 반영. 관련 시험 통과. 금붕어 리뷰 실행 안 함(작은 변경).
