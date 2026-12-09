@@ -186,3 +186,70 @@ def test_previous_close_stays_when_nothing_newer():
     s.issue.article_ids, s.issue.rep_article = ["c"], "c"
     kept, st = apply([s], {"c": a}, REF_1023)
     assert [k.issue.id for k in kept] == ["x"] and not st["dropped"]
+
+
+# ---------- S62: 뉴욕 23시간 거래 (2026-12) — 거래일·마감은 정규장 기준, 정규장 밖 시황은 다음 거래일 개장 전 ----------
+@pytest.mark.parametrize("title,pub,expect,asof", [
+    ("뉴욕증시 야간거래서 하락…엔비디아 3%↓", "2026-12-09 14:00", (date(2026, 12, 9), "pre"), "뉴욕증시 9일(현지) 야간"),   # 뉴욕 12/9 00:00
+    ("US stocks slip in overnight trading as yields rise", "2026-12-09 15:30", (date(2026, 12, 9), "pre"), "뉴욕증시 9일(현지) 야간"),
+    ("Nasdaq futures rise in overnight trading", "2026-12-09 14:00", (date(2026, 12, 9), "pre"), "뉴욕증시 9일(현지) 개장 전"),  # 선물이면 지금처럼
+    ("뉴욕증시, 야간거래 포함 하락 마감", "2026-12-09 06:20", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),        # 마감 말 → 지금처럼
+    ("뉴욕증시, 기술주 강세…나스닥 1.1%↑(종합)", "2026-12-09 06:20", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),  # 정규장 마감 기사 그대로
+    ("코스피, 시간외 거래서 상승", "2026-12-09 17:00", (date(2026, 12, 9), "close"), "코스피 9일 마감"),                        # 한국 시장은 그대로
+    # 리뷰: 시간외(정규장 마감 ~20:00 뉴욕)는 그날 마감 소식 그대로 — 아침 마감 기사를 밀어내지 않게
+    ("나스닥, 시간외 거래서 2% 급등", "2026-12-09 08:30", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),           # 뉴욕 12/8 18:30
+    ("뉴욕증시 혼조…다우 0.3%↑, 엔비디아 시간외 4%↓", "2026-12-09 06:15", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),
+    ("Wall Street ends higher; Oracle slides in extended trading", "2026-12-09 06:15", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),
+    ("뉴욕증시 야간거래서 상승…엔비디아 2%↑", "2026-12-09 09:30", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),   # 뉴욕 19:30 — 아직 시간외
+    # 장중 기사에 overnight 이 들어가도 장중 그대로
+    ("Wall Street opens higher after overnight trading selloff", "2026-12-08 23:40", (date(2026, 12, 8), "intraday"), "뉴욕증시 8일(현지) 장중"),
+    ("뉴욕증시 야간거래 급락 딛고 상승 출발", "2026-12-08 23:40", (date(2026, 12, 8), "intraday"), "뉴욕증시 8일(현지) 장중"),
+    # 야간 거래 아닌 overnight·한국 시장 섞인 기사는 지금처럼
+    ("Asian shares rise after Wall Street's overnight rally", "2026-12-09 12:00", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),
+    ("나스닥 야간거래 급락에 코스피도 하락", "2026-12-09 14:00", (date(2026, 12, 8), "close"), "뉴욕증시 8일(현지) 마감"),   # 한국 시장 섞이면 야간 판정 안 함
+])
+def test_off_hours_sessions(title, pub, expect, asof):
+    from pipeline.market import label
+    m = market_of(title)
+    assert m is not None, title
+    got = session_of(m, title, kst(pub))
+    assert got == expect, (title, got)
+    assert label(m, title, *got) == asof
+
+
+def test_overnight_report_becomes_earlier_update_of_same_session_close():
+    """23시간 거래: 같은 거래일(12/9) 정규장 마감 기사가 있으면 그 전 야간 기사는 따로 실리지 않고 '앞선 보도'로 붙는다."""
+    from tests.test_edit import _sc
+    arts = {a.id: a for a in [_art("n", "뉴욕증시 야간거래서 하락…엔비디아 3%↓", "2026-12-09T05:00:00+00:00"),       # 뉴욕 12/9 00:00
+                              _art("c", "뉴욕증시, 기술주 반등…나스닥 1.2%↑", "2026-12-09T21:20:00+00:00")]}         # 뉴욕 12/9 16:20
+    scored = []
+    for iid in ("n", "c"):
+        s = _sc(iid, arts[iid].title, [])
+        s.issue.article_ids, s.issue.rep_article = [iid], iid
+        scored.append(s)
+    kept, st = apply(scored, arts, kst("2026-12-10 06:30"))
+    assert [s.issue.id for s in kept] == ["c"] and kept[0].issue.extra["asof"] == "뉴욕증시 9일(현지) 마감"
+    assert [(u["title"], u["asof"]) for u in kept[0].issue.extra["updates"]] == [(arts["n"].title, "뉴욕증시 9일(현지) 야간")]
+
+
+def test_regular_session_is_the_trading_day():
+    """정규장(09:30~16:00 뉴욕)이 거래일·마감 기준 — 23시간 거래여도 바꾸지 않음 (사용자 지정 '주간장 끝나고')."""
+    us = MARKETS["us"]
+    assert (us.open.isoformat(), us.close.isoformat()) == ("09:30:00", "16:00:00")
+    assert last_closed(us, kst("2026-12-09 05:59")) == date(2026, 12, 7)   # 12/8 정규장은 06:00 KST 에 끝남 (야간 거래와 무관)
+    assert last_closed(us, kst("2026-12-09 06:01")) == date(2026, 12, 8)
+
+
+def test_after_hours_report_does_not_push_out_close():
+    """리뷰 Blocker 1: 12/9 아침(06:30 발행) — 06:10 마감 기사와 06:20 시간외 기사가 함께 와도 마감 기사가 지면에 남는다."""
+    from tests.test_edit import _sc
+    arts = {a.id: a for a in [_art("c", "뉴욕증시, 기술주 강세…나스닥 1.1%↑(종합)", "2026-12-08T21:10:00+00:00"),
+                              _art("a", "[뉴욕증시] 엔비디아 실적 뒤 야간거래서 5% 급등", "2026-12-08T21:20:00+00:00")]}
+    scored = []
+    for iid, final in (("c", 1.0), ("a", 2.0)):
+        s = _sc(iid, arts[iid].title, [], final=final)
+        s.issue.article_ids, s.issue.rep_article = [iid], iid
+        scored.append(s)
+    kept, _ = apply(scored, arts, kst("2026-12-09 05:30"))
+    assert len(kept) == 1 and "c" in kept[0].issue.article_ids
+    assert kept[0].issue.extra["asof"] == "뉴욕증시 8일(현지) 마감"

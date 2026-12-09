@@ -9,6 +9,10 @@
 - 발행 기준 시각 T 에 이미 끝난 가장 최근 거래일 L 보다 앞선 거래일 소식은 지면에서 뺀다
 - 같은 시장의 더 새 시점 소식(같은 거래일 마감 > 장중 > 개장 전, 더 뒤 거래일)이 있으면 앞선 것을 뺀다
 - 남는 시황 기사에는 시점("뉴욕증시 22일(현지) 장중")을 붙인다 — 지난 장중 소식이 지금 마감처럼 보이지 않게
+
+거래일·장중·마감은 정규장(뉴욕 09:30~16:00) 기준이다. 뉴욕은 2026-12 부터 하루 23시간 거래(21:00 부터, 매일 1시간 정비)지만,
+마감 기사·발행 기다림(scripts/ny_close_wait.py)은 정규장 마감에 맞춘다 (S62, 사용자 지정 "주간장 끝나고").
+야간장(20:00 뉴욕 뒤) 시황은 선물처럼 다음 거래일 개장 전 소식으로 보고 "야간"으로 표시한다 (S62). 시간외는 그날 마감 소식 그대로.
 """
 from __future__ import annotations
 
@@ -39,7 +43,7 @@ class Market:
 
 
 MARKETS = {
-    "us": Market("us", NY, time(9, 30), time(16, 0), frozenset(US_HOLIDAYS), "(현지)"),
+    "us": Market("us", NY, time(9, 30), time(16, 0), frozenset(US_HOLIDAYS), "(현지)"),   # 정규장 (23시간 거래여도, S62)
     "kr": Market("kr", SEOUL, time(9, 0), time(15, 30), frozenset(KR_HOLIDAYS), ""),
 }
 
@@ -59,6 +63,18 @@ _CLOSE = re.compile(r"마감|장 마쳐|\bclos(e|es|ed|ing)\b|\bends?\b|\bfinish
 
 PHASE_RANK = {"pre": 0, "intraday": 1, "close": 2}
 PHASE_LABEL = {"pre": "개장 전", "intraday": "장중", "close": "마감"}
+# 야간장 (S62: 23시간 거래, 21:00 뉴욕부터) — 다음 거래일 개장 전 소식으로 본다. 좁게 잡는다 (리뷰):
+# 야간장 시간(20:00~다음 개장, 뉴욕)에 나온 기사만, 제목이 야간 거래를 말할 때만("overnight rally" 같은 말은 뺌),
+# 마감·출발·장중 말이나 한국 시장 이름이 없을 때만. 정규장 마감 직후 시간외 기사는 지금처럼 그날 마감 소식 — 마감 기사를 밀어내지 않게
+_NIGHT = re.compile(r"야간\s?(거래|장|시장|세션)|\bovernight\s(trading|session)", re.I)
+NIGHT_FROM = time(20, 0)
+
+
+def _night(m: Market, title: str, published: datetime) -> bool:
+    if m.id != "us" or not _NIGHT.search(title) or _CLOSE.search(title) or _INTRA.search(title) or _KR.search(title):
+        return False
+    d = published.astimezone(m.tz).date()
+    return not (_trading(m, d) and _at(m, d, m.open) <= published < _at(m, d, NIGHT_FROM))   # 정규장·시간외는 아님
 
 
 def market_of(title: str) -> str | None:
@@ -99,7 +115,7 @@ def session_of(market: str, title: str, published: datetime) -> tuple[date, str]
     m = MARKETS[market]
     local = published.astimezone(m.tz)
     d = local.date()
-    if _PRE.search(title) and not _CLOSE.search(title):
+    if (_PRE.search(title) and not _CLOSE.search(title)) or _night(m, title, published):
         return _next_open(m, published), "pre"
     if _trading(m, d) and _at(m, d, m.open) <= published < _at(m, d, m.close):
         return d, ("close" if _CLOSE.search(title) and not _INTRA.search(title) else "intraday")
@@ -111,7 +127,10 @@ def label(market: str, title: str, session: date, phase: str) -> str:
         name = "뉴욕증시"
     else:
         name = "코스닥" if "코스닥" in title and "코스피" not in title else "코스피"
-    return f"{name} {session.day}일{MARKETS[market].local} {PHASE_LABEL[phase]}"
+    word = PHASE_LABEL[phase]
+    if market == "us" and phase == "pre" and not _PRE.search(title) and _NIGHT.search(title):   # 선물 말 없는 야간장 (S62)
+        word = "야간"
+    return f"{name} {session.day}일{MARKETS[market].local} {word}"
 
 
 def judge(reports: list[dict], ref: datetime) -> dict[str, dict]:
