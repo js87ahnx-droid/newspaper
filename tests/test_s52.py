@@ -186,7 +186,7 @@ WF = (ROOT / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
 def test_daily_sh_steps_in_order():
     body = DAILY.split("echo \"date=$DATE\"", 1)[1]
     steps = [int(m) for m in re.findall(r"^\s*status (\d)\b", body, re.M)]
-    assert steps == [1, 5, 2, 3, 4, 5, 6], steps                                     # render_only 갈래(5) → 전체 갈래(2·3·4·5) → 6
+    assert steps == [1, 1, 5, 2, 3, 4, 5, 6], steps   # S64: AI 한도 기다린 뒤 1 을 다시                                     # render_only 갈래(5) → 전체 갈래(2·3·4·5) → 6
     i_skip, i_one, i_pw = body.index("SKIP_IF_PUBLISHED"), body.index("status 1"), body.index("NEWS_PASSWORD:-")
     assert i_skip < i_one < i_pw                                                     # 이미 발행이면 안 올림, 비밀번호 없음은 단계 1 오류
     assert "unset STATUS_TOKEN" in DAILY

@@ -1959,7 +1959,7 @@
         fill.style.width = (i.phase === "wait" ? 0 : i.step / i.steps * 100).toFixed(1) + "%";
         bar.appendChild(fill);
         c.appendChild(bar);
-        c.appendChild(mk("div", "pend-step", i.phase === "wait" ? "곧 시작"
+        c.appendChild(mk("div", "pend-step", i.phase === "wait" ? (i.message || "곧 시작")
           : i.step + "/" + i.steps + " " + i.label + " 중 · " + i.updated + " 갱신 (" + i.started + " 시작)"));
       }
       var b = mk("button", "pend-btn", i.phase === "done" ? "새로 고침" : ETA.label(P) + " 호 보기");

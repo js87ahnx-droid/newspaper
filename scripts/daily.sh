@@ -49,6 +49,26 @@ if [ -z "${CLAUDE_CODE_OAUTH_TOKEN:-}" ] || ! command -v claude >/dev/null 2>&1;
   echo "LLM 훅: 토큰 또는 claude CLI 없음 — 무토큰으로 발행"
 fi
 
+# S64: AI 한도가 막혔으면 풀린 뒤 발행 ("한도 문제없을 때는 그대로, 문제 있을 때는 한도 풀리고 발행").
+# 풀리는 시각이 2시간 안이면 이 작업 안에서 기다렸다가 한 번 더 확인. 못 읽거나 멀거나 그래도 막혔으면 지금처럼 AI 없이 발행
+if [ -z "$LLM_FLAG" ] && [ "${RENDER_ONLY:-0}" != "1" ]; then
+  for _try in 1 2; do
+    GATE="$($PY scripts/llm_gate.py 2>/dev/null || echo "go 확인 실패")"
+    echo "AI 한도 확인: $GATE"
+    [ "${GATE%% *}" = "wait" ] || break
+    if [ "$_try" = "2" ]; then
+      echo "::warning::기다린 뒤에도 AI 한도가 막혀 있습니다 — AI 없이 발행합니다"
+      break
+    fi
+    set -- $GATE   # wait <초> <HH:MM>
+    STATUS_TOKEN="$_STATUS_TOKEN" $PY scripts/run_status.py hold "$DATE" "$2" "AI 사용 한도 기다림 · $3 KST 풀림" || true
+    echo "AI 한도가 $3 KST 에 풀립니다 — $(( $2 / 60 ))분 기다림"
+    sleep "$2"
+    status 1   # 기다린 뒤 시작 시각을 다시 — 6시 카드 완료 예정·recent 소요에 기다림이 들지 않게
+  done
+  set --
+fi
+
 $PY -m pipeline validate
 if [ "${RESET_BUDGET:-0}" = "1" ]; then
   $PY -c "import json, sys; from pathlib import Path; p = Path('data/raw/llm-usage.json'); d = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}; print('AI 호출 수 되돌림:', sys.argv[1], d.pop(sys.argv[1], 0)); p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(d, ensure_ascii=False), encoding='utf-8')" "$DATE"

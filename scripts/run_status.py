@@ -264,6 +264,16 @@ def cmd_set(date: str, step: int, env=os.environ, opener=urllib.request.urlopen)
     return put(payload(date, "running", step, cur["started"], env=env), env, opener)
 
 
+def cmd_hold(date: str, wait_sec: int, note: str, env=os.environ, opener=urllib.request.urlopen) -> str:
+    """S64: AI 한도가 풀리길 기다리는 중 — 6시 카드·목록이 "발행 대기"와 메모·완료 예정을 띄운다.
+    단계 기록(started)은 남기지 않는다: 기다림이 끝나고 set 1 이 시작 시각을 잡아 recent 소요에 기다림이 들지 않게."""
+    if not date:
+        return "날짜 없음 — 건너뜀"
+    until = (datetime.now(timezone.utc) + timedelta(seconds=max(int(wait_sec), 0))).isoformat(timespec="seconds")
+    body = {**payload(date, "hold", 1, "", note[:120], env=env), "until": until}
+    return put(body, env, opener)
+
+
 def cmd_done(date: str, env=os.environ, opener=urllib.request.urlopen) -> str:
     cur = read_step()
     if not date or not cur or cur.get("date") != date:
@@ -297,12 +307,14 @@ def main(argv: list[str]) -> int:
         sys.stdout.reconfigure(encoding="utf-8")
         if argv[:1] == ["set"] and len(argv) >= 3:
             out = cmd_set(argv[1], int(argv[2]))
+        elif argv[:1] == ["hold"] and len(argv) >= 4:
+            out = cmd_hold(argv[1], int(argv[2]), argv[3])
         elif argv[:1] == ["done"] and len(argv) >= 2:
             out = cmd_done(argv[1])
         elif argv[:1] == ["fail"]:
             out = cmd_fail("--cancelled" in argv)
         else:
-            out = "사용법: set <날짜> <단계> | done <날짜> | fail [--cancelled]"
+            out = "사용법: set <날짜> <단계> | hold <날짜> <초> <메모> | done <날짜> | fail [--cancelled]"
         print(f"발행 상태: {out}")
     except Exception as e:   # 상태 때문에 발행을 멈추지 않는다
         print(f"::warning::발행 상태를 올리지 못함 ({type(e).__name__})")

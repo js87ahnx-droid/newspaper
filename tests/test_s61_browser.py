@@ -361,3 +361,32 @@ def test_archive_wait_row_above_yesterday_error(browser, site):
     rows = page.evaluate(ROWS)
     assert [r["badge"] for r in rows[:2]] == ["발행 대기", "발행 실패"] and len(rows) == 5 and not errors, rows
     ctx.close()
+
+
+# ---------- S64: AI 한도 기다림 (hold) ----------
+def _hold(root, until=_kst(7, 3)):
+    return _status(root, **{"date": D, "state": "hold", "step": 1, "label": "시작", "started": "",
+                            "message": "AI 사용 한도 기다림 · 07:00 KST 풀림", "until": _z(until), "updated": _z(_kst(6, 33))})
+
+
+def test_hold_cover_and_archive_row(browser, site):
+    root, url = site
+    _hold(root)
+    ctx, page, errors = _open(browser, url, _kst(6, 40))
+    c = page.evaluate(CARD)
+    assert c and c["phase"] == "wait" and c["big"] == "11월 26일자 발행 대기", c
+    assert c["eta"] == "07:35 KST 완료 예정" and c["step"] == "AI 사용 한도 기다림 · 07:00 KST 풀림" and not errors, (c, errors)   # 07:03 + 30분
+    ctx.close()
+    ctx, page, errors = _open(browser, url + "archive/", _kst(6, 40))
+    rows = page.evaluate(ROWS)
+    assert rows[0]["badge"] == "발행 대기" and rows[0]["sub"] == "AI 사용 한도 기다림 · 07:00 KST 풀림 · 07:35 KST 완료 예정", rows
+    ctx.close()
+
+
+def test_hold_past_until_is_delayed(browser, site):
+    root, url = site
+    _hold(root, until=_kst(6, 0))
+    ctx, page, errors = _open(browser, url, _kst(7, 10))
+    c = page.evaluate(CARD)
+    assert c and c["phase"] == "delayed" and not errors, (c, errors)
+    ctx.close()

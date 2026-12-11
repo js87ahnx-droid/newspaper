@@ -76,7 +76,7 @@
       wr.appendChild(el("span", "hi", ""));
       wr.appendChild(el("span", "day", "월화수목금토일"[(new Date(eta.date + "T00:00:00Z").getUTCDay() + 6) % 7] + "요일"));
       w.appendChild(wr);
-      w.appendChild(el("div", "st-sub", eta.phase === "wait" ? "곧 시작 · " + eta.etaText + " KST 완료 예정" : "발행이 늦어지고 있음"));
+      w.appendChild(el("div", "st-sub", eta.phase === "wait" ? (eta.message || "곧 시작") + " · " + eta.etaText + " KST 완료 예정" : "발행이 늦어지고 있음"));
       list.insertBefore(w, list.firstChild);
     }
     var host = list.querySelector('li[data-date="' + s.date + '"]');

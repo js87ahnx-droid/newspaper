@@ -79,7 +79,7 @@ jobs:
     needs: check
     if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 200   # S64: AI 한도 기다림 최대 123분 + 확인 몇 분 + 발행 30~40분
     env:
       HAS_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}   # 단계의 if 에서는 secrets 를 직접 못 쓴다
     steps:
