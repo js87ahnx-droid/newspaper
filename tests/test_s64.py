@@ -24,6 +24,9 @@ WEEKLY = "You've hit your weekly limit · resets 10pm (UTC)"
     ("You've hit your Opus limit · resets 7:30am (Asia/Seoul)", "2026-12-11 07:30"),
     ("You've hit your weekly limit · resets Dec 12, 10pm (UTC)", "2026-12-13 07:00"),
     ("You've hit your session limit · resets 5am (Asia/Seoul)", "2026-12-12 05:00"),   # 지난 시각 → 다음 날
+    ("5-hour limit reached ∙ resets 10pm", "2026-12-11 07:00"),                       # 시간대 없으면 UTC (Actions)
+    ("Opus weekly limit reached ∙ resets 7am (Asia/Seoul)", "2026-12-11 07:00"),
+    ("Claude AI usage limit reached|1796940000", "2026-12-11 07:00"),                    # 옛 꼴: epoch 초
     ("API Error: 500 internal", None),
     ("You've hit your weekly limit", None),   # 시각 없음
 ])

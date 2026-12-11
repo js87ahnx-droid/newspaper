@@ -171,3 +171,23 @@ def test_failure_keeps_edition_and_cache_reused(tmp_path):
                            runner=_run({"H0": "H0C1"}, calls))
         assert ed["sections"]["front"][0]["issue_id"] == "new"
     assert len(calls) == 1 and st["status"] == "캐시"
+
+
+def test_merged_elsewhere_or_other_head_not_used(tmp_path):
+    """구현 리뷰 M1·M2: 다른 지면 기사에 합쳐진 이슈, 다른 머리 기사 자신은 후보에서 빠진다 (두 번 실리거나 머리가 비지 않게)."""
+    ed = _edition()
+    ed["sections"]["politics"][1]["merged"] = ["zz"]
+    lead = ed["sections"]["front"][0]
+    lead["followups"] = [_it("zz", "탄핵 가결", "2026-12-10T10:30:00+00:00"), _it("f2", "엔비디아", "2026-12-10T10:30:00+00:00")]
+    calls = []
+    refresh_heads(ed, LLM, tmp_path / "c.json", Budget(tmp_path / "u.json", date(2026, 12, 11), 10),
+                  runner=_run({"H0": "H0C0"}, calls))
+    assert ed["sections"]["front"][0]["issue_id"] == "old" and [x["issue_id"] for x in ed["sections"]["front"]] == ["old", "f2"]
+    assert all("탄핵 가결" not in c and "엔비디아" not in c.split("후보")[-1] for c in calls)
+
+
+def test_swapped_coverage_matches_articles(tmp_path):
+    ed = _edition()
+    ed["sections"]["front"][0]["articles"][0]["source"] = "한겨레"
+    refresh_heads(ed, LLM, tmp_path / "c.json", Budget(tmp_path / "u.json", date(2026, 12, 11), 10), runner=_run({"H0": "H0C1"}))
+    assert ed["sections"]["front"][0]["coverage"]["sources"] == 2

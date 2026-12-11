@@ -485,10 +485,10 @@ def cmd_enrich(args: argparse.Namespace) -> int:
 
         budget = Budget(raw / "llm-usage.json", date.fromisoformat(args.date), cfg.llm.max_calls_per_day)  # 호 단위 (S21a — UTC 오늘이면 전날 재발행 호출까지 합쳐짐)
     # S65: 머리 기사(1면 전부·각 면 첫 기사)를 같은 이야기 최신 전개로 — 본문 읽기·분석보다 먼저 (바뀐 기사의 본문·분석을 받게)
-    if use_llm and any(it.get("followups") for ps in edition["sections"].values() for it in ps):
+    if any(it.get("followups") for ps in edition["sections"].values() for it in ps):
         from .llm import available as _avail, refresh_heads
 
-        if _avail()[0]:
+        if use_llm and _avail()[0]:
             rstats = refresh_heads(edition, cfg.llm, raw / f"{args.date}.llm.json", budget)
         else:
             rstats = {"status": "AI 없음", "swapped": []}

@@ -1202,6 +1202,8 @@ def _swap_head(edition: dict, head: dict, new: dict) -> None:
         "pages_by": {**new.get("pages_by", {}), **old.get("pages_by", {})}, "related": old.get("related", []),
         "merged": list(dict.fromkeys([*old.get("merged", []), old["issue_id"], *new.get("merged", [])])),
         "articles": arts, "updates": sorted(ups, key=lambda u: u.get("published") or ""),
+        "coverage": {**(new.get("coverage") or {}), "sources": len({a.get("source") for a in arts}),
+                     "countries": len({a.get("country") for a in arts})},   # 합친 기사 목록과 맞게 (리뷰 M4)
         "photo": new.get("photo") or old.get("photo"), "photo_source": new.get("photo_source") if new.get("photo") else old.get("photo_source"),
         "refreshed_from": {"issue_id": old["issue_id"], "title": old.get("title")},
     })
@@ -1214,7 +1216,14 @@ def _swap_head(edition: dict, head: dict, new: dict) -> None:
 def refresh_heads(edition: dict, cfg: Llm, cache_path: Path, budget: "Budget", runner=None) -> dict:
     """S65: 머리 기사를 같은 이야기 최신 전개로. 돌려주는 값: 통계 {"heads", "status", "swapped": [(옛 제목, 새 제목)]}.
     followups 는 지면에 남기지 않는다(바꾸든 말든 지운다). 바뀐 머리 기사의 issue_id 는 새 이슈 것 (분석·해설 캐시가 새 내용에 맞게)."""
-    heads = [it for ps in edition["sections"].values() for it in ps if it.get("followups")]
+    # 다른 머리 기사 자신·지면 기사에 이미 합쳐진(merged) 이슈는 후보에서 뺀다 (구현 리뷰 M1·M2 — 두 번 실리거나 머리가 비지 않게)
+    every = [it for ps in edition["sections"].values() for it in ps]
+    head_ids = {it["issue_id"] for it in every if it.get("followups") is not None}
+    merged_in = {m for it in every for m in it.get("merged", [])}
+    for it in every:
+        if it.get("followups"):
+            it["followups"] = [f for f in it["followups"] if f["issue_id"] not in head_ids and f["issue_id"] not in merged_in]
+    heads = [it for it in every if it.get("followups")]
     stats: dict = {"heads": len(heads), "status": "대상 없음", "swapped": []}
     try:
         if not heads:

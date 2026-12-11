@@ -58,6 +58,7 @@ if [ -z "$LLM_FLAG" ] && [ "${RENDER_ONLY:-0}" != "1" ]; then
     [ "${GATE%% *}" = "wait" ] || break
     if [ "$_try" = "2" ]; then
       echo "::warning::기다린 뒤에도 AI 한도가 막혀 있습니다 — AI 없이 발행합니다"
+      LLM_FLAG="--no-llm"   # 막힌 호출을 수십 번 되풀이하지 않게 (구현 리뷰 N2)
       break
     fi
     set -- $GATE   # wait <초> <HH:MM>

@@ -24,7 +24,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 KST = ZoneInfo("Asia/Seoul")
 MAX_WAIT = timedelta(minutes=120)
 SLACK = timedelta(minutes=3)   # 풀린 직후는 피한다
-_LIMIT = re.compile(r"hit\s+your\s+.{0,40}?limit", re.I | re.S)
+# 한도 문구는 CLI 판마다 다르다 (리뷰 M3): "You've hit your weekly limit · resets …", "5-hour limit reached ∙ resets 3am",
+# "Opus weekly limit reached ∙ resets …", 옛 꼴 "Claude AI usage limit reached|<epoch 초>"
+_LIMIT = re.compile(r"hit\s+your\s+.{0,40}?limit|limit\s+reached|usage\s+limit", re.I | re.S)
+_EPOCH = re.compile(r"\|\s*(\d{10})\b")
 _RESET = re.compile(r"resets\s+(?:(?:at|on)\s+)?(?:(?P<mon>[A-Za-z]{3})[a-z]*\.?\s+(?P<day>\d{1,2}),?\s+(?:at\s+)?)?"
                     r"(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?P<ap>am|pm)\s*(?:\((?P<tz>[^)]+)\))?", re.I)
 _MON = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
@@ -34,6 +37,9 @@ def reset_time(text: str, now: datetime) -> datetime | None:
     """한도 문구에서 풀리는 시각. 한도 문구가 아니거나 시각을 못 읽으면 None."""
     if not _LIMIT.search(text or ""):
         return None
+    e = _EPOCH.search(text)
+    if e:
+        return datetime.fromtimestamp(int(e[1]), tz=ZoneInfo("UTC"))
     m = _RESET.search(text)
     if not m:
         return None
