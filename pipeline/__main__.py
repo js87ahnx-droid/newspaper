@@ -448,6 +448,20 @@ def restance(edition: dict, by_id: dict, prior) -> int:
     return n
 
 
+def _mark_placed(path: Path, ids: set[str]) -> None:
+    """S65: 최신 전개로 바꾼 이슈를 그날 연속성 기록에 '실림'으로 (다음 날 연속 보도·경과가 맞게). 기록이 없으면 그냥 둔다."""
+    if not ids or not path.exists():
+        return
+    data = json.loads(path.read_text(encoding="utf-8"))
+    hit = 0
+    for iss in data.get("issues", []):
+        if iss.get("id") in ids and not iss.get("placed"):
+            iss["placed"] = True
+            hit += 1
+    if hit:
+        write_atomic(path, json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def cmd_enrich(args: argparse.Namespace) -> int:
     """입장 차이(무토큰)를 붙이고, LLM 훅이 켜져 있으면 요약·번역을 붙인다."""
     from .collect import Article
@@ -470,6 +484,27 @@ def cmd_enrich(args: argparse.Namespace) -> int:
         from .llm import Budget
 
         budget = Budget(raw / "llm-usage.json", date.fromisoformat(args.date), cfg.llm.max_calls_per_day)  # 호 단위 (S21a — UTC 오늘이면 전날 재발행 호출까지 합쳐짐)
+    # S65: 머리 기사(1면 전부·각 면 첫 기사)를 같은 이야기 최신 전개로 — 본문 읽기·분석보다 먼저 (바뀐 기사의 본문·분석을 받게)
+    if use_llm and any(it.get("followups") for ps in edition["sections"].values() for it in ps):
+        from .llm import available as _avail, refresh_heads
+
+        if _avail()[0]:
+            rstats = refresh_heads(edition, cfg.llm, raw / f"{args.date}.llm.json", budget)
+        else:
+            rstats = {"status": "AI 없음", "swapped": []}
+        edition.setdefault("stats", {})["refresh_heads"] = rstats
+        print(f"최신 전개: {rstats.get('status')} — 바꿈 {len(rstats.get('swapped', []))}" +
+              "".join(f"\n  {o[:40]} → {n[:40]}" for o, n in rstats.get("swapped", [])))
+        if rstats.get("swapped"):
+            items = [it for ps in edition["sections"].values() for it in ps] + edition["compare"]
+            for it in items:
+                if "stance" not in it:
+                    it["stance"] = stance([by_id[a["id"]] for a in it["articles"] if a["id"] in by_id], prior)
+            _mark_placed(Path(args.data) / "history" / f"{args.date}.json",
+                         {it["issue_id"] for it in items if it.get("refreshed_from")})
+    for ps in edition["sections"].values():   # AI 가 꺼져 있어도 후보는 지면에 남기지 않는다
+        for it in ps:
+            it.pop("followups", None)
     # 논평·사설면 (뉴스와 따로 모은 의견 기사를 지면 이슈와 연결)
     op_path = raw / f"{args.date}.opinion.json"
     ed_topic_note = ""

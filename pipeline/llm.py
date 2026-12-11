@@ -1151,3 +1151,124 @@ def editorial_topics(rows: list[dict], cfg: Llm, budget: Budget, cache_path: Pat
     cache.setdefault("ed_topics", {})[key] = hint
     write_atomic(cache_path, json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     return hint, f"ok ({len(set(hint.values()))}개 주제)"
+
+
+# ---------- 머리 기사를 같은 이야기 최신 전개로 (S65, 2026-12-11) ----------
+# 12/11호 1면이 "[속보] 국회 본회의 개의…곧 '조희대 대법원장 탄핵소추안' 표결"(전날 17:15) — 발행 때는 가결·헌재 접수·기자회견까지.
+# 편집이 머리 기사(1면 전부·각 면 첫 기사)마다 실은 후보(followups, edit.followup_finder) 가운데 AI 가 하나 고르면 바꾼다.
+# AI 가 없거나 실패하면 바꾸지 않는다 (글자 겹침만으로는 반응·곁가지 기사로 잘못 바꿀 수 있어서).
+REFRESH_KEY = "refresh_heads"
+REFRESH_PROMPT = """아래는 신문 각 면의 머리 기사("머리")와, 같은 이야기일 수 있는 더 늦게 나온 기사 후보들이다.
+머리 기사마다, 머리 기사의 내용을 낡게 만든 같은 이야기의 더 새로운 전개를 담은 후보가 있으면 그 번호 하나를 골라라.
+- 고를 것: 예정·임박 → 결과(표결 앞둠 → 가결·부결, 발표 예정 → 발표 내용, 회의 시작 → 합의·결렬), 진행 중 → 결말·다음 단계(소추 → 헌재 접수·심판 개시)
+- 고르지 말 것: 다른 일, 정당·단체의 반응·성명·규탄, 해설·분석·전망, 외신 반응, 곁가지 사건. 머리 기사가 이미 최신이면 고르지 않는다
+- 여럿이면 이야기의 가장 새 핵심 전개를 가장 잘 대표하는 것 하나
+- 확신이 없으면 null
+출력 형식: {{"picks": {{"<머리 번호>": "<후보 번호>" 또는 null}}}}
+{data}"""
+
+
+def _newest_pub(it: dict) -> str:
+    return max((a.get("published") or "" for a in it.get("articles", [])), default="")
+
+
+def _kst_hm(iso: str) -> str:
+    from datetime import datetime, timedelta, timezone
+    try:
+        return (datetime.fromisoformat(iso).astimezone(timezone(timedelta(hours=9)))).strftime("%m/%d %H:%M")
+    except (ValueError, TypeError):
+        return ""
+
+
+def _swap_head(edition: dict, head: dict, new: dict) -> None:
+    """머리 자리에 새 전개 항목을 넣는다 — 자리·점수·이유·머리기사 표시·지면 비중·관련 기사는 머리 것,
+    제목·리드·주소·사진·기사·시점·연속성은 새 것. 예전 대표 기사는 앞선 보도로, 예전 기사도 기사 목록에."""
+    old = dict(head)
+    old_rep = next((a for a in old.get("articles", []) if a.get("url") == old.get("url")), None)
+    ups = list(new.get("updates") or [])
+    seen = {u.get("url") for u in ups}
+    for u in [*(old.get("updates") or []), *([{"published": old_rep.get("published"), "title": old.get("title"), "source": old.get("source"),
+                                                 "url": old.get("url"), "lang": old_rep.get("lang"), "asof": old.get("asof")}] if old_rep else [])]:
+        if u.get("url") not in seen:
+            ups.append(u)
+            seen.add(u.get("url"))
+    ids = {a["id"] for a in new.get("articles", [])}
+    arts = list(new.get("articles", [])) + [a for a in old.get("articles", []) if a["id"] not in ids]
+    head.clear()
+    head.update(new)
+    head.update({
+        "reasons": old.get("reasons", []) + ["최신 전개로 바꿈 (S65)"], "reserve": old.get("reserve", False),
+        "scores": old.get("scores", new.get("scores")), "headline_by": {**new.get("headline_by", {}), **old.get("headline_by", {})},
+        "pages_by": {**new.get("pages_by", {}), **old.get("pages_by", {})}, "related": old.get("related", []),
+        "merged": list(dict.fromkeys([*old.get("merged", []), old["issue_id"], *new.get("merged", [])])),
+        "articles": arts, "updates": sorted(ups, key=lambda u: u.get("published") or ""),
+        "photo": new.get("photo") or old.get("photo"), "photo_source": new.get("photo_source") if new.get("photo") else old.get("photo_source"),
+        "refreshed_from": {"issue_id": old["issue_id"], "title": old.get("title")},
+    })
+    if "angles" in old:
+        head["angles"] = [a for a in old["angles"] if a.get("issue_id") != new["issue_id"]]
+    if "stance" in old and "stance" not in new:
+        head.pop("stance", None)   # 기사 목록이 바뀌었다 — 부르는 쪽이 다시 계산
+
+
+def refresh_heads(edition: dict, cfg: Llm, cache_path: Path, budget: "Budget", runner=None) -> dict:
+    """S65: 머리 기사를 같은 이야기 최신 전개로. 돌려주는 값: 통계 {"heads", "status", "swapped": [(옛 제목, 새 제목)]}.
+    followups 는 지면에 남기지 않는다(바꾸든 말든 지운다). 바뀐 머리 기사의 issue_id 는 새 이슈 것 (분석·해설 캐시가 새 내용에 맞게)."""
+    heads = [it for ps in edition["sections"].values() for it in ps if it.get("followups")]
+    stats: dict = {"heads": len(heads), "status": "대상 없음", "swapped": []}
+    try:
+        if not heads:
+            return stats
+        rows = []
+        for h, it in enumerate(heads):
+            rows.append({"머리": f"H{h}", "제목": it.get("title", ""), "시각": _kst_hm(_newest_pub(it)), "리드": (it.get("lead") or "")[:160],
+                         "후보": [{"번호": f"H{h}C{j}", "제목": f.get("title", ""), "시각": _kst_hm(_newest_pub(f)),
+                                   "매체 수": (f.get("coverage") or {}).get("sources"), "리드": (f.get("lead") or "")[:120]}
+                                  for j, f in enumerate(it["followups"])]})
+        key = "|".join(it["issue_id"] + ":" + ",".join(f["issue_id"] for f in it["followups"]) for it in heads)
+        cache = read_json(cache_path, {})
+        got = cache.get(REFRESH_KEY, {})
+        if got.get("key") == key:
+            picks, stats["status"] = got.get("picks", {}), "캐시"
+        else:
+            res, st = call(REFRESH_PROMPT.format(data=_data_block(rows)), cfg, budget, runner,
+                           model=cfg.analysis_model, timeout=cfg.analysis_timeout_sec)
+            stats["status"] = st
+            if res is None:
+                return stats
+            picks = res.get("picks") if isinstance(res.get("picks"), dict) else {}
+            picks = {str(k): (str(v) if v is not None else None) for k, v in picks.items()}
+            cache[REFRESH_KEY] = {"key": key, "picks": picks}
+            write_atomic(cache_path, json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+        used: set[str] = set()
+        gone: set[int] = set()   # 다른 머리의 새 전개로 쓰여 지면에서 빠진 항목
+        for h, it in enumerate(heads):
+            m = re.fullmatch(rf"H{h}C(\d+)", (picks.get(f"H{h}") or "").strip())
+            if not m or id(it) in gone or int(m[1]) >= len(it["followups"]):
+                continue
+            new = it["followups"][int(m[1])]
+            if new["issue_id"] in used:   # 같은 후보는 머리 하나에만
+                continue
+            used.add(new["issue_id"])
+            old_title = it.get("title", "")
+            for sid, ps in edition["sections"].items():   # 지면 다른 곳의 같은 이슈는 뺀다 (중복)
+                for x in [x for x in ps if x is not it and x.get("issue_id") == new["issue_id"]]:
+                    gone.add(id(x))
+                    ps.remove(x)
+                for x in ps:
+                    if x.get("related"):
+                        x["related"] = [r for r in x["related"] if r.get("issue_id") != new["issue_id"]]
+            old_id = it["issue_id"]
+            _swap_head(edition, it, new)
+            for x in [x for ps in edition["sections"].values() for x in ps]:   # 종합면 후보에서도 뺀다
+                if x.get("angles"):
+                    x["angles"] = [a for a in x["angles"] if a.get("issue_id") != new["issue_id"]]
+            edition["compare"] = [{k: v for k, v in it.items() if k != "angles"} if c.get("issue_id") == old_id else c
+                                  for c in edition.get("compare", [])
+                                  if c.get("issue_id") != new["issue_id"]]
+            stats["swapped"].append([old_title, it.get("title", "")])
+        return stats
+    finally:
+        for ps in edition["sections"].values():
+            for it in ps:
+                it.pop("followups", None)

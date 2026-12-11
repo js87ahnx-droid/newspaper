@@ -429,6 +429,71 @@ def _front_pages(issues: list[ScoredIssue]) -> dict[str, str]:
             if not any(k in x.headline_by and x.headline_by[k][1] == "naver_a1" for x in issues)}
 
 
+# ---------- 최신 전개 후보 (S65, 2026-12-11 "최종 발행 기사는 같은 주제 최신 내용 확인하고 진행") ----------
+# 12/11호 1면 "곧 조희대 탄핵소추안 표결"(17:15) — 발행 때는 가결·헌재 접수·기자회견까지 이슈 20여 개로 갈라져 있었다.
+# 머리 기사마다 같은 이야기의 더 새 이슈를 후보로 싣고, enrich 가 AI 로 하나 골라 바꾼다 (llm.refresh_heads).
+HEAD_SECTIONS = ("front", "politics", "economy", "international", "china", "society", "interest")
+FOLLOW_MAX = 8                  # 머리 기사마다 후보 수
+FOLLOW_NEWER_MIN = 60           # 후보의 가장 새 기사가 머리 기사의 가장 새 기사보다 이만큼(분) 뒤
+FOLLOW_RARE = 0.05              # 그날 이슈의 이 비율 이하에만 나오는 조각만 센다 (흔한 말 '정부'·'대통령' 빼기)
+FOLLOW_MIN_SCORE = 6.0          # 겹친 드문 조각 idf 합 — ln(1/0.05)≈3 이라 드문 조각 두 개쯤
+_FOLLOW_WORD = re.compile(r"[가-힣]{2,}|[一-鿿]+|[A-Za-z]{3,}")
+
+
+def _title_tokens(titles) -> set[str]:
+    """제목들의 낱말 조각: 한글은 두 글자씩(조사가 붙어도 겹치게), 한자는 글자씩, 로마자는 낱말 그대로(소문자)."""
+    out: set[str] = set()
+    for t in titles:
+        for w in _FOLLOW_WORD.findall(t or ""):
+            if w[0] <= "z":
+                out.add(w.lower())
+            elif "一" <= w[0] <= "鿿":
+                out.update(w)
+            else:
+                out.update(w[i:i + 2] for i in range(len(w) - 1))
+    return out
+
+
+def _newest(s: ScoredIssue, articles: dict[str, Article]) -> str:
+    return max((articles[i].published or "" for i in s.issue.article_ids if i in articles), default="")
+
+
+def followup_finder(scored: list[ScoredIssue], articles: dict[str, Article]):
+    """머리 기사 p → 같은 이야기의 더 새 이슈 후보 (겹침 점수 순 FOLLOW_MAX 개). AI 없이 글자 조각 겹침으로만 — 고르기는 AI."""
+    toks = {s.issue.id: _title_tokens(articles[i].title for i in s.issue.article_ids if i in articles) for s in scored}
+    n = max(len(scored), 1)
+    df = Counter(t for ts in toks.values() for t in ts)
+    idf = {t: math.log(n / c) for t, c in df.items() if c <= max(FOLLOW_RARE * n, 2)}
+    newest = {s.issue.id: _newest(s, articles) for s in scored}
+
+    def mins(a: str, b: str) -> float:
+        from datetime import datetime
+        try:
+            return (datetime.fromisoformat(b) - datetime.fromisoformat(a)).total_seconds() / 60
+        except ValueError:
+            return -1.0
+
+    def find(p: "Placed") -> list[ScoredIssue]:
+        own = [p.scored, *p.merged]
+        ids = {x.issue.id for x in own}
+        mine = set().union(*(toks.get(x.issue.id, set()) for x in own))
+        base = max((newest.get(x.issue.id, "") for x in own), default="")
+        if not base:
+            return []
+        out = []
+        for s in scored:
+            if s.issue.id in ids or len(s.issue.sources) < 2 or s.issue.rep_article not in articles:
+                continue
+            if mins(base, newest[s.issue.id]) < FOLLOW_NEWER_MIN:
+                continue
+            score = sum(idf.get(t, 0.0) for t in mine & toks[s.issue.id])
+            if score >= FOLLOW_MIN_SCORE:
+                out.append((score, s))
+        out.sort(key=lambda x: (-x[0], x[1].issue.id))
+        return [s for _, s in out[:FOLLOW_MAX]]
+    return find
+
+
 def _angle_finder(ed: Edition, scored: list[ScoredIssue]):
     """종합면 후보 (S47): 이 기사와 같은 사건의 다른 이슈 — 합쳐진 이슈(merged), 같은 사건 이웃(near), 이 기사를 A1 에 실은 신문이
     A2~A4면에 함께 실은 이슈 중 시그니처 낱말이 겹치는 것. 지면에 따로 실린 이슈(다른 기사에 합쳐진 것 포함)는 빼고, 점수 순."""
@@ -523,16 +588,31 @@ def edition_to_json(ed: Edition, edition_date: str, articles: dict[str, Article]
         }
 
     angles_of = _angle_finder(ed, scored or [])
+    follow_of = followup_finder(scored or [], articles)
 
-    def with_angles(p: Placed, sid: str) -> dict:
+    def with_angles(p: Placed, sid: str, head: bool) -> dict:
         d = item(p)
         if sid in ANGLE_SECTIONS and not p.reserve:
             d["angles"] = [item(q) for q in angles_of(p, articles)]
+        if head and scored:   # S65: 머리 기사 — 같은 이야기 최신 전개 후보
+            fs = []
+            for s in follow_of(p):
+                q = Placed(s, ["최신 전개 후보"])
+                pick_photo(q, articles)
+                fs.append(item(q))
+            d["followups"] = fs
         return d
+
+    def heads(sid: str, ps: list[Placed]) -> set[int]:
+        """머리 기사 자리: 1면은 전부, 다른 면은 첫 기사 (예비 제외)."""
+        idx = [i for i, p in enumerate(ps) if not p.reserve]
+        if sid not in HEAD_SECTIONS or not idx:
+            return set()
+        return set(idx) if sid == "front" else {idx[0]}
 
     return {
         "edition": edition_date,
-        "sections": {sid: [with_angles(p, sid) for p in ps] for sid, ps in ed.sections.items()},
+        "sections": {sid: [with_angles(p, sid, i in heads(sid, ps)) for i, p in enumerate(ps)] for sid, ps in ed.sections.items()},
         "compare": [item(p) for p in ed.compare],
         "stats": {**choose_stats, **ed.stats},
     }
