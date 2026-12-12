@@ -65,6 +65,15 @@
     var out = { date: D, name: label(D), phase: null, eta: null, etaText: "", step: 0, steps: (st && +st.steps) || 7,
                 label: "", started: "", updated: "", message: "" };
     if (mine && st.state === "done") { out.phase = "done"; return out; }
+    if (mine && st.state === "hold") {   // S64: AI 한도가 풀리길 기다림 — 풀린 뒤 시작해 소요 중앙값만큼
+      var u = ms(st.until);
+      if (u != null && now < u + LATE_START * 60e3) {
+        out.phase = "wait"; out.message = String(st.message || "");
+        out.eta = ceil5(Math.max(now, u) + duration(st) * 60e3); out.etaText = hm(out.eta);
+        return out;
+      }
+      out.phase = "delayed"; out.message = String(st.message || ""); return out;
+    }
     if (mine && (st.state === "running" || st.state === "error")) {
       out.step = Math.max(1, Math.min(out.steps, +st.step || 1));
       out.label = String(st.label || "");
