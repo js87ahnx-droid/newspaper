@@ -1,20 +1,20 @@
 {
   "v": 1,
-  "week": "2026-W50",
-  "edition": "2026-12-07",
-  "applied": "2026-12-06T20:34:40+00:00",
-  "reviews": 24,
+  "week": "2026-W51",
+  "edition": "2026-12-14",
+  "applied": "2026-12-13T20:34:54+00:00",
+  "reviews": 16,
   "weights": {
     "attention": 0.37,
-    "importance": 0.28,
+    "importance": 0.278,
     "headline": 0.278,
-    "continuity": 0.108
+    "continuity": 0.109
   },
   "topic_importance": {
     "economy": 0.6,
     "semis_ai": 1.12,
     "politics": 1.0,
-    "international": 0.608,
+    "international": 0.544,
     "industry": 0.7,
     "society": 0.6,
     "entertainment_sports": 0.2,
@@ -25,55 +25,25 @@
   "changes": [
     {
       "kind": "weight",
-      "key": "attention",
-      "label": "주목도",
-      "from": 0.365,
-      "to": 0.37
-    },
-    {
-      "kind": "weight",
       "key": "importance",
       "label": "중요도",
-      "from": 0.285,
-      "to": 0.28
-    },
-    {
-      "kind": "weight",
-      "key": "headline",
-      "label": "머리기사",
-      "from": 0.271,
+      "from": 0.28,
       "to": 0.278
     },
     {
       "kind": "weight",
       "key": "continuity",
       "label": "연속성",
-      "from": 0.106,
-      "to": 0.108
-    },
-    {
-      "kind": "topic",
-      "key": "economy",
-      "label": "경제·증시",
-      "from": 0.7,
-      "to": 0.6,
-      "reviews": 5
-    },
-    {
-      "kind": "topic",
-      "key": "semis_ai",
-      "label": "반도체·AI",
-      "from": 1.1,
-      "to": 1.12,
-      "reviews": 3
+      "from": 0.108,
+      "to": 0.109
     },
     {
       "kind": "topic",
       "key": "international",
       "label": "국제",
-      "from": 0.681,
-      "to": 0.608,
-      "reviews": 15
+      "from": 0.608,
+      "to": 0.544,
+      "reviews": 11
     }
   ],
   "history": [
@@ -310,6 +280,35 @@
           "from": 0.681,
           "to": 0.608,
           "reviews": 15
+        }
+      ]
+    },
+    {
+      "week": "2026-W51",
+      "edition": "2026-12-14",
+      "reviews": 16,
+      "changes": [
+        {
+          "kind": "weight",
+          "key": "importance",
+          "label": "중요도",
+          "from": 0.28,
+          "to": 0.278
+        },
+        {
+          "kind": "weight",
+          "key": "continuity",
+          "label": "연속성",
+          "from": 0.108,
+          "to": 0.109
+        },
+        {
+          "kind": "topic",
+          "key": "international",
+          "label": "국제",
+          "from": 0.608,
+          "to": 0.544,
+          "reviews": 11
         }
       ]
     }
