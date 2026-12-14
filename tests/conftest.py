@@ -37,3 +37,13 @@ def _no_real_editing_learned():
 
 
 _no_real_editing_learned()
+
+
+@pytest.fixture(autouse=True)
+def _local_photos_ok(monkeypatch):
+    """S66: 지면 주소는 http(s) 만 — 브라우저 테스트는 열리는 로컬 그림(file://)을 사진으로 쓰므로 테스트에서만 file: 도 통과.
+    javascript:·data: 는 그대로 막힌다 (test_s66 이 확인)."""
+    import pipeline.render as render
+
+    strict = render.safe_href
+    monkeypatch.setattr(render, "safe_href", lambda u: str(u).strip() if str(u or "").strip().lower().startswith("file:///") else strict(u))
