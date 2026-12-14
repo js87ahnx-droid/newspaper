@@ -82,13 +82,14 @@ def decide(replies: list[str], now: datetime) -> str:
 
 
 def probe(model: str) -> str:
+    from pipeline.llm import cli_env
     exe = shutil.which("claude")
     if not exe:
         return ""
     try:
         proc = subprocess.run([exe, "-p", "--model", model, "--output-format", "json", "--tools", "",
                                "--no-session-persistence"], input="ok 라고만 답하라", capture_output=True,
-                              text=True, encoding="utf-8", timeout=90)
+                              text=True, encoding="utf-8", timeout=90, env=cli_env())   # S66: 비밀값 빼고
     except Exception as e:   # 시간 초과 등 — 한도 문제로 보지 않는다
         return str(e)
     out = proc.stdout or proc.stderr or ""

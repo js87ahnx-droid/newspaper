@@ -743,7 +743,7 @@ def build_context(edition: dict, cfg: Config, interests: Interests, sources: Sou
         "picks": [{**p, "cls": LEAN_CLASS.get(p.get("lean"), "mid"), "time": time_label(p.get("published"), cfg.timezone)}
                   for p in edition.get("picks") or []],
         "lean_class": LEAN_CLASS, "stats": edition.get("stats", {}), "lead_max": LEAD_MAX,
-        "edition_json": json.dumps(_client_config(edition, cfg, interests, d), ensure_ascii=False).replace("</", "<\\/"),  # 스크립트 안 "</script>" 방지
+        "edition_json": json.dumps(_client_config(edition, cfg, interests, d), ensure_ascii=False).replace("<", "\\u003c"),  # 스크립트 안 "</script>"·"<!--" 방지 (S66: < 를 모두 \u003c)
     }
 
 
@@ -801,7 +801,7 @@ def render_html(edition: dict, cfg: Config, interests: Interests, sources: Sourc
     ctx["alts"] = alts
     real = edition.get("read_urls", {})   # Google 뉴스 경유 주소 → 발행 때 푼 실제 기사 주소 ("링크"가 바로 가게)
     ctx["real_url"] = lambda url: real.get(url, url)
-    ctx["edition_json"] = json.dumps(client, ensure_ascii=False).replace("</", "<\\/")  # 스크립트 안 "</script>" 방지
+    ctx["edition_json"] = json.dumps(client, ensure_ascii=False).replace("<", "\\u003c")  # 스크립트 안 "</script>"·"<!--" 방지 (S66: < 를 모두 \u003c)
     return _env().get_template("edition.html.j2").render(**ctx)
 
 

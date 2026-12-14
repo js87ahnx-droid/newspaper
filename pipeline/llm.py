@@ -86,6 +86,17 @@ class Budget:
         write_atomic(self.path, json.dumps(self.data, ensure_ascii=False), encoding="utf-8")
 
 
+# S66: claude CLI 에는 필요한 환경변수만 넘긴다 — 기사 글에 숨은 지시(프롬프트 인젝션)가 있더라도 CLI 쪽에
+# 지면 비밀번호·중계 키·GitHub 토큰이 아예 없게 (도구는 이미 --tools "" 로 껐다. 이건 두 번째 울타리)
+CLI_ENV_DROP = ("NEWS_PASSWORD", "READER_KEY", "READER_URL", "DUMP_KEY", "STATUS_TOKEN", "GITHUB_TOKEN", "GH_TOKEN",
+                "ACTIONS_RUNTIME_TOKEN", "ACTIONS_ID_TOKEN_REQUEST_TOKEN", "ACTIONS_ID_TOKEN_REQUEST_URL", "ACTIONS_RESULTS_URL",
+                "ACTIONS_CACHE_URL", "ACTIONS_RUNTIME_URL")
+
+
+def cli_env() -> dict:
+    return {k: v for k, v in os.environ.items() if k not in CLI_ENV_DROP and not k.startswith("INPUT_")}
+
+
 def available() -> tuple[bool, str]:
     exe = shutil.which("claude")
     if not exe:
@@ -109,7 +120,7 @@ def call(prompt: str, cfg: Llm, budget: Budget, runner=None, model: str | None =
         def runner(text: str) -> str:
             proc = subprocess.run(
                 cmd, input=text, capture_output=True, text=True, encoding="utf-8",
-                timeout=timeout, env={**os.environ},
+                timeout=timeout, env=cli_env(),
             )
             # 실패해도 CLI 는 JSON 봉투({"is_error": true, "result": "..."})를 주는 경우가 많다 — 그대로 넘겨 이유를 읽는다
             if proc.returncode != 0 and not proc.stdout.lstrip().startswith("{"):

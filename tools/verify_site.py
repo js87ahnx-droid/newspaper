@@ -3,18 +3,21 @@
 1. 모든 HTML(정적 파일 제외)이 StaticCrypt 로 암호화돼 있다
 2. 그날 지면의 기사 제목·리드가 어느 파일에도 평문으로 없다
 3. 비밀값처럼 보이는 문자열(토큰·키)이 없다
+4. 실제 비밀값(환경변수 READER_KEY·DUMP_KEY·CLAUDE_CODE_OAUTH_TOKEN)이 어느 파일에도 그대로 없다 (S66)
 실패하면 종료 코드 1 — daily.sh 가 멈추고 커밋·공개하지 않는다.
 사용: python tools/verify_site.py docs data/raw/<호>.edition.json
 """
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
 MARKER = "staticrypt"
 SECRET_LIKE = re.compile(r"(sk-ant-[A-Za-z0-9_-]{10,}|gh[pousr]_[A-Za-z0-9]{20,}|CLAUDE_CODE_OAUTH_TOKEN\s*=\s*\S+)")
+SECRET_ENV = ("READER_KEY", "DUMP_KEY", "CLAUDE_CODE_OAUTH_TOKEN")   # 값이 평문으로 나가면 안 되는 것 (S66). 지면 비밀번호는 흔한 낱말일 수 있어 뺌(오탐으로 발행이 멈추지 않게)
 
 
 def main(site: Path, edition_path: Path | None) -> int:
@@ -36,6 +39,7 @@ def main(site: Path, edition_path: Path | None) -> int:
         for row in (ed.get("opinion") or {}).get("editorials", []):
             samples.append(row["title"])
     samples = [s for s in samples if len(s) >= 8]
+    secrets = [(k, v.strip()) for k in SECRET_ENV for v in [os.environ.get(k) or ""] if len(v.strip()) >= 6]
     for p in site.rglob("*"):
         if not p.is_file() or p.suffix in (".png", ".jpg", ".ico"):
             continue
@@ -48,6 +52,9 @@ def main(site: Path, edition_path: Path | None) -> int:
             problems.append(f"기사 글이 평문으로 있음: {p} — 예: {leaked[0][:30]}")
         if SECRET_LIKE.search(text):
             problems.append(f"비밀값처럼 보이는 문자열: {p}")
+        for k, v in secrets:
+            if v in text:
+                problems.append(f"{k} 값이 평문으로 있음: {p}")
     if problems:
         print("공개 전 검사 실패:")
         for x in problems:

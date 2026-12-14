@@ -107,9 +107,11 @@ def entry_image(entry) -> str | None:
 
 
 def entry_to_article(entry, src: Source, feed: Feed, now: datetime) -> Article | None:
-    link = entry.get("link")
+    link = (entry.get("link") or "").strip()
     title = clean_text(entry.get("title"))
     if not link or not title:
+        return None
+    if not link.lower().startswith(("http://", "https://")):   # S66: javascript:·data: 주소가 지면 링크로 들어가지 않게
         return None
     tail = None
     if feed.kind == "google_news":
