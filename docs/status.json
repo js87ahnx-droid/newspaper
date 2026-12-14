@@ -1,12 +1,12 @@
 {
  "date": "2026-12-15",
  "state": "running",
- "step": 2,
+ "step": 3,
  "steps": 7,
- "label": "수집",
+ "label": "편집",
  "message": "",
  "started": "2026-12-14T21:34:43Z",
- "updated": "2026-12-14T21:34:51Z",
+ "updated": "2026-12-14T21:35:09Z",
  "run": "https://github.com/js87ahnx-droid/newspaper/actions/runs/49398291888",
  "recent": [
   {
