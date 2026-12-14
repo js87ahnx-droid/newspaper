@@ -65,6 +65,7 @@ jobs:
           # 가장 최근에 닫힌 시간창(05:30 KST, config.yaml window.end) 의 호 — daily.sh 의 current_edition 과 같은 날짜
           # 330분 = 5시간 30분 ('5 hours 30 minutes ago' 는 "ago" 가 분에만 붙어 4시간 30분 뒤가 된다, S39)
           DATE="${EDITION_DATE:-$(TZ=Asia/Seoul date -d '330 minutes ago' +%F)}"
+          [[ "$DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "호 날짜 형식이 아님"; exit 1; }   # S66 리뷰 N6
           # S46: 날짜·force 없이 불린 실행은 직전 뉴욕 거래일 장 마감 + 30분 뒤에 (겨울 06:30, 여름 05:30 KST — 그 전엔 마감 기사가 없다)
           WAIT=$([ -z "$EDITION_DATE" ] && [ "$SKIP_IF_PUBLISHED" = "1" ] && python3 scripts/ny_close_wait.py "$DATE" || echo go)
           if [ "$SKIP_IF_PUBLISHED" = "1" ] && [ -f "docs/archive/$DATE/index.html" ]; then

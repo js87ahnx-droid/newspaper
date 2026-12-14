@@ -19,6 +19,7 @@ DATE="${EDITION_DATE:-$($PY -c 'from datetime import datetime, timezone
 from pipeline.prepare import current_edition
 from pipeline.settings import load_config
 print(current_edition(datetime.now(timezone.utc), load_config()))')}"
+[[ "$DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "호 날짜 형식이 아님: $DATE"; exit 1; }   # S66 리뷰 N6: 출력·경로에 끼어들지 않게
 echo "호 날짜: $DATE"
 echo "date=$DATE" >> "${GITHUB_OUTPUT:-/dev/null}"   # 커밋·푸시 단계로 (S39)
 
@@ -117,5 +118,5 @@ done < docs/.to-encrypt
 rm -f docs/.to-encrypt
 
 # 검사: 모든 지면 HTML 이 암호화됐고 기사 제목이 평문으로 남지 않았는지
-$PY tools/verify_site.py docs "data/raw/$DATE.edition.json"
+$PY tools/verify_site.py docs "data/raw/$DATE.edition.json" data/history data/reviews data/econ data/interests-learned.json data/editing-learned.json .staticrypt.json   # S66: 함께 공개되는 파일도 비밀값 검사
 echo "발행 준비 완료: $DATE"

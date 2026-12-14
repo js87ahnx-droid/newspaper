@@ -765,11 +765,37 @@ def _env() -> Environment:
     return env
 
 
+URL_KEYS = ("url", "photo", "image", "href")
+
+
+def safe_href(u) -> str:
+    """S66 (보안 리뷰 M1·N2): 지면 링크·사진 주소는 http(s) 만. 아니면 빈 문자열 — javascript:·data: 가 href 가 되지 않게."""
+    u = str(u or "").strip()
+    return u if u.lower().startswith(("http://", "https://")) else ""
+
+
+def scrub_urls(x):
+    """지면 데이터 전체를 훑어 주소 칸(url·photo·image·href)과 read_urls 값을 safe_href 로 (수집 때 한 번 더해 그리기 직전에도)."""
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k in URL_KEYS and isinstance(v, str):
+                x[k] = safe_href(v)
+            elif k == "read_urls" and isinstance(v, dict):
+                x[k] = {a: safe_href(b) for a, b in v.items() if safe_href(b)}
+            else:
+                scrub_urls(v)
+    elif isinstance(x, list):
+        for v in x:
+            scrub_urls(v)
+    return x
+
+
 def render_html(edition: dict, cfg: Config, interests: Interests, sources: Sources, base: str = "",
                 variant: str | None = None) -> str:
     """지면 HTML 한 장. base 는 정적 파일까지의 상대 경로 앞부분 (지난 호 페이지는 "../../").
     variant="b" 는 큐레이션 판 (S50) — S53 부터 이것 하나만 발행한다 (주소는 기존과 같음)."""
     curated = variant == "b" and cfg.curated.enabled
+    scrub_urls(edition)
     ctx = build_context(edition, cfg, interests, sources, variant="b" if curated else None)
     ctx["base"] = base
     ctx["curated"] = curated
@@ -800,7 +826,7 @@ def render_html(edition: dict, cfg: Config, interests: Interests, sources: Sourc
                 alts[iid] = ok
     ctx["alts"] = alts
     real = edition.get("read_urls", {})   # Google 뉴스 경유 주소 → 발행 때 푼 실제 기사 주소 ("링크"가 바로 가게)
-    ctx["real_url"] = lambda url: real.get(url, url)
+    ctx["real_url"] = lambda url: safe_href(real.get(url, url))
     ctx["edition_json"] = json.dumps(client, ensure_ascii=False).replace("<", "\\u003c")  # 스크립트 안 "</script>"·"<!--" 방지 (S66: < 를 모두 \u003c)
     return _env().get_template("edition.html.j2").render(**ctx)
 

@@ -903,7 +903,14 @@ S11(공식 API 본문 열람)은 D14로 대체한다. S12(7일 시범 운영)는
 - [x] 기사 링크도 http(s) 만 (javascript:·data: 주소가 지면 링크가 되지 않게 — 사진 주소는 이미 그랬음)
 - [x] claude CLI 에는 비밀값 환경변수(지면 비밀번호·중계 키·GitHub 토큰 등)를 넘기지 않음 — 인젝션에 대한 두 번째 울타리
 - [x] 지면에 심는 JSON 의 < 를 모두 \u003c 로 ("</script>"·"<!--" 둘 다)
-- [x] 공개 전 검사가 실제 비밀값(READER_KEY·DUMP_KEY·CLAUDE 토큰) 문자열도 찾음
+- [x] 공개 전 검사가 실제 비밀값(READER_KEY·CLAUDE 토큰) 문자열도 찾음 — 지면(docs)뿐 아니라 함께 공개되는 data/history·reviews·econ·학습값도
+
+### 금붕어 리뷰 반영 (S66b, B0/M1/N5)
+- [x] M1 Google 뉴스 주소를 푼 실제 주소(read_urls)도 http(s) 만 — 그리기 직전 지면 데이터 전체의 주소 칸을 한 번 더 거름(safe_href·scrub_urls)
+- [x] N3 AI 에 보내는 <data> 칸의 < 를 \u003c 로 — 기사 글이 칸막이를 닫지 못하게
+- [x] N5 AI CLI 환경변수는 허용 목록 방식 (새 비밀값이 늘어도 안 넘어감)
+- [x] N6 호 날짜 형식 검사 (daily.sh·daily.yml)
+- [x] N4 DUMP_KEY 검사 빼고(발행 단계에 없음) 공개 커밋 범위 전체 검사
 
 ## S64. AI 한도가 막혔으면 풀린 뒤 발행 (47차 요청, 2026-12-11)
 

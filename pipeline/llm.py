@@ -86,15 +86,18 @@ class Budget:
         write_atomic(self.path, json.dumps(self.data, ensure_ascii=False), encoding="utf-8")
 
 
-# S66: claude CLI 에는 필요한 환경변수만 넘긴다 — 기사 글에 숨은 지시(프롬프트 인젝션)가 있더라도 CLI 쪽에
-# 지면 비밀번호·중계 키·GitHub 토큰이 아예 없게 (도구는 이미 --tools "" 로 껐다. 이건 두 번째 울타리)
-CLI_ENV_DROP = ("NEWS_PASSWORD", "READER_KEY", "READER_URL", "DUMP_KEY", "STATUS_TOKEN", "GITHUB_TOKEN", "GH_TOKEN",
-                "ACTIONS_RUNTIME_TOKEN", "ACTIONS_ID_TOKEN_REQUEST_TOKEN", "ACTIONS_ID_TOKEN_REQUEST_URL", "ACTIONS_RESULTS_URL",
-                "ACTIONS_CACHE_URL", "ACTIONS_RUNTIME_URL")
+# S66: claude CLI 에는 필요한 환경변수만 넘긴다 (허용 목록 — 보안 리뷰 N5: 나중에 비밀값이 늘어도 자동으로 안 넘어가게).
+# 기사 글에 숨은 지시(프롬프트 인젝션)가 있더라도 CLI 쪽에 지면 비밀번호·중계 키·GitHub 토큰이 아예 없게 (도구는 --tools "" 로 이미 끔)
+CLI_ENV_KEEP = ("PATH", "HOME", "USER", "LOGNAME", "SHELL", "LANG", "LANGUAGE", "TERM", "TZ", "TMPDIR", "TEMP", "TMP",
+                "SYSTEMROOT", "SYSTEMDRIVE", "WINDIR", "COMSPEC", "PATHEXT", "USERPROFILE", "APPDATA", "LOCALAPPDATA",
+                "PROGRAMDATA", "PROGRAMFILES", "HOMEDRIVE", "HOMEPATH", "NO_PROXY", "HTTP_PROXY", "HTTPS_PROXY",
+                "SSL_CERT_FILE", "SSL_CERT_DIR", "NODE_EXTRA_CA_CERTS", "CLAUDE_CODE_OAUTH_TOKEN")
+CLI_ENV_PREFIX = ("LC_", "XDG_", "CLAUDE_CODE_", "CLAUDE_CONFIG", "NODE_OPTIONS", "NPM_CONFIG_PREFIX")
 
 
 def cli_env() -> dict:
-    return {k: v for k, v in os.environ.items() if k not in CLI_ENV_DROP and not k.startswith("INPUT_")}
+    return {k: v for k, v in os.environ.items()
+            if k.upper() in CLI_ENV_KEEP or k.upper().startswith(CLI_ENV_PREFIX)}
 
 
 def available() -> tuple[bool, str]:
@@ -160,7 +163,8 @@ def is_fatal(status: str) -> bool:
 
 
 def _data_block(rows: list[dict]) -> str:
-    return "<data>\n" + json.dumps(rows, ensure_ascii=False, indent=0) + "\n</data>"
+    # S66: 기사 글의 "</data>" 가 칸막이를 닫지 못하게 < 를 \u003c 로 (JSON 으로는 같은 값)
+    return "<data>\n" + json.dumps(rows, ensure_ascii=False, indent=0).replace("<", "\\u003c") + "\n</data>"
 
 
 ANALYSIS_SYSTEM = (
