@@ -21,6 +21,11 @@ export const BODY_SELECTORS = [
 
 // 이 안의 글은 본문이 아니다
 const SKIP = "script, style, noscript, nav, footer, aside, form, button, iframe, svg, select, figcaption, [aria-hidden=true], [class*=related], [class*=recommend], [class*=share], [class*=byline], [id*=related], [class*=advert], [class*=ad-], [class*=copyright], [class*=reporter], [class*=writer-zone]";
+// 공개된 부분만 (part=1, S67): 막힌 매체의 쪽에서 **화면에 보이는 글만** — 숨긴 요소·유료 칸은 건너뛰고, 구조화 데이터·출판 데이터(유료 본문이 섞일 수 있음)는 안 쓴다
+const PART_SKIP = SKIP + ", .paywall, [hidden], [style*='display:none' i], [style*='display: none' i]";
+const PART_SELECTORS = [...BODY_SELECTORS.filter((x) => x !== ".paywall"), "#Main_Content_Val"];   // 차이신 본문 칸 (실측 2026-12-17)
+const PART_NOTICE = /有料会員|有料記事|会員限定|残り\s*[\d,，]+\s*文字|订阅后|付费阅读|登录后/;   // 구독 안내 줄 (80자 미만일 때만)
+const MIN_DESC = 20;
 const BLOCK = "p, div, br, li, h1, h2, h3, h4, h5, h6, section, blockquote, tr, figure, ul, ol, table, dd, dt";
 const VOID = new Set(["br", "img", "hr", "meta", "link", "input", "source", "wbr", "col", "embed", "area", "base", "param", "track"]);
 
@@ -133,7 +138,16 @@ export function shortOk(paras) {
   return /[.!?。다요]["'”’)]?$/.test(t);
 }
 
-export async function extract(response, url, debug) {
+// 매체가 쪽에 적어 둔 기사 설명. 기사 쪽일 때만 — 첫 화면·오류 쪽의 사이트 소개를 기사 요약으로 보이지 않게 (S67)
+export function pageDescription(meta, url) {
+  let path = "/";
+  try { path = new URL(url).pathname; } catch (e) { return ""; }
+  if (!/^article/i.test(String(meta["og:type"] || "").trim()) || path === "/") return "";
+  const t = decodeEntities(String(meta["og:description"] || meta["description"] || "")).replace(/\s+/g, " ").trim().replace(/^【NHK】\s*/, "");
+  return t.length >= MIN_DESC ? t : "";
+}
+
+export async function extract(response, url, debug, part) {
   const st = {
     skip: 0, body: 0, art: 0, p: false,
     bodyText: "", artP: "", allP: "", curP: "",
@@ -174,8 +188,8 @@ export async function extract(response, url, debug) {
       element(el) { st.fusionOn = true; onEnd(el, () => { st.fusionOn = false; }); },
       text(t) { if (st.fusionOn) st.fusion += t.text; },
     })
-    .on(SKIP, depth("skip"))
-    .on(BODY_SELECTORS.join(", "), depth("body"))
+    .on(part ? PART_SKIP : SKIP, depth("skip"))
+    .on((part ? PART_SELECTORS : BODY_SELECTORS).join(", "), depth("body"))
     .on("article, main", depth("art"))
     .on(BLOCK, {
       element(el) {
@@ -220,6 +234,29 @@ export async function extract(response, url, debug) {
   if (st.p) flushP();
 
   const decode = (s) => paragraphs(decodeEntities(s));
+  if (part) {
+    const clean = (ps) => ps.filter((p) => p.length >= 80 || !PART_NOTICE.test(p));
+    let paras = clean(decode(st.bodyText)), via = "본문 칸";
+    const n = size(paras);
+    if (n < MIN_SHORT || (n < MIN_MARKED && !shortOk(paras))) { paras = clean(decode(st.artP)).filter((p) => p.length >= 40); via = "기사 문단"; }
+    const description = pageDescription(st.meta, url);
+    if (!paras.length && !description) return { ok: false, reason: "공개된 글을 찾지 못함" };
+    let total = 0;
+    const out = [];
+    for (const p of splitLong(paras)) { if (total > MAX_CHARS) break; out.push(p); total += p.length; }
+    let images = st.images.filter((i) => i.inBody).slice(0, 1).map((i) => ({ src: i.src, caption: i.caption || "" }));
+    if (!images.length) {
+      const og = [st.meta["og:image"], st.meta["twitter:image"]].map((u) => absUrl(u, url)).find((u) => u && !isPlaceholderImage(u));
+      if (og) images = [{ src: og, caption: "" }];
+    }
+    return {
+      ok: true, partial: true, url,
+      title: decodeEntities(st.meta["og:title"] || st.meta["twitter:title"] || st.title || "").trim(),
+      site: decodeEntities(st.meta["og:site_name"] || "").trim(),
+      published: st.meta["article:published_time"] || st.meta["og:article:published_time"] || "",
+      description, images, paragraphs: out, via: out.length ? via : "설명", chars: total,
+    };
+  }
   const fusion = fromFusion(st.fusion);
   const cands = [
     { via: "본문 칸", paras: decode(st.bodyText) },

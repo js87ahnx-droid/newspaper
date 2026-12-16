@@ -6,7 +6,7 @@ export default {
     const u = new URL(req.url);
     const html = await req.text();
     const r = await extract(new Response(html, { headers: { "content-type": "text/html; charset=utf-8" } }),
-      u.searchParams.get("url") || "https://x.test/", u.searchParams.has("debug"));
+      u.searchParams.get("url") || "https://x.test/", u.searchParams.has("debug"), u.searchParams.get("part") === "1");
     return new Response(JSON.stringify(r), { headers: { "content-type": "application/json" } });
   },
 };

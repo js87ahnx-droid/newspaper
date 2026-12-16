@@ -4,6 +4,7 @@
 // GET·POST /prefs  관심 학습값 (S30a, prefs.js)
 // GET·POST /reviews, POST /reviews/reset  편집 리뷰 (S38a, reviews.js)
 //   → 그 자리에서 원문을 받아 제목·사진(원 주소)·본문 문단만 JSON 으로 돌려준다.
+//   &part=1 (S67): 막힌 매체 중 쪽이 열리는 곳 — 화면에 보이는 앞부분과 매체 설명만 (partial: true)
 //   → 아무것도 저장·캐시하지 않는다 (응답에 no-store, Cloudflare 캐시도 끔, 로그에 본문 안 남김).
 //
 // 거부: 키가 없거나 다름(401) · 허용목록(domains.json = sources.yaml 의 site) 밖 주소(403) · 잘못된 주소(400)
@@ -173,7 +174,7 @@ export default {
     const type = got.res.headers.get("Content-Type") || "";
     if (type && !/html/i.test(type)) return json({ ok: false, reason: "기사 페이지가 아님" }, 422, h);
 
-    const art = await extract(got.res, got.url.toString(), !!env.DEBUG && new URL(req.url).searchParams.has("debug"));
+    const art = await extract(got.res, got.url.toString(), !!env.DEBUG && new URL(req.url).searchParams.has("debug"), new URL(req.url).searchParams.get("part") === "1");
     if (art.debug) return json(art, 200, h);
     if (!art.ok) return json({ ok: false, reason: art.reason, url: got.url.toString() }, 422, h);
     return json(art, 200, h);
