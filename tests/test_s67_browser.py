@@ -103,7 +103,7 @@ def test_partial_failure_and_unresolved_address(browser, tmp_path, monkeypatch):
     page.wait_for_selector("#reader .ft .rv-fail", state="attached")
     s = page.evaluate(ST)
     assert "원문 http 403" in s["status"] and s["title"] == "作り話の見出し" and s["ps"] == [], s
-    assert s["end"] == ["이 매체가 보낸 요약이 없습니다. 한국어 정리는 요약 탭에 있습니다."] and s["big"] == ASAHI, s
+    assert s["end"] == ["이 매체가 보낸 요약이 없습니다."] and s["big"] == ASAHI, s
     _close(page)
     _open_title(page, _sel(CAIXIN_G))
     s = page.evaluate(ST)
@@ -213,4 +213,32 @@ def test_teaser_and_front_lead_in_orig_window(browser, tmp_path, monkeypatch):
     v = _view(page)
     assert v["title"] == "옮김: Front made-u" and BORROWED not in "".join(v["ps"]) and len(_gets(seen)) == n, v
     assert not errors and not logs, (errors, logs)
+    ctx.close()
+
+
+def test_summary_tab_hint_only_with_ai_summary_and_old_relay(browser, tmp_path, monkeypatch):
+    """AI 정리가 있을 때만 요약 탭을 가리킨다. partial 표시가 없는 응답(옛 중계 서버)의 글은 쓰지 않는다."""
+    def mutate(ed):
+        _mutate(ed)
+        next(i for i in ed["sections"]["international"] if i["url"] == ASAHI)["llm"]["ko_summary"] = "지어낸 AI 요약입니다."
+    ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, _part((200, ARTICLE)), mutate=mutate)
+    _open_title(page, _sel(ASAHI))
+    page.wait_for_selector("#reader .ft .rv-fail", state="attached")
+    s = page.evaluate(ST)
+    assert s["ps"] == [] and s["end"] == ["이 매체가 보낸 요약이 없습니다. 한국어 정리는 요약 탭에 있습니다."] and not errors, s
+    ctx.close()
+
+
+def test_teaser_from_small_link_uses_original_title(browser, tmp_path, monkeypatch):
+    """AI 번역 제목이 글자인 작은 링크(분석)로 연 유료 맛보기도 원래 제목으로."""
+    url = "https://www.spiegel.de/wirtschaft/s67"
+
+    def mutate(ed):
+        ed["analysis"] = [{"id": "s67", "source": "Der Spiegel", "url": url, "title": "Erfundener Titel", "ko_title": "AI 가 옮긴 제목", "lead": "", "lang": "de", "lean": "중도",
+                           "paywall": True, "published": "2026-10-15T20:00:00+00:00", "country": "DE"}]
+    ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, _part((200, {**ARTICLE, "title": "Erfundener Titel", "site": "DER SPIEGEL"})), mutate=mutate)
+    page.evaluate("(u) => [...document.querySelectorAll('#flow a[data-art]')].find(a => a.getAttribute('data-read') === u).click()", url)
+    page.wait_for_selector(".readview .rv-tab")
+    page.click(".readview .rv-tab >> text=원문")
+    assert _view(page)["title"] == "Erfundener Titel" and not errors, errors
     ctx.close()

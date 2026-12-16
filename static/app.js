@@ -1354,6 +1354,7 @@
         function () { clearTimeout(timer); res({ ok: false, net: true }); });
     }).then(function (j) {
       delete INFLIGHT[key];
+      if (part && j && j.ok && !j.partial) j = { ok: false, reason: "앞부분만 보기를 지원하지 않는 중계 서버" };   // 옛 중계 서버는 숨은 본문까지 줄 수 있다 (구현 리뷰 2차 N1)
       if (j && j.ok && j.paragraphs && (j.paragraphs.length || (part && j.description))) FULL[key] = j;
       return j;
     });
@@ -1386,6 +1387,7 @@
     main.appendChild(linkBtn((j && j.ok && j.url) || href, "원래 기사 열기 ↗", true));
     return ps;
   }
+  function aiLead(root) { var l = root && root.querySelector(".lead"); return l && ["요약", "AI 요약"].indexOf(l.getAttribute("data-note")) >= 0 ? l : null; }   // AI 가 쓴 한국어 정리만
   function partKey(href, nodes) { return href + "|part|" + nodes.map(function (n) { return n.textContent; }).join("\n"); }   // 막힌 기사는 읽을 주소가 비어 있어 원래 주소 + 글로 (기사끼리 안 섞이게)
   function whenText(j) {
     var w = j && j.published ? new Date(j.published) : null;
@@ -1462,7 +1464,7 @@
     return { wrap: wrap, pane: p2 };
   }
   // 밀기 (S57 시안 C → S58: 창 전체에서): 손을 뗄 때 가로로 충분히 밀었으면 왼쪽 → 다음 장, 오른쪽 → 앞 장.
-  // 두 장 칸 아래 빈 창(짧은 "같은 사건 전문" 장)이나 위 막대에서 민 것도 받는다. 세로 스크롤·두 손가락 확대는 그대로
+  // 두 장 칸 아래 빈 창(짧은 "원문 일부" 장)이나 위 막대에서 민 것도 받는다. 세로 스크롤·두 손가락 확대는 그대로
   function swCur() {
     if (!reader || reader.hidden) return null;
     var w = reader.querySelector(".reader-body .sw");
@@ -1524,7 +1526,7 @@
     if (alt) alt.remove();
     var part = btn.getAttribute("data-part") || "", feed = btn.getAttribute("data-feed") || "";
     var orig = btn.getAttribute("data-ot") || (node.querySelector(":scope > .orig") || node.querySelector(".hl a") || {}).textContent || "";
-    var noFeed = btn.hasAttribute("data-nofeed") ? NO_FEED + " 한국어 정리는 요약 탭에 있습니다." : "";   // 정말 빈 요약일 때만 (구현 리뷰 B1)
+    var noFeed = btn.hasAttribute("data-nofeed") ? NO_FEED + (aiLead(node) ? " 한국어 정리는 요약 탭에 있습니다." : "") : "";   // 정말 빈 요약일 때만 (구현 리뷰 B1)
     var w = swipeWrap(node, url ? "전문" : "원문 일부");
     var src = btn.getAttribute("data-src") || "";
     var box = mk("section", "ft");
@@ -1757,8 +1759,7 @@
     var titleText = el.getAttribute("data-title") || el.getAttribute("data-ot") || (isBtn && art ? ((art.querySelector(".orig") || art.querySelector(".hl a") || el).textContent) : el.textContent);
     var part = el.getAttribute("data-part") || "", feed = el.getAttribute("data-feed") || "";
     // 지면 리드는 메타 줄 "원문" 단추로 열었고 AI 가 쓴 것일 때만 — 피드 리드는 다른 매체에서 빌린 것일 수 있다 (S67)
-    var leadEl = isBtn && art && el.closest(".meta") ? art.querySelector(".lead") : null;
-    if (leadEl && ["요약", "AI 요약"].indexOf(leadEl.getAttribute("data-note")) < 0) leadEl = null;
+    var leadEl = isBtn && art && el.closest(".meta") ? aiLead(art) : null;
     var view = mk("article", "readview");
     if (back) {
       var bb = mk("button", "rv-back", "← 돌아가기");
@@ -1792,7 +1793,7 @@
       }
       var alt = art && art.querySelector(":scope > .ft-alt");   // 같은 사건 전문 기사 (S54 ④)
       if (alt && !url) { var ac = alt.cloneNode(true); ac.hidden = false; main.appendChild(ac); }
-      translateInto(view, nodes, lang, seq, partKey(href, nodes));
+      translateInto(view, nodes, lang, seq, partKey(href, nodes) + "|p");   // 자세히 창과 같은 저장 칸
     };
     var fallback = function (why) {
       if (seq !== readSeq) return;
@@ -1800,12 +1801,15 @@
       status.className = "rv-status rv-fail";
       showPart(null);
     };
+    var ownTitle = function (j) { if (!el.getAttribute("data-ot") && j.title) h.textContent = cleanTitle(j.title, j.site || srcName); };   // 링크 글자가 AI 번역 제목일 수 있다
     if (!url && part && RD) {
       partBody(main, feed, null, href, true);
+      var wait = art && art.querySelector(":scope > .ft-alt");
+      if (wait) { var wc = wait.cloneNode(true); wc.hidden = false; main.appendChild(wc); }   // 기다리는 동안에도 같은 사건 기사
       fullText(part, true).then(function (j) {
         if (seq !== readSeq) return;
         if (!j || !j.ok) { fallback(failWhy(j) + "."); return; }
-        if (!el.getAttribute("data-ot") && j.title) h.textContent = cleanTitle(j.title, j.site || srcName);
+        ownTitle(j);
         status.textContent = [j.site, whenText(j)].filter(Boolean).join(" · ");
         showPart(j);
       });
@@ -1821,7 +1825,7 @@
         fallback(failWhy(j) + ".");
         return;
       }
-      if (isTeaser(j, el)) { status.textContent = [j.site, whenText(j)].filter(Boolean).join(" · "); showPart(j); return; }
+      if (isTeaser(j, el)) { ownTitle(j); status.textContent = [j.site, whenText(j)].filter(Boolean).join(" · "); showPart(j); return; }
       if (j.title) h.textContent = j.title;
       var when = j.published ? new Date(j.published) : null;
       status.textContent = [j.site, when && !isNaN(when) ? when.toLocaleString("ko-KR", { dateStyle: "medium", timeStyle: "short" }) : ""].filter(Boolean).join(" · ");
