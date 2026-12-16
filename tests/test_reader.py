@@ -150,7 +150,7 @@ def _click_orig(page, where):
     return page.evaluate("""(sel) => { const b = document.querySelector('#book .page .meta button.orig-btn' + sel);
         if (!b) return null; b.scrollIntoView(); b.click();
         return {read: b.getAttribute('data-read'), href: b.getAttribute('data-href'), lang: b.getAttribute('data-lang'),
-                src: b.getAttribute('data-src'), lead: (b.closest('article').querySelector('.lead') || {}).textContent || ''}; }""", where)
+                src: b.getAttribute('data-src'), feed: b.getAttribute('data-feed') || '', lead: (b.closest('article').querySelector('.lead') || {}).textContent || ''}; }""", where)
 
 
 def _view(page):
@@ -254,8 +254,8 @@ def test_failure_falls_back_to_feed_content(browser, tmp_path, monkeypatch, stat
     page.wait_for_selector(".readview .rv-link-big")
     v = _view(page)
     assert body["reason"] in v["status"] and v["big"] == b["href"]
-    if b["lead"].strip():
-        assert b["lead"].strip() in v["ps"]
+    if b["feed"]:                                            # S67: 지면 리드(빌린 것일 수 있음)가 아니라 그 기사 자신의 피드 요약
+        assert b["feed"] in v["ps"]
     assert len(calls) == 1                                   # 매체 실패는 다시 부르지 않는다 (한국 매체라 번역도 없음)
     assert errors == []
     ctx.close()

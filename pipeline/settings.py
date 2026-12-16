@@ -300,9 +300,12 @@ class Source(Strict):
     # 기사 주소 도메인 — 원문 재배열 중계(worker/)의 허용목록. 하위 도메인 포함 (S17)
     site: list[str] = Field(default_factory=list)
     reader: bool = True   # false: 중계 서버로 못 여는 매체(봇 차단·유료 벽·자바스크립트) — 누르면 바로 원문으로
+    partial: bool = False   # reader: false 인 매체 중 쪽은 열리는 곳 — 공개된 앞부분·매체 설명만 받는다 (S67)
 
     @model_validator(mode="after")
     def _enabled_needs_feed(self) -> "Source":
+        if self.partial and self.reader:
+            raise ValueError(f"{self.name}: partial 은 reader: false 인 매체에만")
         if self.enabled and not self.feeds:
             raise ValueError(f"{self.name}: enabled 인데 feeds 가 비어 있음")
         return self

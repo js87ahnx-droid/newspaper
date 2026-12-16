@@ -60,7 +60,7 @@ def test_blocked_second_page_alternatives_and_back_resets(browser, tmp_path, mon
     ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, lambda u, b=None: (200, ARTICLE), mutate=_blocked_and_paywall)
     _open_title(page, '[data-href*="world/x.html"]')
     s = page.evaluate(ST)
-    assert s and s["tabs"] == ["요약", "같은 사건 전문"], s
+    assert s and s["tabs"] == ["요약", "원문 일부"], s
     assert s["tabbable2"] == 0, s                                              # 안 보이는 장의 단추는 Tab 에서 빠짐 (리뷰 B1)
     page.evaluate("() => document.querySelectorAll('#reader .sw-tab')[1].click()")
     page.wait_for_timeout(500)
@@ -83,7 +83,7 @@ def test_failure_shows_alternatives_in_second_page(browser, tmp_path, monkeypatc
     _open_title(page, '[data-href*="spiegel.de/ausland/fail-x"]')
     page.wait_for_selector("#reader .ft .rv-fail", state="attached")
     r = page.evaluate("() => ({ tabs: [...document.querySelectorAll('#reader .sw-tab')].map(t => t.textContent), pay: !!document.querySelector('#reader .ft-pay'), link: !!document.querySelector('#reader .ft .rv-link-big') })")
-    assert r == {"tabs": ["요약", "전문"], "pay": True, "link": True}, r
+    assert r == {"tabs": ["요약", "원문 일부"], "pay": True, "link": True}, r
     assert not errors, errors
     ctx.close()
 

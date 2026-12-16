@@ -4,7 +4,8 @@
   둘 중 하나라도 없으면 지금처럼 원문 링크만 쓴다.
 - Google 뉴스 경유 주소(news.google.com/rss/articles/…)는 중계 서버가 받을 수 없으므로(허용목록 밖) 발행 때 원래 주소로 풀어 둔다.
   주소만 저장한다 (본문 아님).
-- sources.yaml 에서 reader: false 인 매체(봇 차단·유료 벽·자바스크립트 페이지 — 실측)는 누르면 바로 원문으로 간다.
+- sources.yaml 에서 reader: false 인 매체(봇 차단·유료 벽·자바스크립트 페이지 — 실측)는 본문을 요청하지 않고 원래 제목·매체 요약(피드)까지만 보인다.
+  그중 partial: true 인 매체는 쪽이 열리므로 공개된 앞부분만 받아 "원문 일부"로 보인다 (S67).
 """
 from __future__ import annotations
 
@@ -13,6 +14,7 @@ import os
 
 from .bodies import _decode_google, is_google
 from .settings import Sources
+from .textutil import cap_lead, clean_lead, trim_lead
 
 
 def config() -> dict | None:
@@ -23,7 +25,10 @@ def config() -> dict | None:
     return {"url": url, "key": key}
 
 
-def page_urls(edition: dict) -> list[str]:
+PARTIAL_MAX = 40   # 앞부분만 여는 매체의 이슈 기사 주소를 더 푸는 상한 (S67)
+
+
+def page_urls(edition: dict, sources: Sources | None = None) -> list[str]:
     """지면에 링크로 나가는 기사 주소: 각 이슈 대표 기사 + 입장 차이에 보이는 기사(그룹당 2건)."""
     items = [it for ps in edition["sections"].values() for it in ps] + edition.get("compare", [])
     urls = [it["url"] for it in items]
@@ -32,17 +37,20 @@ def page_urls(edition: dict) -> list[str]:
     urls += [e["url"] for c in op.get("compare", []) for g in c["groups"] for e in g["editorials"]]
     urls += [e["url"] for e in op.get("editorials", []) + op.get("columns", [])]
     # 분석·해설 면(S22c)·지정 칼럼(S22d)도 — 빠져 있어 Google 뉴스로 받는 조선비즈 지정 칼럼이 원문 창에서 못 열렸다 (S18)
-    urls += [a["url"] for a in (edition.get("analysis") or []) + (edition.get("picks") or [])]
+    urls += [a["url"] for a in (edition.get("analysis") or []) + (edition.get("picks") or []) + (edition.get("interviews") or [])]
     urls += [e["url"] for e in (edition.get("china") or {}).get("evidence", [])]   # 중국은 지금 근거 기사 (S37 — 인민일보는 Google 뉴스 경유)
     # 종합면 후보 (S47): 1면 메인이 될 만한 기사(1면, 또는 매체 머리기사·신문 지면에 오른 기사)의 후보만 — 전부 풀면 수백 건
     urls += [a["url"] for it in items if it in edition["sections"].get("front", []) or it.get("headline_by") or it.get("pages_by")
              for a in (it.get("angles") or [])[:8]]   # S49: 각도별로 고르면 7·8번째 후보도 실린다
+    if sources:   # 관점 줄 등에 나올 수 있는 partial 매체 기사 (차이신은 모두 Google 뉴스 경유, S67)
+        part = {s.name for s in sources.sources if s.partial}
+        urls += [a["url"] for it in items for a in it.get("articles", []) if a.get("source") in part][:PARTIAL_MAX]
     return list(dict.fromkeys(urls))
 
 
-def resolve_google(edition: dict, timeout: float = 20.0) -> dict:
+def resolve_google(edition: dict, timeout: float = 20.0, sources: Sources | None = None) -> dict:
     """지면의 Google 뉴스 주소를 원래 주소로 풀어 edition["read_urls"] 에 둔다. 실패한 주소는 원문 링크로만 남는다."""
-    g = [u for u in page_urls(edition) if is_google(u)]
+    g = [u for u in page_urls(edition, sources) if is_google(u)]
     dec = asyncio.run(_decode_google(g, timeout)) if g else {}
     edition["read_urls"] = {u: r for u, r in dec.items() if r}
     return {"google": len(g), "resolved": len(edition["read_urls"])}
@@ -61,6 +69,52 @@ def read_url_fn(edition: dict, sources: Sources):
         return url
 
     return read_url
+
+
+def part_url_fn(edition: dict, sources: Sources):
+    """템플릿용: (주소, 매체) → 공개된 앞부분만 받을 주소 (partial 매체만, 못 푼 Google 주소는 빈 값) (S67)."""
+    part = {s.name for s in sources.sources if s.partial}
+    mapped = edition.get("read_urls", {})
+
+    def part_url(url: str, source: str | None = None) -> str:
+        if not url or source not in part:
+            return ""
+        return mapped.get(url, "") if is_google(url) else url
+
+    return part_url
+
+
+def own_texts(edition: dict) -> dict[str, dict]:
+    """기사 주소 → 그 기사 **자신의** 원래 제목·피드 요약 (S67).
+    이슈의 lead 는 다른 매체 요약을 빌린 것일 수 있어(edit.best_lead) 쓰지 않고, 기사 행에서만 모은다."""
+    out: dict[str, dict] = {}
+
+    def add(rows) -> None:
+        for a in rows or []:
+            if not a.get("url"):
+                continue
+            o = out.setdefault(a["url"], {"title": "", "lead": ""})
+            o["title"] = o["title"] or (a.get("title") or "").strip()
+            o["lead"] = o["lead"] or trim_lead(cap_lead(clean_lead(a.get("lead") or "")))
+
+    def item(it: dict) -> None:
+        add(it.get("articles"))
+        for g in (it.get("stance") or {}).get("lean", []):
+            add(g["articles"])
+        for k in ("related", "angles"):
+            for x in it.get(k) or []:
+                item(x)
+
+    for it in [i for ps in edition["sections"].values() for i in ps] + (edition.get("compare") or []):
+        item(it)
+    op = edition.get("opinion") or {}
+    for c in op.get("compare", []):
+        for g in c["groups"]:
+            add(g["editorials"])
+    for rows in (op.get("editorials"), op.get("columns"), edition.get("analysis"), edition.get("interviews"), edition.get("picks"),
+                 (edition.get("china") or {}).get("evidence")):
+        add(rows)
+    return out
 
 
 ALT_MAX = 3   # 막힌 기사에 안내할 같은 사건 전문 기사 수 (S54 ④)

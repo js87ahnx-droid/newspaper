@@ -645,7 +645,7 @@ def cmd_publish(args: argparse.Namespace) -> int:
 
     if reader.config() and "read_urls" not in edition:
         # 원문 재배열 보기 (S17): Google 뉴스 경유 주소를 원래 주소로 풀어 둔다 (주소만 저장)
-        st = reader.resolve_google(edition)
+        st = reader.resolve_google(edition, sources=sources)
         write_atomic(ed_path, json.dumps(edition, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"원문 보기: Google 뉴스 주소 {st['resolved']}/{st['google']}건 풀림")
     if reader.config() and "read_alt" not in edition:

@@ -814,6 +814,10 @@ def render_html(edition: dict, cfg: Config, interests: Interests, sources: Sourc
     rc = reader_mod.config()
     client["reader"] = rc
     ctx["read_url"] = reader_mod.read_url_fn(edition, sources) if rc else (lambda url, source=None: "")
+    ctx["part_url"] = reader_mod.part_url_fn(edition, sources) if rc else (lambda url, source=None: "")   # 공개된 앞부분만 (S67)
+    own = reader_mod.own_texts(edition)
+    ctx["own_text"] = lambda url, k: own.get(url, {}).get(k, "")
+    ctx["partial_src"] = {x.name for x in sources.sources if x.partial}
     # S54 ④: 유료 매체(전문 칸 안내)와 막힌 기사의 대체 후보(같은 사건 전문 가능 기사 — 주소가 풀린 것만)
     ctx["paywall_src"] = {x.name for x in sources.sources if x.paywall}
     ctx["blocked_src"] = {x.name for x in sources.sources if not x.reader}

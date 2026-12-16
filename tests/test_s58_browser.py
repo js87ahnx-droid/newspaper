@@ -19,9 +19,9 @@ def test_swipe_back_from_short_alternatives_page(browser, tmp_path, monkeypatch)
     ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, lambda u, b=None: (200, ARTICLE), mutate=_blocked_and_paywall)
     page.set_viewport_size({"width": 390, "height": 844})
     page.wait_for_timeout(300)
-    _open_title(page, '[data-href*="world/x.html"]')                          # 막힌 매체 → 둘째 장 "같은 사건 전문"
+    _open_title(page, '[data-href*="world/x.html"]')                          # 막힌 매체 → 둘째 장 "원문 일부"(S67)
     page.wait_for_selector("#reader .sw")
-    assert page.evaluate("() => [...document.querySelectorAll('#reader .sw-tab')].map(t => t.textContent)") == ["요약", "같은 사건 전문"]
+    assert page.evaluate("() => [...document.querySelectorAll('#reader .sw-tab')].map(t => t.textContent)") == ["요약", "원문 일부"]
     page.evaluate("() => document.querySelectorAll('#reader .sw-tab')[1].click()")
     page.wait_for_timeout(200)
     r = page.evaluate("""() => { const p = document.querySelector('#reader .reader-panel').getBoundingClientRect(), w = document.querySelector('#reader .sw').getBoundingClientRect();

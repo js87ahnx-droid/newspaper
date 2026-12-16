@@ -112,7 +112,8 @@ def test_blocked_shows_alternatives_and_paywall_note(browser, tmp_path, monkeypa
     ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, lambda u, b=None: (200, LONG), mutate=_blocked_and_paywall)
     _open_title(page, '[data-href*="world/x.html"]')
     r = page.evaluate(READ)
-    assert not r["ft"] and r["alt"] == ["조선일보", "BBC"], r                 # 막힌 매체(Reuters) 빼고, 매체당 하나
+    assert r["h"] == ["요약", "원문 일부"] and "막아 두었습니다" in r["status"] and not _gets(seen)      # S67: 막혀도 원래 제목까지, 중계 서버 요청 0
+    assert r["alt"] == ["조선일보", "BBC"], r                 # 막힌 매체(Reuters) 빼고, 매체당 하나
     page.evaluate("() => document.querySelector('#reader .ft-alt button').click()")   # 대체 기사 → 원문 창
     page.wait_for_selector(".readview .rv-p")
     assert len(_gets(seen)) == 1
@@ -210,7 +211,7 @@ def test_alt_button_uses_its_own_title_and_noread_message(browser, tmp_path, mon
         c["source"], c["url"] = "조선일보", "https://news.google.com/rss/articles/unresolved-x"
     ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, lambda u, b=None: (502, {"ok": False, "reason": "원문 http 403"}), mutate=mutate)
     _open_title(page, '[data-href*="world/x.html"]')
-    assert "막아 두었습니다" in page.evaluate("() => document.querySelector('#reader .ft-alt .ft-why').textContent")
+    assert "막아 두었습니다" in page.evaluate("() => document.querySelector('#reader .ft .ft-why').textContent")
     page.evaluate("() => document.querySelector('#reader .ft-alt button').click()")       # 대체 기사도 실패
     page.wait_for_selector(".readview .rv-link-big")
     t = page.evaluate("() => document.querySelector('.readview .rv-title').textContent")
@@ -255,13 +256,14 @@ def test_no_full_section_for_china_and_wide_no_scroll(browser, tmp_path, monkeyp
     ctx.close()
 
 
-def test_paywall_short_teaser_counts_as_failure(browser, tmp_path, monkeypatch):
-    """S57: 유료 매체가 120자 미만만 주면(맛보기) 전문 대신 실패 안내 + 원래 기사 링크."""
+def test_paywall_short_teaser_shown_as_part(browser, tmp_path, monkeypatch):
+    """S57: 유료 매체가 120자 미만만 주면(맛보기) 전문이 아니다 → S67: "원문 일부"로 그 글까지 + 원래 기사 링크."""
     ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, lambda u, b=None: (200, ARTICLE), mutate=_blocked_and_paywall)
     _open_title(page, '[data-href*="spiegel.de/ausland/x"]')
-    page.wait_for_selector("#reader .ft .rv-fail", state="attached")
-    r = page.evaluate("() => ({ fail: document.querySelector('#reader .ft .rv-fail').textContent, ps: document.querySelectorAll('#reader .ft .rv-p').length, link: !!document.querySelector('#reader .ft .rv-link-big') })")
-    assert "유료 기사 앞부분만" in r["fail"] and r["ps"] == 0 and r["link"], r
+    page.wait_for_selector("#reader .ft .ft-end", state="attached")
+    r = page.evaluate("() => ({ tab: document.querySelectorAll('#reader .sw-tab')[1].textContent, labs: [...document.querySelectorAll('#reader .ft .ft-lab')].map(x => x.textContent), ps: [...document.querySelectorAll('#reader .ft .rv-p')].map(x => x.textContent), end: document.querySelector('#reader .ft .ft-end').textContent, link: !!document.querySelector('#reader .ft .rv-link-big') })")
+    assert r["tab"] == "원문 일부" and "공개된 앞부분" in r["labs"] and r["ps"][-3:] == ARTICLE["paragraphs"] and r["link"], r
+    assert r["end"].startswith("매체가 공개한 부분까지만"), r
     assert not errors, errors
     ctx.close()
 

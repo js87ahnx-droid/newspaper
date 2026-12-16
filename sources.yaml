@@ -573,6 +573,7 @@ sources:
     enabled: true
     site: [asahi.com]   # 기사 주소 도메인 (원문 재배열 중계 허용목록, S17)
     reader: false   # 실측 2026-10-17(S20c): 거의 모두 유료 기사(본문 300~780자 뒤 구독 안내) → 원문 링크로
+    partial: true   # 실측 2026-12-17(S67): 쪽은 열림 — 공개된 앞부분·설명만 "원문 일부"로
     langs: [ja]
     headline: [{kind: homepage, url: "https://www.asahi.com/"}]
     # 공식 피드에 리드·사진 없음. 사설 피드 없음 → Google 뉴스, 지면 사설 （社説） 만. 영어판 AJW 는 피드 없음
@@ -608,6 +609,7 @@ sources:
     enabled: true
     site: [news.web.nhk]   # 기사 주소 도메인 (원문 재배열 중계 허용목록, S17)
     reader: false   # 원문 재배열 실측 실패 2026-10-17: 본문을 자바스크립트로 불러옴 → 원문 링크로
+    partial: true   # 실측 2026-12-17(S67): 쪽은 열림 — 공개된 앞부분·설명만 "원문 일부"로
     headline: [{kind: homepage, url: "https://news.web.nhk/"}]
     feeds:
       - {section: top, url: "https://news.web.nhk/n-data/conf/na/rss/cat0.xml", main: true}
@@ -718,6 +720,7 @@ sources:
     enabled: true
     site: [caixin.com]   # 기사 주소 도메인 (원문 재배열 중계 허용목록, S17)
     reader: false   # 실측 2026-10-18: 본문 앞 1~2문단 뒤 유료 벽 → 원문 창은 한국어 요약 + 링크
+    partial: true   # 실측 2026-12-17(S67): 쪽은 열림 — 공개된 앞부분·설명만 "원문 일부"로
     langs: [zh]
     headline: [{kind: homepage, url: "https://www.caixin.com/"}]
     # 공식 RSS 없음(404). 수치 속보(database)·단신(mini)·독자 댓글 쪽(comment)은 검색에서 뺌. 영어판 Caixin Global 은 RSS 403·하루 1~10건

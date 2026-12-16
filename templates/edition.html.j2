@@ -1,5 +1,6 @@
-{# 원문 창으로 여는 기사 (S17b): 중계 서버로 읽을 주소(못 읽는 매체면 빈 값)·매체·언어 #}
-{% macro art(url, source, lang) %} data-art data-read="{{ read_url(url, source) }}" data-src="{{ source }}" data-lang="{{ lang }}"{% if source in paywall_src %} data-paywall="1"{% endif %}{% if reader_on and not read_url(url, source) and source not in blocked_src %} data-noread="addr"{% endif %}{% endmacro %}
+{# 원문 창으로 여는 기사 (S17b): 중계 서버로 읽을 주소(못 읽는 매체면 빈 값)·매체·언어.
+   S67: data-part = 공개된 앞부분만 받을 주소, data-ot·data-feed = 그 기사 자신의 원래 제목·피드 요약 (읽을 수 없는 기사와 main=true 인 메타 줄·관점 줄 단추에만 — 지면 크기) #}
+{% macro art(url, source, lang, main=false) %} data-art data-read="{{ read_url(url, source) }}" data-part="{{ part_url(url, source) }}" data-src="{{ source }}" data-lang="{{ lang }}"{% if main or not read_url(url, source) %}{% if own_text(url, "title") %} data-ot="{{ own_text(url, "title") }}"{% endif %}{% if own_text(url, "lead") %} data-feed="{{ own_text(url, "lead") }}"{% endif %}{% endif %}{% if source in paywall_src %} data-paywall="1"{% endif %}{% if reader_on and not read_url(url, source) and not part_url(url, source) and (source not in blocked_src or source in partial_src) %} data-noread="addr"{% endif %}{% endmacro %}
 {# 막힌 기사의 같은 사건 전문 가능 기사 (S54 ④): 지면에선 숨기고, 자세히 창·원문 창이 보여 준다 #}
 {% macro alt_list(it) %}{% set al = alts.get(it.issue_id) %}{% if al %}<div class="ft-alt" hidden><p class="ft-alt-h">같은 사건, 전문을 볼 수 있는 기사</p>{% for c in al %}<button type="button" class="orig-btn ft-alt-b" data-href="{{ real_url(c.url) }}" data-title="{{ c.title }}" lang="{{ c.lang }}"{{ art(c.url, c.source, c.lang) }}>{{ c.source }} · {{ c.title }}{% if c.paywall %} (유료){% endif %}</button>{% endfor %}</div>{% endif %}{% endmacro %}
 {# 경제 심화 해설 (S31c): 누르면 창으로. 원본은 단추 옆 template — 쪽 나누기에 안 잡히고 단신에도 따라감 #}
@@ -32,7 +33,7 @@
         <span class="src">{{ it.source }}</span>
         <span class="badge lean-{{ lean_class.get(it.lean, 'mid') }}">{{ it.lean }}</span>
         {% if it.headline_label %}<span class="hlb" title="그날 이 매체들이 1면·헤드라인으로 올림">{{ it.headline_label }}</span>{% endif %}
-        <button type="button" class="orig-btn" data-href="{{ real_url(it.url) }}"{{ art(it.url, it.source, v.lang) }}>원문{% if v.paywall %} (유료){% endif %}</button>
+        <button type="button" class="orig-btn" data-href="{{ real_url(it.url) }}"{{ art(it.url, it.source, v.lang, true) }}>원문{% if v.paywall %} (유료){% endif %}</button>
         {{ econ_btn(it, v) }}
       </div>
     </article>
@@ -110,7 +111,7 @@
       <div class="meta">
         {% if a.time %}<time class="tm">{{ a.time }}</time>{% endif %}
         <span class="src">{{ a.source }}</span> <span class="badge lean-{{ a.cls }}">{{ a.lean }}</span>
-        <button type="button" class="orig-btn" data-href="{{ real_url(a.url) }}"{{ art(a.url, a.source, a.lang) }}>원문{% if a.paywall %} (유료){% endif %}</button>
+        <button type="button" class="orig-btn" data-href="{{ real_url(a.url) }}"{{ art(a.url, a.source, a.lang, true) }}>원문{% if a.paywall %} (유료){% endif %}</button>
         <a class="link-btn" href="{{ real_url(a.url) }}" target="_blank" rel="noopener noreferrer">링크</a>
       </div>
     </article>
@@ -123,7 +124,7 @@
       <div class="meta">
         {% if a.time %}<time class="tm">{{ a.time }}</time>{% endif %}
         <span class="src">{{ a.source }}</span> <span class="badge lean-{{ a.cls }}">{{ a.lean }}</span>
-        <button type="button" class="orig-btn" data-href="{{ real_url(a.url) }}"{{ art(a.url, a.source, a.lang) }}>원문{% if a.paywall %} (유료){% endif %}</button>
+        <button type="button" class="orig-btn" data-href="{{ real_url(a.url) }}"{{ art(a.url, a.source, a.lang, true) }}>원문{% if a.paywall %} (유료){% endif %}</button>
         <a class="link-btn" href="{{ real_url(a.url) }}" target="_blank" rel="noopener noreferrer">링크</a>
       </div>
     </article>
@@ -191,7 +192,7 @@
         <div class="pkg-part"><h4><span>{{ n.i }}</span>무엇이 쟁점인가</h4><ul class="an-pts">{% for p in v.analysis.points %}<li>{{ p }}</li>{% endfor %}</ul></div>{% endif %}
         {% if it.stance_links %}{% set n.i = n.i + 1 %}
         <div class="pkg-part"><h4><span>{{ n.i }}</span>누가 뭐라 하나 <small>매체별 관점</small></h4>
-          <ul class="an-views" aria-label="매체별 관점">{% for s in it.stance_links %}<li><b>{{ s.source }}</b> {{ s.view }}{% if s.article %} <button type="button" class="view-orig" data-href="{{ real_url(s.article.url) }}"{{ art(s.article.url, s.article.source, s.article.lang) }} aria-label="{{ s.source }} 기사 원문">원문</button>{% endif %}</li>{% endfor %}</ul>
+          <ul class="an-views" aria-label="매체별 관점">{% for s in it.stance_links %}<li><b>{{ s.source }}</b> {{ s.view }}{% if s.article %} <button type="button" class="view-orig" data-href="{{ real_url(s.article.url) }}"{{ art(s.article.url, s.article.source, s.article.lang, true) }} aria-label="{{ s.source }} 기사 원문">원문</button>{% endif %}</li>{% endfor %}</ul>
         </div>{% endif %}
         {% if it.cmp_groups or (it.llm and it.llm.frame_summary) %}{% set n.i = n.i + 1 %}
         <div class="pkg-part"><h4><span>{{ n.i }}</span>입장 차이 <small>성향별 제목</small></h4>
@@ -221,7 +222,7 @@
       {% elif v.analysis %}
           {% if v.analysis.background %}<p class="an-bg"><b>배경</b> {{ v.analysis.background }}</p>{% endif %}
           {% if v.analysis.points %}<ul class="an-pts">{% for p in v.analysis.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
-          {% if it.stance_links %}<ul class="an-views" aria-label="매체별 관점">{% for s in it.stance_links %}<li><b>{{ s.source }}</b> {{ s.view }}{% if s.article %} <button type="button" class="view-orig" data-href="{{ real_url(s.article.url) }}"{{ art(s.article.url, s.article.source, s.article.lang) }} aria-label="{{ s.source }} 기사 원문">원문</button>{% endif %}</li>{% endfor %}</ul>{% endif %}
+          {% if it.stance_links %}<ul class="an-views" aria-label="매체별 관점">{% for s in it.stance_links %}<li><b>{{ s.source }}</b> {{ s.view }}{% if s.article %} <button type="button" class="view-orig" data-href="{{ real_url(s.article.url) }}"{{ art(s.article.url, s.article.source, s.article.lang, true) }} aria-label="{{ s.source }} 기사 원문">원문</button>{% endif %}</li>{% endfor %}</ul>{% endif %}
       {% endif %}
       {% if it.cmp_groups and not brief and not pkg %}
       <div class="cmp-inline" aria-label="성향별 보도">
@@ -276,7 +277,7 @@
         {% if it.days > 1 %}<span class="days">{{ it.days }}일째 보도</span>{% endif %}
         {% if it.coverage.sources > 1 %}<span class="cover" title="이 이슈를 다룬 매체 수·나라 수">{{ it.coverage.sources }}개 매체·{{ it.coverage.countries }}개국 보도</span>{% endif %}
         {% if it.stance and it.stance.note %}<span class="note">{{ it.stance.note }}</span>{% endif %}
-        <button type="button" class="orig-btn" data-href="{{ real_url(it.url) }}"{{ art(it.url, it.source, v.lang) }}>원문{% if v.paywall %} (유료){% endif %}</button>
+        <button type="button" class="orig-btn" data-href="{{ real_url(it.url) }}"{{ art(it.url, it.source, v.lang, true) }}>원문{% if v.paywall %} (유료){% endif %}</button>
         <a class="link-btn" href="{{ real_url(it.url) }}" target="_blank" rel="noopener noreferrer">링크</a>
         {{ econ_btn(it, v) }}
       </div>
