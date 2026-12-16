@@ -44,7 +44,8 @@ def page_urls(edition: dict, sources: Sources | None = None) -> list[str]:
              for a in (it.get("angles") or [])[:8]]   # S49: 각도별로 고르면 7·8번째 후보도 실린다
     if sources:   # 관점 줄 등에 나올 수 있는 partial 매체 기사 (차이신은 모두 Google 뉴스 경유, S67)
         part = {s.name for s in sources.sources if s.partial}
-        urls += [a["url"] for it in items for a in it.get("articles", []) if a.get("source") in part][:PARTIAL_MAX]
+        more = dict.fromkeys(a["url"] for it in items for a in it.get("articles", []) if a.get("source") in part and is_google(a["url"]))
+        urls += [u for u in more if u not in set(urls)][:PARTIAL_MAX]   # 풀어야 할 것만 센다
     return list(dict.fromkeys(urls))
 
 
@@ -86,6 +87,7 @@ def part_url_fn(edition: dict, sources: Sources):
 
 def own_texts(edition: dict) -> dict[str, dict]:
     """기사 주소 → 그 기사 **자신의** 원래 제목·피드 요약 (S67).
+    known: 요약 칸이 있는 행을 봤음 — 이때만 "보낸 요약이 없습니다"라고 말할 수 있다 (중국 근거 기사처럼 칸이 없는 행은 모름).
     이슈의 lead 는 다른 매체 요약을 빌린 것일 수 있어(edit.best_lead) 쓰지 않고, 기사 행에서만 모은다."""
     out: dict[str, dict] = {}
 
@@ -93,8 +95,9 @@ def own_texts(edition: dict) -> dict[str, dict]:
         for a in rows or []:
             if not a.get("url"):
                 continue
-            o = out.setdefault(a["url"], {"title": "", "lead": ""})
+            o = out.setdefault(a["url"], {"title": "", "lead": "", "known": False})
             o["title"] = o["title"] or (a.get("title") or "").strip()
+            o["known"] = o["known"] or "lead" in a
             o["lead"] = o["lead"] or trim_lead(cap_lead(clean_lead(a.get("lead") or "")))
 
     def item(it: dict) -> None:

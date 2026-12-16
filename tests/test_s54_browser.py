@@ -215,6 +215,7 @@ def test_alt_button_uses_its_own_title_and_noread_message(browser, tmp_path, mon
     page.evaluate("() => document.querySelector('#reader .ft-alt button').click()")       # 대체 기사도 실패
     page.wait_for_selector(".readview .rv-link-big")
     t = page.evaluate("() => document.querySelector('.readview .rv-title').textContent")
+    assert "보낸 요약이 없습니다" not in page.evaluate("() => document.querySelector('.readview').textContent")     # 모르는 것을 없다고 하지 않음 (S67 리뷰 B1)
     assert t == "대체 기사 하나", t                                                         # 막힌 원래 기사 제목이 아님
     _close(page)
     _open_title(page, '[data-href*="unresolved-x"]')

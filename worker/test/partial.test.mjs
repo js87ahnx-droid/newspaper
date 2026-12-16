@@ -18,7 +18,8 @@ test("보이는 앞부분만: 구조화 데이터·숨긴 글·유료 칸은 안
   const ld = `<script type="application/ld+json">${JSON.stringify({ articleBody: "숨은유료본문 " + line(9).repeat(5) })}</script>`;
   const r = await run(page(`<main><p>${line(1)}</p><p>${line(2)}</p>
     <p hidden>숨은유료본문 ${line(3)}</p><div style="display:none"><p>숨은유료본문 ${line(4)}</p></div>
-    <div style="color:red; display: none;"><p>숨은유료본문 ${line(5)}</p></div><div class="paywall"><p>숨은유료본문 ${line(6)}</p></div></main>`, { head: ld }));
+    <div style="color:red; display: none;"><p>숨은유료본문 ${line(5)}</p></div><div class="paywall"><p>숨은유료본문 ${line(6)}</p></div>
+    <template><p>숨은유료본문 ${line(7)}</p></template><div style="display :  none"><p>숨은유료본문 ${line(8)}</p></div><p style="visibility:hidden">숨은유료본문 ${line(9)}</p></main>`, { head: ld }));
   assert.equal(r.ok, true); assert.equal(r.partial, true);
   assert.deepEqual(r.paragraphs, [line(1), line(2)]);
   assert.equal(r.description, DESC);
@@ -68,4 +69,15 @@ test("사진은 첫 장만", async () => {
 test("part 없는 요청은 그대로 (설명·partial 없음)", async () => {
   const r = await run(page(`<main><p>${line(1)}</p></main>`), undefined, "");
   assert.deepEqual(Object.keys(r).sort(), ["ok", "reason"]);
+});
+
+test("index.js: part=1 을 추출기로 넘기고, 제목뿐이면 422", async () => {
+  const x = await unstable_dev("test/partial-index-harness.js", { vars: { READER_KEY: "k-test-123" }, experimental: { disableExperimentalWarning: true }, logLevel: "none" });
+  try {
+    const get = (u, q) => x.fetch("/?url=" + encodeURIComponent("https://www.asahi.com/articles/" + u) + q, { headers: { "X-Reader-Key": "k-test-123" } });
+    const ok = await get("desc.html", "&part=1");
+    assert.equal(ok.status, 200); assert.equal((await ok.json()).partial, true);
+    assert.equal((await get("desc.html", "")).status, 422);
+    assert.equal((await get("title.html", "&part=1")).status, 422);
+  } finally { await x.stop(); }
 });

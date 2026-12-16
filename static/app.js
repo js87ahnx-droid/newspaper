@@ -1524,7 +1524,7 @@
     if (alt) alt.remove();
     var part = btn.getAttribute("data-part") || "", feed = btn.getAttribute("data-feed") || "";
     var orig = btn.getAttribute("data-ot") || (node.querySelector(":scope > .orig") || node.querySelector(".hl a") || {}).textContent || "";
-    var noFeed = NO_FEED + " 한국어 정리는 요약 탭에 있습니다.";
+    var noFeed = btn.hasAttribute("data-nofeed") ? NO_FEED + " 한국어 정리는 요약 탭에 있습니다." : "";   // 정말 빈 요약일 때만 (구현 리뷰 B1)
     var w = swipeWrap(node, url ? "전문" : "원문 일부");
     var src = btn.getAttribute("data-src") || "";
     var box = mk("section", "ft");
@@ -1561,7 +1561,8 @@
         showPart(null);
         return;
       }
-      partBody(main, feed, null, href, true);   // 받는 동안에도 제목·요약은 바로
+      partBody(main, feed, null, href, true);   // 받는 동안에도 제목·요약은 바로, 같은 사건 기사도 (구현 리뷰 M3)
+      if (alt) { alt.hidden = false; main.appendChild(alt); }
       swSelect(w.wrap, 0, false);
       fullText(part, true).then(function (j) {
         if (!j || !j.ok) { failed(j); return; }
@@ -1784,7 +1785,7 @@
     // 본문을 다 못 가져올 때 (S67): 매체 요약(없으면 지면의 AI 요약)·공개된 앞부분·링크·같은 사건 기사
     var showPart = function (j) {
       var ai = !feed && !hasParas(j) && !(j && j.ok && j.description) && leadEl && leadEl.textContent.trim();
-      var nodes = [h].concat(partBody(main, feed, j, href, false, ai ? "" : NO_FEED));
+      var nodes = [h].concat(partBody(main, feed, j, href, false, !ai && el.hasAttribute("data-nofeed") ? NO_FEED : ""));
       if (ai) {   // 이미 한국어라 번역하지 않음
         main.insertBefore(mk("p", "rv-p", ai), main.firstChild);
         main.insertBefore(mk("p", "rv-note", leadEl.getAttribute("data-note")), main.firstChild);
@@ -1795,7 +1796,7 @@
     };
     var fallback = function (why) {
       if (seq !== readSeq) return;
-      status.textContent = why + (feed || leadEl ? " 피드에 실린 내용만 보여 드립니다." : "");
+      status.textContent = why + (feed ? " 피드에 실린 내용만 보여 드립니다." : "");
       status.className = "rv-status rv-fail";
       showPart(null);
     };

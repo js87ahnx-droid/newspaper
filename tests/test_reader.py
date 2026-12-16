@@ -250,12 +250,11 @@ def test_blocked_source_opens_window_with_feed_content(browser, tmp_path, monkey
 def test_failure_falls_back_to_feed_content(browser, tmp_path, monkeypatch, status, body):  # noqa: F811
     calls = []
     ctx, page, errors, _ = _open(browser, tmp_path, monkeypatch, lambda u, b=None: (calls.append(u), (status, body))[1])
-    b = _click_orig(page, '[data-lang="ko"]:not([data-read=""])')
+    b = _click_orig(page, '[data-lang="ko"][data-feed]:not([data-read=""])')
     page.wait_for_selector(".readview .rv-link-big")
     v = _view(page)
     assert body["reason"] in v["status"] and v["big"] == b["href"]
-    if b["feed"]:                                            # S67: 지면 리드(빌린 것일 수 있음)가 아니라 그 기사 자신의 피드 요약
-        assert b["feed"] in v["ps"]
+    assert b["feed"] and b["feed"] in v["ps"]                # S67: 지면 리드(빌린 것일 수 있음)가 아니라 그 기사 자신의 피드 요약
     assert len(calls) == 1                                   # 매체 실패는 다시 부르지 않는다 (한국 매체라 번역도 없음)
     assert errors == []
     ctx.close()

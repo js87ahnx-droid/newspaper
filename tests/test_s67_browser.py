@@ -162,3 +162,55 @@ def test_opinion_link_to_refused_publisher(browser, tmp_path, monkeypatch):
     v = page.evaluate("() => [document.querySelector('.readview .ft-lab').textContent, document.querySelector('.readview .rv-link-big').href]")
     assert v == ["매체가 쓴 요약", "https://www.nytimes.com/opinion/s67"] and _gets(seen) == [] and not errors, (v, errors)
     ctx.close()
+
+
+def test_partial_failure_keeps_own_feed_summary_and_alternatives_while_waiting(browser, tmp_path, monkeypatch):
+    def mutate(ed):
+        _mutate(ed)
+        it = next(i for i in ed["sections"]["international"] if i["url"] == ASAHI)
+        it["articles"][0]["lead"] = FEED
+        it["articles"].append({"id": "alt", "source": "조선일보", "url": "https://www.chosun.com/s67/", "title": "지어낸 대체 기사", "lang": "ko", "paywall": False, "lead": ""})
+    ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, _part((502, {"ok": False, "reason": "원문 http 403"})), mutate=mutate)
+    page.evaluate("() => { const of = window.fetch; window.fetch = (u, o) => String(u).includes('part=1') ? new Promise(r => { window.__go = () => r(of(u, o)); }) : of(u, o); }")
+    _open_title(page, _sel(ASAHI))
+    s = page.evaluate(ST)
+    assert s["status"] == "공개된 부분을 불러오는 중…" and s["ps"] == [FEED] and s["tr"] == [], s      # 기다리는 동안에도 제목·요약·대체 기사
+    n = "() => [...document.querySelectorAll('#reader .ft .ft-alt:not([hidden]) button')].length"
+    assert page.evaluate(n) == 1
+    page.evaluate("() => window.__go()")
+    page.wait_for_selector("#reader .ft .rv-fail", state="attached")
+    s = page.evaluate(ST)
+    assert s["ps"] == [FEED] and s["end"] == [] and page.evaluate(n) == 1 and not errors, s
+    ctx.close()
+
+
+def test_teaser_and_front_lead_in_orig_window(browser, tmp_path, monkeypatch):
+    """유료 맛보기는 원문 창에서도 일부로. 1면 메인의 "원문"도 AI 제목이 아니라 원래 제목. 휴대폰 가로 넘침·콘솔 오류 0."""
+    from tests.test_s54_browser import _blocked_and_paywall
+
+    def mutate(ed):
+        _blocked_and_paywall(ed)
+        for it in (i for ps in ed["sections"].values() for i in ps if i["source"] != "Der Spiegel"):   # 1면 메인은 어느 면에서든 뽑힐 수 있다
+            it["llm"] = {"ko_title": "AI 가 옮긴 제목"}
+            it["source"], it["lead"] = "New York Times", BORROWED
+            it["articles"] = [{"id": it["url"], "source": "New York Times", "url": it["url"], "title": "Front made-up", "lead": FEED, "lang": "en", "paywall": True}]
+            it["title"] = "Front made-up"
+    ctx, page, errors, seen = _open(browser, tmp_path, monkeypatch, _part((200, ARTICLE)), mutate=mutate)
+    logs = []
+    page.on("console", lambda m: logs.append(m.text) if m.type == "error" and "ERR_NAME_NOT_RESOLVED" not in m.text else None)   # 견본의 없는 사진 주소는 뺌
+    page.set_viewport_size({"width": 390, "height": 844})
+    page.wait_for_timeout(300)
+    page.evaluate(LINK, "https://www.spiegel.de/ausland/x")
+    page.wait_for_selector(".readview .ft-end")
+    v = page.evaluate("() => [[...document.querySelectorAll('.readview .ft-lab')].map(x => x.textContent), document.querySelector('.readview .ft-end').textContent]")
+    assert "공개된 앞부분" in v[0] and v[1].startswith("매체가 공개한 부분까지만"), v
+    m = page.evaluate("() => { const p = document.querySelector('#reader .reader-panel'); return [document.scrollingElement.scrollWidth - innerWidth, p.scrollWidth - p.clientWidth]; }")
+    assert max(m) <= 1, m
+    _close(page)
+    n = len(_gets(seen))
+    assert page.evaluate("() => { const b = document.querySelector('article.fz-lead .meta .orig-btn'); if (!b) return false; b.click(); return [b.getAttribute('data-src'), b.getAttribute('data-ot')]; }") == ["New York Times", "Front made-up"]
+    page.wait_for_selector(".readview .rv-tab")
+    v = _view(page)
+    assert v["title"] == "옮김: Front made-u" and BORROWED not in "".join(v["ps"]) and len(_gets(seen)) == n, v
+    assert not errors and not logs, (errors, logs)
+    ctx.close()

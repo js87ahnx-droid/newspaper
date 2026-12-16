@@ -43,16 +43,16 @@ def test_own_texts_never_borrowed():
         "opinion": {"compare": [{"groups": [{"editorials": [{"url": "e", "title": "E", "lead": LEAD}]}]}], "editorials": [], "columns": [{"url": "c", "title": "C", "lead": LEAD}]},
         "analysis": [{"url": "a", "title": "A", "lead": LEAD}], "interviews": [{"url": "i", "title": "I", "lead": LEAD}], "picks": [{"url": "p", "title": "P", "lead": LEAD}]}
     o = reader.own_texts(ed)
-    assert o["r"] == {"title": "R title", "lead": ""} and o["k"]["lead"] == ""
+    assert o["r"] == {"title": "R title", "lead": "", "known": True} and o["k"] == {"title": "열쇠 없음", "lead": "", "known": False}
     assert all(o[k]["lead"] == LEAD for k in "nqecaip")
 
 
 def test_page_urls_adds_interviews_and_partial_rows():
-    ed = {"sections": {"front": [{"url": "u", "articles": [{"url": f"x{i}", "source": "차이신"} for i in range(60)] + [{"url": "ny", "source": "New York Times"}]}]},
+    ed = {"sections": {"front": [{"url": "u", "articles": [{"url": f"https://www.asahi.com/{i}", "source": "아사히신문"} for i in range(50)] + [{"url": f"{G}{i // 2}", "source": "차이신"} for i in range(120)] + [{"url": "ny", "source": "New York Times"}]}]},
           "interviews": [{"url": "iv"}]}
     assert reader.page_urls(ed) == ["u", "iv"]
     got = reader.page_urls(ed, load_sources())
-    assert got[:2] == ["u", "iv"] and len(got) == 2 + reader.PARTIAL_MAX and "ny" not in got
+    assert got[:2] == ["u", "iv"] and len(got) == 2 + reader.PARTIAL_MAX and len(set(got)) == len(got) and all(u.startswith(G) for u in got[2:])
 
 
 def _attrs(html, href):
@@ -73,3 +73,30 @@ def test_page_attributes(tmp_path, monkeypatch, on):
     assert all(a["data-ot"] == "Made-up headline" and a["data-feed"].startswith("A made-up feed summary") for a in nyt)
     assert all(a["data-part"] == "" and (a.get("data-noread") == "addr") == on for a in cx)   # partial 인데 주소를 못 풂
     assert all("data-feed" not in a for a in cx)                                          # 이슈가 빌린 리드는 안 나감
+
+
+def test_page_attributes_on_opinion_analysis_and_stance(tmp_path, monkeypatch):
+    """작은 링크(논평·지정 칼럼·분석·입장 차이)에도 그 기사 자신의 제목·요약."""
+    from tests.test_render_browser import make_site
+    from tests.test_s54 import _op_edition
+    monkeypatch.setenv("READER_URL", "https://reader.test")
+    monkeypatch.setenv("READER_KEY", "k")
+    urls = {k: f"https://www.nytimes.com/{k}" for k in ("col", "an", "pick", "st")}
+
+    def mutate(ed):
+        _op_edition(ed)
+        base = ed["opinion"]["columns"][0]
+        row = lambda k: {**base, "id": k, "url": urls[k], "source": "New York Times", "lang": "en", "title": f"Invented {k}", "ko_title": f"지어낸 {k}", "lead": f"{LEAD} {k}."}  # noqa: E731
+        ed["opinion"]["columns"].insert(0, row("col"))
+        ed["analysis"], ed["picks"] = [row("an")], [row("pick")]
+        g = next(g for ps in ed["sections"].values() for it in ps for g in (it.get("stance") or {}).get("lean", []) if any(c["issue_id"] == it["issue_id"] for c in ed["compare"]))
+        for it in [i for ps in ed["sections"].values() for i in ps] + ed["compare"]:
+            for x in (it.get("stance") or {}).get("lean", []):
+                if x["articles"][0]["url"] == g["articles"][0]["url"] and x is not g:
+                    x["articles"][0] = {**row("st")}
+        g["articles"][0] = {**row("st")}
+    html = make_site(tmp_path, mutate=mutate).read_text(encoding="utf-8")
+    for k, u in urls.items():
+        rows = _attrs(html, u)
+        assert rows, k
+        assert all(a["data-ot"] == f"Invented {k}" and a["data-feed"] == f"{LEAD} {k}." for a in rows), (k, rows)

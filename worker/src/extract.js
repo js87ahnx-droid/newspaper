@@ -22,7 +22,8 @@ export const BODY_SELECTORS = [
 // 이 안의 글은 본문이 아니다
 const SKIP = "script, style, noscript, nav, footer, aside, form, button, iframe, svg, select, figcaption, [aria-hidden=true], [class*=related], [class*=recommend], [class*=share], [class*=byline], [id*=related], [class*=advert], [class*=ad-], [class*=copyright], [class*=reporter], [class*=writer-zone]";
 // 공개된 부분만 (part=1, S67): 막힌 매체의 쪽에서 **화면에 보이는 글만** — 숨긴 요소·유료 칸은 건너뛰고, 구조화 데이터·출판 데이터(유료 본문이 섞일 수 있음)는 안 쓴다
-const PART_SKIP = SKIP + ", .paywall, [hidden], [style*='display:none' i], [style*='display: none' i]";
+const PART_SKIP = SKIP + ", .paywall, template, [hidden]";
+const HIDDEN_STYLE = /display\s*:\s*none|visibility\s*:\s*hidden/i;   // 인라인 스타일로 숨긴 것 (띄어쓰기 상관없이)
 const PART_SELECTORS = [...BODY_SELECTORS.filter((x) => x !== ".paywall"), "#Main_Content_Val"];   // 차이신 본문 칸 (실측 2026-12-17)
 const PART_NOTICE = /有料会員|有料記事|会員限定|残り\s*[\d,，]+\s*文字|订阅后|付费阅读|登录后/;   // 구독 안내 줄 (80자 미만일 때만)
 const MIN_DESC = 20;
@@ -189,6 +190,7 @@ export async function extract(response, url, debug, part) {
       text(t) { if (st.fusionOn) st.fusion += t.text; },
     })
     .on(part ? PART_SKIP : SKIP, depth("skip"))
+    .on("[style]", { element(el) { if (part && HIDDEN_STYLE.test(el.getAttribute("style") || "") && onEnd(el, () => { st.skip--; })) st.skip++; } })
     .on((part ? PART_SELECTORS : BODY_SELECTORS).join(", "), depth("body"))
     .on("article, main", depth("art"))
     .on(BLOCK, {
