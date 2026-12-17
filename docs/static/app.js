@@ -1343,21 +1343,55 @@
   // 전문 받기 (S54 ④): 주소별로 이 탭 메모리에만 — 성공한 결과(FULL)와 받는 중인 요청(INFLIGHT). localStorage·지면 HTML 에 안 남김(D16).
   // 요청·20초 시간 초과·503 한 번 더는 여기서 스스로 — 창을 닫거나 돌아가도 요청은 끝까지 가고 결과가 남는다. 실패는 남기지 않아 다음에 다시 받음
   var FULL = {}, INFLIGHT = {}, TR = {};
-  function fullText(url) {
-    if (FULL[url]) return Promise.resolve(FULL[url]);
-    if (INFLIGHT[url]) return INFLIGHT[url];
+  function fullText(url, part) {   // part: 막힌 매체의 공개된 앞부분만 (S67) — 문단이 없어도 매체 설명이 있으면 성공
+    var key = (part ? "part|" : "") + url;
+    if (FULL[key]) return Promise.resolve(FULL[key]);
+    if (INFLIGHT[key]) return INFLIGHT[key];
     var ctrl = window.AbortController ? new AbortController() : null;
     var p = new Promise(function (res) {
       var timer = setTimeout(function () { if (ctrl) ctrl.abort(); res({ ok: false, timeout: true }); }, 20000);
-      relay("/?url=" + encodeURIComponent(url), null, null, ctrl ? ctrl.signal : undefined).then(function (j) { clearTimeout(timer); res(j || { ok: false }); },
+      relay("/?url=" + encodeURIComponent(url) + (part ? "&part=1" : ""), null, null, ctrl ? ctrl.signal : undefined).then(function (j) { clearTimeout(timer); res(j || { ok: false }); },
         function () { clearTimeout(timer); res({ ok: false, net: true }); });
     }).then(function (j) {
-      delete INFLIGHT[url];
-      if (j && j.ok && j.paragraphs && j.paragraphs.length) FULL[url] = j;
+      delete INFLIGHT[key];
+      if (part && j && j.ok && !j.partial) j = { ok: false, reason: "앞부분만 보기를 지원하지 않는 중계 서버" };   // 옛 중계 서버는 숨은 본문까지 줄 수 있다 (구현 리뷰 2차 N1)
+      if (j && j.ok && j.paragraphs && (j.paragraphs.length || (part && j.description))) FULL[key] = j;
       return j;
     });
-    INFLIGHT[url] = p;
+    INFLIGHT[key] = p;
     return p;
+  }
+  // ---------- 원문 일부 (S67 시안 A): 막힌 기사도 원래 제목 → 매체가 쓴 요약 → 공개된 앞부분까지 ----------
+  var PART_WAIT = "공개된 부분을 불러오는 중…", PART_END = "매체가 공개한 부분까지만 가져왔습니다. 이어지는 글이 있으면 원래 기사에서 볼 수 있습니다.",
+    PART_NOBODY = "본문은 매체 사이트에서만 볼 수 있습니다.", NO_FEED = "이 매체가 보낸 요약이 없습니다.", NO_ADDR = "원문 주소를 찾지 못했습니다.",
+    BLOCKED = "이 매체는 외부에서 본문을 읽지 못하게 막아 두었습니다.";
+  function hasParas(j) { return !!(j && j.ok && j.paragraphs && j.paragraphs.length); }
+  function isTeaser(j, el) { return hasParas(j) && el.getAttribute("data-paywall") === "1" && j.paragraphs.join("").length < 120; }   // 유료 매체가 준 짧은 맛보기 (S57)
+  function squash(t) { return String(t || "").replace(/[\s…]+|\.{3,}/g, ""); }
+  // main 을 비우고 요약·앞부분·안내·링크를 넣는다. 번역할 문단 요소들을 돌려준다. wait: 아직 받는 중 (끝 안내 없이)
+  function partBody(main, feed, j, href, wait, empty) {
+    main.innerHTML = "";
+    var ps = [], paras = hasParas(j) ? j.paragraphs : [], sum = String(feed || (j && j.ok && j.description) || "").trim();
+    if (sum && paras.length && squash(paras.join("")).indexOf(squash(sum).slice(0, 40)) >= 0) sum = "";   // 앞부분에 그대로 있는 요약은 되풀이하지 않음
+    var para = function (t) { var n = mk("p", "rv-p", t); ps.push(n); main.appendChild(n); };   // textContent 로만
+    if (sum) { main.appendChild(mk("p", "ft-lab", "매체가 쓴 요약")); para(sum); }
+    if (paras.length) {
+      main.appendChild(mk("p", "ft-lab", "공개된 앞부분"));
+      if (j.images && j.images.length) main.appendChild(figure(j.images[0]));
+      paras.forEach(para);
+      main.appendChild(mk("p", "ft-end", PART_END));
+    } else if (!wait) {
+      if (!sum && empty) main.appendChild(mk("p", "ft-end", empty));
+      if (j && j.ok) main.appendChild(mk("p", "ft-end", PART_NOBODY));
+    }
+    main.appendChild(linkBtn((j && j.ok && j.url) || href, "원래 기사 열기 ↗", true));
+    return ps;
+  }
+  function aiLead(root) { var l = root && root.querySelector(".lead"); return l && ["요약", "AI 요약"].indexOf(l.getAttribute("data-note")) >= 0 ? l : null; }   // AI 가 쓴 한국어 정리만
+  function partKey(href, nodes) { return href + "|part|" + nodes.map(function (n) { return n.textContent; }).join("\n"); }   // 막힌 기사는 읽을 주소가 비어 있어 원래 주소 + 글로 (기사끼리 안 섞이게)
+  function whenText(j) {
+    var w = j && j.published ? new Date(j.published) : null;
+    return w && !isNaN(w) ? w.toLocaleString("ko-KR", { dateStyle: "medium", timeStyle: "short" }) : "";
   }
   function failWhy(j) {
     return j && j.timeout ? "원문 사이트가 응답하지 않습니다" : j && j.net ? "연결하지 못했습니다"
@@ -1366,7 +1400,7 @@
   }
   // 자세히 창 두 장 (S55 시안 A → S57 시안 C): "요약 · 전문" 탭 + 두 장 중 한 장만 보인다. 옆으로 밀고 손을 떼거나 탭을 누르면
   // 다른 장으로 바뀌며 살짝 옆에서 나타난다(넘기는 중간 모습 없음 — 두 장 글이 맞붙어 잘려 보이지 않게).
-  // 전문을 받을 수 있으면 둘째 장에 본문, 못 받는 기사는 "같은 사건 전문"(대체 기사 목록), 둘 다 없으면 한 장 그대로
+  // 전문을 받을 수 있으면 둘째 장에 본문, 못 받는 기사는 "원문 일부"(원래 제목·매체 요약·공개된 앞부분 + 대체 기사 목록, S67)
   var swSeq = 0;
   var SW_MIN = 50;   // 이만큼(px) 옆으로 밀고, 세로보다 1.5배 넘게 가로로 밀어야 장을 바꾼다
   function swPanes(wrap) { return Array.prototype.slice.call(wrap.querySelectorAll(":scope > .sw-track > .sw-pane")); }
@@ -1430,7 +1464,7 @@
     return { wrap: wrap, pane: p2 };
   }
   // 밀기 (S57 시안 C → S58: 창 전체에서): 손을 뗄 때 가로로 충분히 밀었으면 왼쪽 → 다음 장, 오른쪽 → 앞 장.
-  // 두 장 칸 아래 빈 창(짧은 "같은 사건 전문" 장)이나 위 막대에서 민 것도 받는다. 세로 스크롤·두 손가락 확대는 그대로
+  // 두 장 칸 아래 빈 창(짧은 "원문 일부" 장)이나 위 막대에서 민 것도 받는다. 세로 스크롤·두 손가락 확대는 그대로
   function swCur() {
     if (!reader || reader.hidden) return null;
     var w = reader.querySelector(".reader-body .sw");
@@ -1480,7 +1514,7 @@
     var tail = m ? m[2].trim().toLowerCase() : "", name = String(site).trim().toLowerCase();
     return m && tail && (tail === name || tail.replace(/\s/g, "") === name.replace(/\s/g, "")) ? m[1] : t;   // 꼬리가 매체 이름과 같을 때만 (리뷰 N4)
   }
-  // 자세히 창 전문 (S54 시안 C → S55 시안 A 두 장): 뉴스 기사의 메타 줄 첫 "원문" 단추가 읽을 수 있으면 둘째 장에 본문, 못 읽으면 같은 사건 전문 기사 목록
+  // 자세히 창 전문 (S54 시안 C → S55 시안 A 두 장): 뉴스 기사의 메타 줄 첫 "원문" 단추가 읽을 수 있으면 둘째 장에 본문, 못 읽으면 "원문 일부"(S67) + 같은 사건 전문 기사 목록
   function addFull(node) {
     if (!RD || !node.matches("article.item")) return;
     var sec = node.getAttribute("data-section");
@@ -1490,18 +1524,10 @@
     var alt = node.querySelector(":scope > .ft-alt");
     var url = btn.getAttribute("data-read");
     if (alt) alt.remove();
-    if (!url) {
-      if (!alt) return;
-      var w0 = swipeWrap(node, "같은 사건 전문");
-      var box0 = mk("section", "ft ft-alt-pane");
-      alt.hidden = false;
-      alt.insertBefore(mk("p", "ft-why", btn.getAttribute("data-noread") === "addr" ? "원문 주소를 찾지 못했습니다." : "이 매체는 외부에서 본문을 읽지 못하게 막아 두었습니다."), alt.firstChild);
-      box0.appendChild(alt);
-      w0.pane.appendChild(box0);
-      swSelect(w0.wrap, 0, false);   // 넣은 단추도 안 보이는 장이면 Tab 에서 뺀다 (리뷰 B1)
-      return;
-    }
-    var w = swipeWrap(node, "전문");
+    var part = btn.getAttribute("data-part") || "", feed = btn.getAttribute("data-feed") || "";
+    var orig = btn.getAttribute("data-ot") || (node.querySelector(":scope > .orig") || node.querySelector(".hl a") || {}).textContent || "";
+    var noFeed = btn.hasAttribute("data-nofeed") ? NO_FEED + (aiLead(node) ? " 한국어 정리는 요약 탭에 있습니다." : "") : "";   // 정말 빈 요약일 때만 (구현 리뷰 B1)
+    var w = swipeWrap(node, url ? "전문" : "원문 일부");
     var src = btn.getAttribute("data-src") || "";
     var box = mk("section", "ft");
     var h = mk("h4", "ft-title", (node.querySelector(".hl a") || {}).textContent || "");
@@ -1512,25 +1538,45 @@
     meta.appendChild(srcEl);
     meta.appendChild(linkBtn(href, "원래 기사 ↗"));
     box.appendChild(meta);
-    if (btn.getAttribute("data-paywall") === "1") box.appendChild(mk("p", "ft-pay", "유료 매체 — 앞부분만 보일 수 있음"));
-    var status = mk("p", "rv-status", "전문을 불러오는 중…");
+    if (url && btn.getAttribute("data-paywall") === "1") box.appendChild(mk("p", "ft-pay", "유료 매체 — 앞부분만 보일 수 있음"));
+    var status = mk("p", "rv-status", url ? "전문을 불러오는 중…" : PART_WAIT);
     status.setAttribute("role", "status");
     box.appendChild(status);
     var main = mk("div", "ft-body");
     box.appendChild(main);
     w.pane.appendChild(box);
-    swSelect(w.wrap, 0, false);   // 받는 동안의 "원래 기사" 링크도 Tab 에서 빼기 (리뷰 B1)
-    fullText(url).then(function (j) {
-      if (j && j.ok && btn.getAttribute("data-paywall") === "1" && (j.paragraphs || []).join("").length < 120)
-        j = { ok: false, reason: "유료 기사 앞부분만 받음" };   // 짧은 속보 받기(S57)가 유료 매체 맛보기를 전문으로 보이지 않게 — 같은 사건 전문으로
-      if (!j || !j.ok || !j.paragraphs || !j.paragraphs.length) {
-        status.textContent = failWhy(j) + ".";
-        status.className = "rv-status rv-fail";
-        main.appendChild(linkBtn(href, "원래 기사 열기 ↗", true));
-        if (alt) { alt.hidden = false; main.appendChild(alt); }   // 받기 실패면 같은 사건 전문 기사도 (리뷰 M6)
-        swSelect(w.wrap, +(w.wrap.getAttribute("data-k") || 0), false);
+    // 원문 일부: 원래 제목·요약·(앞부분)·안내·링크, 그 아래 같은 사건 기사. 외국어는 번역 단추 하나
+    var showPart = function (j) {
+      w.wrap.querySelectorAll(":scope > .sw-tabs > .sw-tab")[1].textContent = "원문 일부";
+      h.textContent = orig; h.setAttribute("lang", lang);
+      var ps = partBody(main, feed, j, href, false, noFeed);
+      if (alt) { alt.hidden = false; main.appendChild(alt); }
+      if (lang !== "ko") translateButton(box, main, [h].concat(ps), lang, partKey(href, [h].concat(ps)));
+      swSelect(w.wrap, +(w.wrap.getAttribute("data-k") || 0), false);   // 새로 넣은 단추도 안 보이는 장이면 Tab 에서 빼기
+    };
+    var failed = function (j) { status.textContent = failWhy(j) + "."; status.className = "rv-status rv-fail"; showPart(null); };
+    if (!url) {
+      h.textContent = orig; h.setAttribute("lang", lang);
+      if (!part) {
+        status.textContent = btn.getAttribute("data-noread") === "addr" ? NO_ADDR : BLOCKED;
+        status.className = "rv-status ft-why";
+        showPart(null);
         return;
       }
+      partBody(main, feed, null, href, true);   // 받는 동안에도 제목·요약은 바로, 같은 사건 기사도 (구현 리뷰 M3)
+      if (alt) { alt.hidden = false; main.appendChild(alt); }
+      swSelect(w.wrap, 0, false);
+      fullText(part, true).then(function (j) {
+        if (!j || !j.ok) { failed(j); return; }
+        status.textContent = whenText(j); status.hidden = !status.textContent;
+        showPart(j);
+      });
+      return;
+    }
+    swSelect(w.wrap, 0, false);   // 받는 동안의 "원래 기사" 링크도 Tab 에서 빼기 (리뷰 B1)
+    fullText(url).then(function (j) {
+      if (!hasParas(j)) { failed(j); return; }
+      if (isTeaser(j, btn)) { status.textContent = whenText(j); status.hidden = !status.textContent; showPart(j); return; }   // 유료 매체 맛보기는 전문이 아니라 일부로 (S57 → S67)
       if (j.title) { h.textContent = cleanTitle(j.title, j.site || src); h.setAttribute("lang", lang); }
       var when = j.published ? new Date(j.published) : null;
       status.textContent = when && !isNaN(when) ? when.toLocaleString("ko-KR", { dateStyle: "medium", timeStyle: "short" }) : "";
@@ -1710,8 +1756,10 @@
     var lang = el.getAttribute("data-lang") || "ko", srcName = el.getAttribute("data-src") || "";
     var art = el.closest("article.item, article.fz-art");   // 1면 메인 기사(S26)도
     var isBtn = el.tagName !== "A" && !el.hasAttribute("data-title");   // 메타 줄 "원문" 단추면 그 기사의 (원)제목·리드를 쓴다 — 대체 기사 단추(S54)는 제 제목
-    var titleText = el.getAttribute("data-title") || (isBtn && art ? ((art.querySelector(".orig") || art.querySelector(".hl a") || el).textContent) : el.textContent);
-    var leadEl = isBtn && art ? art.querySelector(".lead") : null;
+    var titleText = el.getAttribute("data-title") || el.getAttribute("data-ot") || (isBtn && art ? ((art.querySelector(".orig") || art.querySelector(".hl a") || el).textContent) : el.textContent);
+    var part = el.getAttribute("data-part") || "", feed = el.getAttribute("data-feed") || "";
+    // 지면 리드는 메타 줄 "원문" 단추로 열었고 AI 가 쓴 것일 때만 — 피드 리드는 다른 매체에서 빌린 것일 수 있다 (S67)
+    var leadEl = isBtn && art && el.closest(".meta") ? aiLead(art) : null;
     var view = mk("article", "readview");
     if (back) {
       var bb = mk("button", "rv-back", "← 돌아가기");
@@ -1725,7 +1773,7 @@
     view.appendChild(top);
     var h = mk("h2", "rv-title", titleText.trim());
     view.appendChild(h);
-    var status = mk("p", "rv-status", url && RD ? "원문을 불러오는 중…" : "");
+    var status = mk("p", "rv-status", url && RD ? "원문을 불러오는 중…" : part && RD ? PART_WAIT : "");
     status.setAttribute("role", "status");   // 불러오는 중·실패 안내를 스크린리더가 읽게 (S29d 점검)
     view.appendChild(status);
     var main = mk("div", "rv-body");
@@ -1735,36 +1783,49 @@
     reader.setAttribute("aria-label", "원문 보기");
     showReader();
     var seq = ++readSeq;
-    // 본문을 못 가져올 때: 피드 리드(또는 AI 정리)와 안내, 링크
+    // 본문을 다 못 가져올 때 (S67): 매체 요약(없으면 지면의 AI 요약)·공개된 앞부분·링크·같은 사건 기사
+    var showPart = function (j) {
+      var ai = !feed && !hasParas(j) && !(j && j.ok && j.description) && leadEl && leadEl.textContent.trim();
+      var nodes = [h].concat(partBody(main, feed, j, href, false, !ai && el.hasAttribute("data-nofeed") ? NO_FEED : ""));
+      if (ai) {   // 이미 한국어라 번역하지 않음
+        main.insertBefore(mk("p", "rv-p", ai), main.firstChild);
+        main.insertBefore(mk("p", "rv-note", leadEl.getAttribute("data-note")), main.firstChild);
+      }
+      var alt = art && art.querySelector(":scope > .ft-alt");   // 같은 사건 전문 기사 (S54 ④)
+      if (alt && !url) { var ac = alt.cloneNode(true); ac.hidden = false; main.appendChild(ac); }
+      translateInto(view, nodes, lang, seq, partKey(href, nodes) + "|p");   // 자세히 창과 같은 저장 칸
+    };
     var fallback = function (why) {
       if (seq !== readSeq) return;
-      status.textContent = why;
+      status.textContent = why + (feed ? " 피드에 실린 내용만 보여 드립니다." : "");
       status.className = "rv-status rv-fail";
-      var nodes = [h];
-      if (leadEl && leadEl.textContent.trim()) {
-        var note = leadEl.getAttribute("data-note");
-        if (note) main.appendChild(mk("p", "rv-note", note));
-        var lp = mk("p", "rv-p", leadEl.textContent.trim());
-        main.appendChild(lp);
-        if (!note) nodes.push(lp);   // AI 정리·요약은 이미 한국어
-      }
-      main.appendChild(linkBtn(href, "원래 기사 열기 ↗", true));
-      var alt = art && art.querySelector(":scope > .ft-alt");   // 같은 사건 전문 기사 (S54 ④)
-      if (alt && !url) { var ac = alt.cloneNode(true); ac.hidden = false; var why = ac.querySelector(".ft-why"); if (why) why.remove(); main.appendChild(ac); }
-      translateInto(view, nodes, lang, seq, (url || href) + "|feed|" + nodes.map(function (n) { return n.textContent; }).join("").length);
+      showPart(null);
     };
+    var ownTitle = function (j) { if (!el.getAttribute("data-ot") && j.title) h.textContent = cleanTitle(j.title, j.site || srcName); };   // 링크 글자가 AI 번역 제목일 수 있다
+    if (!url && part && RD) {
+      partBody(main, feed, null, href, true);
+      var wait = art && art.querySelector(":scope > .ft-alt");
+      if (wait) { var wc = wait.cloneNode(true); wc.hidden = false; main.appendChild(wc); }   // 기다리는 동안에도 같은 사건 기사
+      fullText(part, true).then(function (j) {
+        if (seq !== readSeq) return;
+        if (!j || !j.ok) { fallback(failWhy(j) + "."); return; }
+        ownTitle(j);
+        status.textContent = [j.site, whenText(j)].filter(Boolean).join(" · ");
+        showPart(j);
+      });
+      return;
+    }
     if (!url || !RD) {
-      fallback(RD && url === "" ? (el.getAttribute("data-noread") === "addr" ? "원문 주소를 찾지 못했습니다. 피드에 실린 내용만 보여 드립니다."
-                                   : "이 매체는 외부에서 본문을 읽지 못하게 막아 두었습니다(유료 구독·봇 차단). 피드에 실린 내용만 보여 드립니다.")
-                                 : "본문을 불러올 수 없어 피드에 실린 내용만 보여 드립니다.");
+      fallback(RD && url === "" ? (el.getAttribute("data-noread") === "addr" ? NO_ADDR : BLOCKED) : "본문을 불러올 수 없습니다.");
       return;
     }
     fullText(url).then(function (j) {   // 자세히 창 전문과 같은 요청·결과를 같이 쓴다 (S54)
       if (seq !== readSeq) return;
       if (!j || !j.ok || !j.paragraphs || !j.paragraphs.length) {
-        fallback(failWhy(j) + ". 피드에 실린 내용만 보여 드립니다.");
+        fallback(failWhy(j) + ".");
         return;
       }
+      if (isTeaser(j, el)) { ownTitle(j); status.textContent = [j.site, whenText(j)].filter(Boolean).join(" · "); showPart(j); return; }
       if (j.title) h.textContent = j.title;
       var when = j.published ? new Date(j.published) : null;
       status.textContent = [j.site, when && !isNaN(when) ? when.toLocaleString("ko-KR", { dateStyle: "medium", timeStyle: "short" }) : ""].filter(Boolean).join(" · ");

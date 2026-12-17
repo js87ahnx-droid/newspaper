@@ -641,6 +641,9 @@ body.ed-curated .page-inner .item::after { content: ""; display: block; clear: b
 .ft-title { font-family: var(--serif); font-size: 1.25em; line-height: 1.4; margin: 2px 0 4px; }
 .ft-meta { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 0.85em; color: var(--muted); }
 .ft-src { font-weight: 700; color: var(--ink); }
+/* S67 원문 일부: 칸 이름(매체가 쓴 요약·공개된 앞부분)과 끝 안내 */
+.ft-lab { margin: 14px 0 2px; font-size: 12px; font-weight: 700; color: var(--muted); }
+.ft-end { margin: 12px 0 10px; padding-top: 8px; border-top: 1px dashed var(--rule); font-size: 12px; color: var(--muted); }
 /* S55 ②③ 논평면 1편 덩어리: 같은 묶음(data-group)의 이어지는 덩어리만 위 테두리·여백 없이 붙여 한 목록처럼. 다른 묶음이 끼면 "(계속)" 소제목(app.js) */
 .oplist[data-group="ed"]:has(+ .op-cont[data-group="ed"]), .oplist[data-group="col"]:has(+ .op-cont[data-group="col"]) { border-bottom: 0; padding-bottom: 0; }
 .oplist[data-group="ed"]:has(+ .op-cont[data-group="ed"]) li:last-child, .oplist[data-group="col"]:has(+ .op-cont[data-group="col"]) li:last-child { border-bottom: 1px dotted var(--rule); }
