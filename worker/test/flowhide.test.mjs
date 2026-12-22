@@ -32,7 +32,7 @@ test("늦게 다시 온 같은 변경은 무시 — 다른 기기의 되돌리�
   const env = { PREFS: kv() }, a = op("t1");
   await post(env, a);
   await post(env, op("t1", false));
-  await post(env, a);
+  assert.deepEqual((await post(env, a)).body, { ok: true, now: { t1: false } });   // 지금 상태를 알려 준다
   assert.deepEqual(await hidden(env), []);
   await post(env, op("t1"));
   assert.deepEqual(await hidden(env), ["t1"]);

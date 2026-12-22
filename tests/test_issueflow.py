@@ -225,7 +225,7 @@ def test_redo_split_group_stays_split(tmp_path):
     assert [(t["id"], t["name"]) for t in led(tmp_path)["threads"]] == [("t1", "새 이름 파업"), ("t2", "라온군 산불")]
 
 
-@pytest.mark.parametrize("bad", [{"topic": ["society"]}, {"thread": ["t1"]}, {"name": 3}, {"line": {}}, {"ids": "1"}, {"ids": [[1]]}])
+@pytest.mark.parametrize("bad", [{"topic": ["society"]}, {"thread": ["t1"]}, {"name": 3}, {"line": {}}, {"ids": "1"}, {"ids": [[1]]}, {"ids": ["²"]}, {"ids": ["١"]}])
 def test_wrong_types_never_crash(tmp_path, bad):
     write(tmp_path, "2026-12-01", iss("a"))
     assert run(tmp_path, "2026-12-01", ai([{**g([1]), **bad}]))[0] == 0
@@ -258,3 +258,38 @@ def test_garbled_fill_day_does_not_stop_today(tmp_path):
     log = []
     run(tmp_path, "2026-12-04", ai(None, log=log))
     assert len(log) == 1 and led(tmp_path)["days"]["2026-12-04"] == "word"
+
+
+def test_same_name_without_id_joins(tmp_path):
+    """AI 가 id 를 빠뜨려도 이름이 똑같으면 그 사안에 잇는다 — 뒤에 생긴 사안에도 (구현 리뷰 2차 M2)."""
+    for d in (1, 2, 3):
+        write(tmp_path, f"2026-12-0{d}", iss(f"a{d}"))
+    run(tmp_path, "2026-12-02", ai([g([1])]))
+    run(tmp_path, "2026-12-03", ai([g([1])]))
+    run(tmp_path, "2026-12-01", ai([g([1])]))
+    assert [[e["date"][-2:] for e in t["events"]] for t in led(tmp_path)["threads"]] == [["01", "02", "03"]]
+
+
+def test_heavy_fill_day_does_not_block_today(tmp_path):
+    """메우는 날이 시간 초과여도 오늘 호는 AI 로 해 보고, 남은 메우기는 안 한다 (구현 리뷰 2차 M3)."""
+    import subprocess
+    for d in (1, 2, 3, 4):
+        write(tmp_path, f"2026-12-0{d}", iss("a"))
+    run(tmp_path, "2026-12-01", ai([]))
+    good, n = ai([g([1])]), []
+
+    def r(p):
+        n.append(1)
+        if len(n) == 1:
+            raise subprocess.TimeoutExpired("claude", 300)
+        return good(p)
+    run(tmp_path, "2026-12-04", r)
+    assert led(tmp_path)["days"] == {"2026-12-01": "ai", "2026-12-02": "word", "2026-12-03": "word", "2026-12-04": "ai"} and len(n) == 2
+
+
+def test_from_reports_missing_days(tmp_path):
+    write(tmp_path, "2026-12-03", iss("a"))
+    assert run(tmp_path, "2026-12-01", ai([]), start="2026-12-03")[0] == 1
+    assert run(tmp_path, "2026-12-01", ai([]), start="2026-11-30")[0] == 1
+    code, notes = run(tmp_path, "2026-12-03", ai([]), start="2026-12-01")
+    assert code == 0 and "2026-12-01, 2026-12-02" in notes[0]

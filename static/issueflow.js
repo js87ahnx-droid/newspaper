@@ -76,14 +76,21 @@
     return fetch(RD.url + "/flow-hide", { method: method, body: body, keepalive: method === "POST", cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer",
       headers: body ? { "X-Reader-Key": RD.key, "Content-Type": "application/json" } : { "X-Reader-Key": RD.key } });
   }
-  function done(ops) {
+  function done(ops, now) {   // now = 서버가 알려 준 지금 상태. 이어서 받는 목록은 1분쯤 옛 값일 수 있어 이것을 이 기기 값으로 삼는다
     var s = read();
-    ops.forEach(function (o) { if (s.pending[o.id] && s.pending[o.id].k === o.k) delete s.pending[o.id]; });
+    now = obj(now);
+    ops.forEach(function (o) {
+      if (!s.pending[o.id] || s.pending[o.id].k !== o.k) return;
+      delete s.pending[o.id];
+      if (typeof now[o.id] !== "boolean") return;
+      if (now[o.id]) s.hidden[o.id] = s.hidden[o.id] || o.n; else delete s.hidden[o.id];
+      s.at[o.id] = Date.now();
+    });
     write(s);
   }
   function post(ops) {   // → true 면 이 묶음은 끝남(보냈거나 버림)
     return req("POST", JSON.stringify({ v: 1, ops: ops })).then(function (r) {
-      if (r.ok) { done(ops); return true; }
+      if (r.ok) return r.json().catch(function () { return {}; }).then(function (j) { done(ops, j && j.now); draw(); return true; });
       if (r.status !== 400) return false;
       if (ops.length === 1) { done(ops); return true; }   // 서버가 못 받는 변경 하나 — 버림
       return ops.reduce(function (p, o) { return p.then(function (ok) { return ok && post([o]); }); }, Promise.resolve(true));

@@ -42,7 +42,7 @@ def site(tmp_path, monkeypatch, led, relay=True):
 class Server:
     """중계 서버 흉내 (worker/src/flowhide.js 와 같은 규칙). status 로 고장을 낸다."""
     def __init__(self, status=200):
-        self.status, self.store, self.posts, self.drop, self.bad = status, {}, [], False, set()
+        self.status, self.store, self.posts, self.drop, self.bad, self.stale = status, {}, [], False, set(), None
 
     def handle(self, route):
         rq, h = route.request, {"Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "*", "Access-Control-Allow-Methods": "*"}
@@ -55,13 +55,17 @@ class Server:
             self.posts.append(ops)
             if any(o["id"] in self.bad for o in ops):
                 return route.fulfill(status=400, headers=h, body="{}")
+            now = {}
             for o in ops:
                 old = self.store.get(o["id"], {"k": []})
                 if o["k"] not in old["k"]:
                     self.store[o["id"]] = {"h": o["h"], "n": o["n"], "k": old["k"] + [o["k"]]}
+                now[o["id"]] = self.store[o["id"]]["h"]
             if self.drop:      # 저장은 됐는데 응답이 안 닿음
                 return route.abort()
-            return route.fulfill(status=200, headers=h, body='{"ok":true}')
+            return route.fulfill(status=200, headers=h, body=json.dumps({"ok": True, "now": now}))
+        if self.stale is not None:
+            return route.fulfill(status=200, headers={**h, "Content-Type": "application/json"}, body=json.dumps({"ok": True, "hidden": self.stale}))
         return route.fulfill(status=200, headers={**h, "Content-Type": "application/json"},
                              body=json.dumps({"ok": True, "hidden": {i: v["n"] for i, v in self.store.items() if v["h"]}}))
 
@@ -340,4 +344,17 @@ def test_restore_low_rank_tells_user(browser, tmp_path, monkeypatch):  # noqa: F
 def test_flow_title_visible(browser, tmp_path, monkeypatch, w):  # noqa: F811
     page = device(browser, site(tmp_path, monkeypatch, ledger(3), relay=False), w=w)
     assert page.locator("#toolbar .tb-title").is_visible()
+    page.context.close()
+
+
+def test_late_send_survives_stale_list(browser, tmp_path, monkeypatch):  # noqa: F811
+    """밀린 빼기를 늦게 보낸 직후 서버가 옛 목록을 줘도 다시 나타나지 않는다 (구현 리뷰 2차 M1)."""
+    index, srv = site(tmp_path, monkeypatch, ledger()), Server(500)
+    page = device(browser, index, srv)
+    page.click(".isf-row >> nth=0 >> .isf-x")
+    page.wait_for_timeout(1200)
+    later(page)
+    srv.status, srv.stale = 200, {}
+    reopen(page)
+    assert srv.store["t1"]["h"] and pending(page) == [] and "t1" not in names(page)
     page.context.close()

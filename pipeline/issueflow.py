@@ -13,7 +13,6 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from .fsutil import read_json, write_atomic
-from .llm import ANALYSIS_SYSTEM, Budget, _data_block, call
 from .score import assign_continuity
 from .settings import TOPICS, IssueFlow, Llm
 
@@ -163,7 +162,7 @@ def parse(res, n: int, known: set[str]) -> list[dict] | None:
             continue
         ids = []
         for i in g["ids"]:
-            if isinstance(i, str) and i.isdigit():
+            if isinstance(i, str) and i.isascii() and i.isdigit():
                 i = int(i)
             if isinstance(i, int) and not isinstance(i, bool) and 1 <= i <= n and i not in used and i not in ids:
                 ids.append(i)
@@ -202,12 +201,13 @@ def _put(led: dict, day: str, groups: list[dict], rows: list[dict], front: set[s
     latest = updated(led)
     past = latest is not None and day < latest   # 지난 호 다시 만들기 — 이름·분야는 지금 것을 지킨다
     by = {t["id"]: t for t in led["threads"]}
-    # 새 사안 응답을 그날 생긴 사안에 잇기: 이름이 같은 것 먼저, 그다음 이슈가 겹치는 것. 겹침으로는 사안 하나에 묶음 하나만
+    # 새 사안 응답을 그날 생긴 사안에 잇기: 이름이 같은 것 먼저(장부에 이미 있는 같은 이름도 — AI 가 id 를 빠뜨린 것), 그다음 이슈가 겹치는 것. 겹침으로는 사안 하나에 묶음 하나만
     heir: dict[int, str] = {}
     taken = {g["thread"] for g in groups if g["thread"]}
     fresh = [(n, g) for n, g in enumerate(groups) if not g["thread"]]
     for n, g in fresh:
-        k = next((k for k in born if by[k]["name"] == g["name"]), None)
+        k = next((k for k in born if by[k]["name"] == g["name"]), None) or next(
+            (t["id"] for t in reversed(led["threads"]) if t["name"] == g["name"] and any(_gap(e["date"], day) <= LONG_DAYS for e in t["events"])), None)
         if k:
             heir[n] = k
             taken.add(k)
@@ -264,6 +264,8 @@ def _copy(led: dict) -> dict:
 
 def process_day(led: dict, day: str, hist: dict, front: set[str] | None, ask=None) -> tuple[dict, str]:
     """하루를 장부에 넣는다. ask(prompt) → (dict | None, 상태). (새 장부, 상태: ai / word / keep / fail:<이유>)."""
+    from .llm import _data_block   # 여기서만 — 발행·AI 끈 실행이 llm 을 불러오지 않게
+
     rows = day_rows(hist)
     new = _copy(led)
     born = _strip_day(new, day)
@@ -317,6 +319,8 @@ def plan_days(led: dict, day: str, history_dir: Path, start: str | None = None) 
 
 def run(data: Path, day: str, cfg: Llm, use_llm: bool, start: str | None = None, runner=None, front_of=None) -> tuple[int, list[str]]:
     """장부를 갱신한다. (종료 코드, 알림 줄). 날마다 저장 — 끊겨도 끝낸 날까지는 남는다."""
+    from .llm import ANALYSIS_SYSTEM, Budget, call   # 여기서만 — 발행·AI 끈 실행이 llm 을 불러오지 않게
+
     path, hdir, raw = data / FILE, data / "history", data / "raw"
     led = load(path)
     days = plan_days(led, day, hdir, start)
@@ -325,7 +329,13 @@ def run(data: Path, day: str, cfg: Llm, use_llm: bool, start: str | None = None,
         b.data.pop(b.day, None)   # 손으로 채울 때는 날수만큼 새로 센다
     cfg = cfg.model_copy(update={"max_calls_per_day": b.limit})   # 상한 도달 문구가 묶기 상한을 말하게
     ask = (lambda p: call(p, cfg, b, runner, model=cfg.analysis_model, timeout=cfg.analysis_timeout_sec, system=ANALYSIS_SYSTEM)) if use_llm else None
-    notes = []
+    notes, stalled = [], False
+    if start:
+        want = [(date.fromisoformat(start) + timedelta(days=i)).isoformat() for i in range(_gap(day, start) + 1)] if start <= day else []
+        if not days:
+            return 1, [f"{start} ~ {day} 에 처리할 기록이 없음"]
+        if gone := [d for d in want if d not in days]:
+            notes.append(f"::warning::기록이 없어 건너뛴 날 {len(gone)}일: {', '.join(gone)}")
     for d in days:
         hist = read_json(hdir / f"{d}.json", None)
         if not isinstance(hist, dict) or not isinstance(hist.get("issues"), list):
@@ -334,12 +344,17 @@ def run(data: Path, day: str, cfg: Llm, use_llm: bool, start: str | None = None,
                 return 1, notes
             continue
         front = front_of(read_json(raw / f"{d}.edition.json", None)) if front_of else None
-        new, st = process_day(led, d, hist, front, ask)
+        use = None if stalled and d != day else ask
+        new, st = process_day(led, d, hist, front, use)
         if start and st != "ai":
             notes.append(f"{d} AI 실패로 멈춤 ({st})")
             return 1, notes
-        if ask is not None and st != "ai" and "응답 이상" not in st and "응답 형식 오류" not in st:
-            ask = None   # 한 번 막히면(시간 초과·한도) 이번 발행에서는 더 부르지 않는다 — 발행이 길어지지 않게, 다음 발행이 메움
+        if use is not None and st != "ai" and "응답 이상" not in st and "응답 형식 오류" not in st:
+            # 한 번 막히면 이번 발행에서는 더 부르지 않는다 — 발행이 길어지지 않게, 다음 발행이 메움.
+            # 시간 초과만은 그날이 유난히 무거워서일 수 있어, 메우기는 그만두되 오늘 호는 한 번 해 본다 (최대 10분)
+            stalled = True
+            if "시간 초과" not in st:
+                ask = None
         led = new
         save(path, led)
         n = sum(1 for t in led["threads"] for e in t["events"] if e["date"] == d)
