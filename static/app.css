@@ -360,6 +360,15 @@ mark { background: var(--mark); color: inherit; padding: 0 1px; }
   #toolbar { gap: 2px; }
   #toolbar button { min-width: 29px; padding: 0 3px; }
 }
+/* S68: "흐름" 단추 자리 — 휴대폰은 전체화면 단추를 빼고, 세로 태블릿은 단추를 좁혀 한 줄에 */
+#toolbar .tb-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+#toolbar .tb-page { white-space: nowrap; }
+@media (max-width: 520px) { #toolbar button[data-act="fullscreen"] { display: none; } }
+@media (min-width: 521px) and (max-width: 860px) {
+  #toolbar { gap: 3px; }
+  #toolbar button, #toolbar .tb-btn { min-width: 32px; padding: 0 4px; font-size: 13px; }
+}
+@media (min-width: 521px) and (max-width: 640px) { #toolbar .tb-title, #toolbar .tb-page { display: none; } }
 /* 한 면 보기는 스크롤이 쪽 넘김을 대신한다 → 좁은 화면에서는 이전·다음 버튼 숨김 (아주 좁으면 확대·축소도 두 손가락으로) */
 @media (max-width: 520px) { body.view-scroll #toolbar button[data-act="prev"], body.view-scroll #toolbar button[data-act="next"] { display: none; } }
 @media (max-width: 360px) {

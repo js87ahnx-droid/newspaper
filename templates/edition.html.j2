@@ -65,6 +65,7 @@
   {# 호 이동 (2026-11-03 사용자 요청, 시안 A): 다른 단추와 같은 상자. "목록" = 지난 호 목록, "오늘" = 맨 앞 오늘 호 — 오늘 호에서는 눌린 모양 #}
   <a class="tb-link tb-btn" href="{{ base }}archive/" aria-label="지난 호 목록">목록</a>
   <a class="tb-link tb-btn{% if is_today %} on{% endif %}" href="{{ today_href }}" aria-label="오늘 호"{% if is_today %} aria-current="page"{% endif %}>오늘</a>
+  <a class="tb-link tb-btn" href="{{ base }}flow/" aria-label="이슈 흐름">흐름</a>
   <button type="button" data-act="front" aria-label="1면으로 돌아가기">1면</button>
   <button type="button" data-act="prev" aria-label="이전 쪽">‹</button>
   <button type="button" data-act="next" aria-label="다음 쪽">›</button>

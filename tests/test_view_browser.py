@@ -99,7 +99,7 @@ def test_fullscreen_supported_and_fallback_tip(browser, tmp_path):  # noqa: F811
     ctx.close()
     assert on and off
     # 미지원 브라우저(아이폰 Safari 등): 홈 화면 추가 안내
-    ctx, page, _ = open_(browser, index, 390, 844)
+    ctx, page, _ = open_(browser, index, 820, 1180)   # 휴대폰은 단추를 뺌 (S68)
     page.evaluate("""Object.defineProperty(document, 'fullscreenEnabled', {value: false, configurable: true});
                      Object.defineProperty(document, 'webkitFullscreenEnabled', {value: false, configurable: true});""")
     page.click('[data-act="fullscreen"]')
@@ -108,13 +108,17 @@ def test_fullscreen_supported_and_fallback_tip(browser, tmp_path):  # noqa: F811
     assert "홈 화면에 추가" in tip
 
 
-@pytest.mark.parametrize("w,h", [(320, 640), (375, 812), (390, 844), (1024, 768)])
+@pytest.mark.parametrize("w,h", [(320, 640), (375, 812), (390, 844), (521, 800), (600, 900), (744, 1133), (820, 1180), (1024, 768), (1180, 820)])
 @pytest.mark.parametrize("view", ["flip", "scroll"])
 def test_toolbar_fits(browser, tmp_path, w, h, view):  # noqa: F811
     index = make_site(tmp_path)
     ctx, page, _ = open_(browser, index, w, h, view=view)
     right = page.evaluate("Math.max(...[...document.querySelectorAll('#toolbar button')].filter(b => b.offsetParent).map(b => b.getBoundingClientRect().right))")
     acts = page.evaluate("[...document.querySelectorAll('#toolbar button')].filter(b => b.offsetParent).map(b => b.dataset.act)")
+    links = page.evaluate("[...document.querySelectorAll('#toolbar .tb-link')].filter(b => b.offsetParent).map(b => b.textContent)")
+    over = page.evaluate("(() => { const t = document.getElementById('toolbar'); return t.scrollWidth - t.clientWidth; })()")
+    title_h = page.evaluate("document.querySelector('#toolbar .tb-title').getBoundingClientRect().height")
     ctx.close()
     assert right <= w
-    assert {"view", "fullscreen", "settings"} <= set(acts)
+    assert {"view", "settings"} <= set(acts) and ("fullscreen" in acts) == (w > 520)   # S68: 휴대폰은 전체화면 단추 대신 "흐름"
+    assert links == ["목록", "오늘", "흐름"] and over <= 0 and title_h <= 24

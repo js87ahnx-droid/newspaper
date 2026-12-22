@@ -10,7 +10,7 @@ import hashlib
 import json
 import re
 import shutil
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from html import escape
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -866,6 +866,30 @@ def lead_record(edition: dict, cfg: Config, interests: Interests, sources: Sourc
     if not front or not front.get("lead"):
         return None
     return {"title": front["lead"]["view"]["title"], "note": front["lead_note"]}
+
+
+def render_issueflow(led: dict | None, cfg: Config, base: str = "../") -> str:
+    """이슈 흐름 화면 (S68). led 가 None 이면(장부 없음·깨짐) 안내 문구만."""
+    from . import issueflow
+
+    picks = issueflow.pick(led, cfg.issueflow, cfg.importance.topic_weights) if led else []
+    now = issueflow.updated(led) if led else None
+    days = [(date.fromisoformat(now) - timedelta(days=i)).isoformat() for i in range(cfg.issueflow.window_days - 1, -1, -1)] if now else []
+    top = max((e["n_sources"] for t in picks for e in t["events"] if e["date"] in days), default=1)
+    md = lambda s: f"{int(s[5:7])}/{int(s[8:10])}"  # noqa: E731
+    rows = []
+    for t in picks:
+        by = {e["date"]: e for e in t["events"]}
+        why = [f"{t['days']}일 보도", f"하루 평균 매체 {t['avg']}곳"] + ([f"1면 {t['fronts']}번"] if t["fronts"] else [])
+        rows.append({
+            "id": t["id"], "name": t["name"], "why": " · ".join(why), "now": t["events"][-1]["line"], "now_day": md(t["events"][-1]["date"]),
+            "bars": [{"h": round(by[d]["n_sources"] / top * 100) if d in by else 0,
+                      "tip": f"{md(d)} 매체 {by[d]['n_sources']}곳" if d in by else f"{md(d)} 없음"} for d in days],
+            "events": [{**e, "day": md(e["date"]), "wd": "월화수목금토일"[date.fromisoformat(e["date"]).weekday()],
+                        "articles": [{**a, "href": safe_href(a.get("url") or "")} for a in e["articles"]]} for e in reversed(t["events"])]})
+    client = json.dumps({"reader": reader_mod.config(), "show": cfg.issueflow.show}, ensure_ascii=False).replace("<", "\\u003c")
+    return _env().get_template("issueflow.html.j2").render(
+        base=base, rows=rows, show=cfg.issueflow.show, span=f"{md(days[0])} – {md(days[-1])}" if days else "", client=client)
 
 
 def render_archive_index(dates: list[date], base: str = "../", highlights: dict[str, str] | None = None) -> str:

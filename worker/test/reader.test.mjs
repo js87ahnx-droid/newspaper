@@ -74,6 +74,8 @@ test("지면 출처에만 CORS 허용", async () => {
 test("학습값: 키 없음 401, 다른 방식 405 (S30a)", async () => {
   assert.equal((await w.fetch("/prefs")).status, 401);
   assert.equal((await w.fetch("/prefs", { method: "POST", body: "{}" })).status, 401);
+  assert.equal((await w.fetch("/flow-hide")).status, 401);   // S68
+  assert.equal((await w.fetch("/flow-hide", { method: "POST", body: "{}" })).status, 401);
   assert.equal((await w.fetch("/prefs", { method: "PUT", headers: { "X-Reader-Key": KEY } })).status, 405);
   const r = await w.fetch("/prefs", { headers: { "X-Reader-Key": KEY } });
   assert.ok([200, 501].includes(r.status));   // 시험 런타임에 KV 가 묶였는지에 따라

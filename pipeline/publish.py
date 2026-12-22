@@ -3,6 +3,7 @@
 docs/index.html                오늘 호
 docs/archive/<날짜>/index.html   날짜별 지난 호 (보관 기간이 지나면 지움)
 docs/archive/index.html        지난 호 목록
+docs/flow/index.html           이슈 흐름 (S68 — data/issueflow.json 으로)
 docs/static/ …                 CSS·JS·아이콘 (기사 내용 없음)
 
 HTML 은 이 단계 뒤에 StaticCrypt 로 암호화한다(scripts/daily.sh). 이 함수는 암호화할 파일 목록을 돌려준다.
@@ -15,7 +16,8 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from .fsutil import write_atomic
-from .render import lead_record, masthead, render_archive_index, render_html, write_assets
+from . import issueflow
+from .render import lead_record, masthead, render_archive_index, render_html, render_issueflow, write_assets
 from .settings import Config, Interests, Sources
 
 
@@ -56,6 +58,16 @@ def _archive_highlights(history_dir: Path | None, d: date, lead: dict | None, da
     return out
 
 
+def _flow_html(history_dir: Path | None, cfg: Config) -> str:
+    """이슈 흐름 화면. 장부(기록 폴더 옆 issueflow.json)가 없거나 깨졌거나 그리다 실패해도 발행은 멈추지 않는다."""
+    try:
+        led = issueflow.load(history_dir.parent / issueflow.FILE) if history_dir else None
+        return render_issueflow(led, cfg)
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::이슈 흐름 화면을 못 그림 — 안내만 ({type(e).__name__}: {str(e)[:80]})")
+        return render_issueflow(None, cfg)
+
+
 def publish(edition: dict, cfg: Config, interests: Interests, sources: Sources, site: Path,
             keep_days: int = ARCHIVE_KEEP_DAYS, history_dir: Path | None = None) -> list[Path]:
     d = date.fromisoformat(edition["edition"])
@@ -93,4 +105,7 @@ def publish(edition: dict, cfg: Config, interests: Interests, sources: Sources, 
     index = site / "archive" / "index.html"
     highlights = _archive_highlights(history_dir, d, lead_record(edition, cfg, interests, sources), dates)
     write_atomic(index, render_archive_index(sorted(dates, reverse=True), highlights=highlights), encoding="utf-8")
-    return [today, arch / "index.html", index, *moved]
+    flow = site / "flow" / "index.html"
+    flow.parent.mkdir(exist_ok=True)
+    write_atomic(flow, _flow_html(history_dir, cfg), encoding="utf-8")
+    return [today, arch / "index.html", index, flow, *moved]

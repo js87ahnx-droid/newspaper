@@ -30,8 +30,8 @@ def test_today_link_only_on_past_editions(tmp_path):
     cfg, interests, sources = load_config(), load_interests(), load_sources()
     today = _links(render_html(ed, cfg, interests, sources, base=""))
     past = _links(render_html(ed, cfg, interests, sources, base="../../"))
-    assert today == [("archive/", "목록", False), ("./", "오늘", True)]
-    assert past == [("../../archive/", "목록", False), ("../../", "오늘", False)]
+    assert today == [("archive/", "목록", False), ("./", "오늘", True), ("flow/", "흐름", False)]
+    assert past == [("../../archive/", "목록", False), ("../../", "오늘", False), ("../../flow/", "흐름", False)]
 
 
 @pytest.mark.parametrize("w,past", [(390, True), (375, True), (390, False), (375, False)])
@@ -52,8 +52,8 @@ def test_toolbar_fits_on_phone_with_today_link(browser, tmp_path, w, past):  # n
     # file:// 에서는 폴더 주소가 index.html 로 안 열려(Pages 에서는 열림) 누르지 않고 가리키는 곳만 본다
     landed = page.evaluate("document.querySelectorAll('#toolbar .tb-link')[1].href")
     ctx.close()
-    assert m["links"] == ["목록", "오늘"] and m["vis"] and m["boxed"], m
-    assert m["on"] == [False, not past]
+    assert m["links"] == ["목록", "오늘", "흐름"] and m["vis"] and m["boxed"], m
+    assert m["on"] == [False, not past, False]
     assert m["over"] <= 1 and m["page"] <= 1, m
     assert landed.endswith("/site/"), landed       # 지난 호: archive/<날짜>/ 에서 두 단계 위 · 오늘 호: 자기 폴더
     assert not errors, errors

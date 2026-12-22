@@ -235,7 +235,7 @@ def test_reset_budget_in_daily_script(tmp_path):
     raw = tmp_path / "data" / "raw"
     raw.mkdir(parents=True)
     (raw / "llm-usage.json").write_text('{"2026-11-03": 62, "2026-11-02": 40, "cost": {"2026-11-03": {"usd": 1}}}', encoding="utf-8")
-    subprocess.run([sys.executable, "-c", snippet, "2026-11-03"], cwd=tmp_path, check=True, capture_output=True)
+    subprocess.run([sys.executable, "-c", snippet, "2026-11-03", "llm-usage"], cwd=tmp_path, check=True, capture_output=True)
     import json as _json
     assert _json.loads((raw / "llm-usage.json").read_text(encoding="utf-8")) == {"2026-11-02": 40, "cost": {"2026-11-03": {"usd": 1}}}
 

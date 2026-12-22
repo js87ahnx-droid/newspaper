@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이슈 흐름 — 일자 뉴스</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+KR:wght@400;700&display=swap">
+<link rel="stylesheet" href="{{ base }}static/app.css?v={{ ver }}">
+<script>try { document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") || "auto"); } catch (e) { /* 저장 불가 환경 */ }</script>
+<style>
+  html, body { overflow: auto; height: auto; min-height: 100%; }
+  .isf { max-width: 900px; margin: 0 auto; padding: 20px 20px 48px; background: var(--paper); min-height: calc(100vh - 44px); font-size: 15px; line-height: 1.5; }
+  .isf h1 { font-size: 26px; margin: 0 0 2px; }
+  .isf-sub { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .isf ol { list-style: none; margin: 0; padding: 0; }
+  .isf-list { border-bottom: 1px solid var(--rule); }
+  .isf-row { border-top: 1px solid var(--rule); }
+  .isf-hd { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 154px; gap: 4px 20px; padding: 12px 2px; overflow-wrap: anywhere; }
+  .isf-hd > * { grid-column: 1; margin: 0; }
+  .isf-hd h2 { font-size: 18px; line-height: 1.35; }
+  .isf-t { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; }
+  .isf-t::after { content: ""; position: absolute; inset: 0; }                 /* 줄 어디를 눌러도 펼침 — 빼기만 그 위에 */
+  .isf-t::before { content: "▾"; display: inline-block; width: 1em; color: var(--muted); font-size: 13px; }
+  .isf-t[aria-expanded="true"]::before { content: "▴"; }
+  .isf-t:focus-visible { outline: 0; } .isf-t:focus-visible::after { outline: 2px solid var(--accent); }
+  .isf-now { font-size: 14px; } .isf-now time { color: var(--muted); }
+  .isf-why { font-size: 12px; color: var(--muted); }
+  .isf-hd .isf-bars { grid-column: 2; grid-row: 1 / 3; display: flex; align-items: flex-end; gap: 2px; height: 38px; }
+  .isf-bars i { flex: 1; min-height: 2px; background: var(--accent); border-radius: 1px 1px 0 0; } .isf-bars i.z { background: var(--rule); }
+  .isf-btn { font: inherit; font-size: 13px; min-height: 34px; padding: 0 12px; border: 1px solid var(--rule); border-radius: 6px; background: var(--card); color: var(--ink); cursor: pointer; }
+  .isf-hd .isf-x { grid-column: 2; grid-row: 3; justify-self: end; position: relative; z-index: 1; }
+  .isf-gone { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 2px; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+  .isf-tl { padding: 0 0 14px 4px !important; }
+  .isf-tl li { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 12px; }
+  .isf-tl li > time { font-size: 13px; color: var(--muted); white-space: nowrap; padding-top: 9px; }
+  .isf-ev { position: relative; border-left: 2px solid var(--rule); padding: 7px 0 7px 14px; overflow-wrap: anywhere; }
+  .isf-ev::before { content: ""; position: absolute; left: -6px; top: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--accent); }
+  .isf-tl li:first-child .isf-ev::before { background: var(--accent); }
+  .isf-ev strong { display: block; line-height: 1.4; } .isf-ev p { margin: 2px 0; font-size: 14px; }
+  .isf-src { font-size: 12px; color: var(--muted); } .isf-src a { color: inherit; display: inline-block; padding: 4px 0; margin-left: 8px; }
+  .isf-foot { margin-top: 16px; }
+  @media (max-width: 520px) { .isf { padding: 14px 14px 40px; } .isf-hd { grid-template-columns: minmax(0, 1fr) 84px; gap: 4px 12px; } .isf-bars { gap: 1px !important; } .isf-tl li { grid-template-columns: 54px minmax(0, 1fr); gap: 8px; } }
+</style>
+</head>
+<body>
+<div id="toolbar" role="toolbar" aria-label="이동">
+  <span class="tb-title">이슈 흐름</span>
+  <span class="tb-spacer"></span>
+  <a class="tb-link tb-btn" href="{{ base }}archive/" aria-label="지난 호 목록">목록</a>
+  <a class="tb-link tb-btn" href="{{ base }}" aria-label="오늘 호">오늘</a>
+  <a class="tb-link tb-btn on" href="./" aria-label="이슈 흐름" aria-current="page">흐름</a>
+  <button type="button" data-act="theme" aria-label="밝기 바꾸기">◐</button>
+</div>
+<main class="isf">
+  <h1>이슈 흐름</h1>
+  {% if rows %}
+  <p class="isf-sub">{{ span }} · 여러 날 이어지고 크게 다뤄진 이슈 · 한 줄 정리는 AI 가 씀</p>
+  <ol class="isf-list">
+  {% for t in rows %}
+    <li class="isf-row" data-id="{{ t.id }}" data-name="{{ t.name }}"{% if loop.index > show %} hidden{% endif %}>
+      <div class="isf-hd">
+        <h2><button type="button" class="isf-t" aria-expanded="false" aria-controls="isf-{{ t.id }}">{{ t.name }}</button></h2>
+        <p class="isf-now"><time>{{ t.now_day }}</time> {{ t.now }}</p>
+        <p class="isf-why">{{ t.why }}</p>
+        <div class="isf-bars" aria-hidden="true">{% for b in t.bars %}<i{% if b.h %} style="height:{{ b.h }}%"{% else %} class="z"{% endif %} title="{{ b.tip }}"></i>{% endfor %}</div>
+        <button type="button" class="isf-btn isf-x" aria-label="{{ t.name }} 빼기">빼기</button>
+      </div>
+      <ol class="isf-tl" id="isf-{{ t.id }}" hidden>
+      {% for e in t.events %}
+        <li><time datetime="{{ e.date }}">{{ e.day }} {{ e.wd }}</time><div class="isf-ev"><strong>{{ e.line }}</strong>{% if e.note %}<p>{{ e.note }}</p>{% endif %}
+          <span class="isf-src">매체 {{ e.n_sources }}곳{% for a in e.articles %}{% if a.href and a.href != '#' %}<a href="{{ a.href }}" target="_blank" rel="noopener noreferrer" title="{{ a.title }}">{{ a.source }}</a>{% endif %}{% endfor %}</span></div></li>
+      {% endfor %}
+      </ol>
+    </li>
+  {% endfor %}
+  </ol>
+  <p class="isf-sub isf-none" hidden>보여 줄 이슈가 없습니다. 아래에서 뺀 이슈를 되돌릴 수 있습니다.</p>
+  {% else %}
+  <p class="isf-empty">아직 보여 줄 이슈 흐름이 없습니다. 며칠 이어지는 이슈가 쌓이면 여기에 나옵니다.</p>
+  {% endif %}
+  <div class="isf-foot" hidden><button type="button" class="isf-btn isf-more" aria-expanded="false"></button><ol class="isf-off" hidden></ol></div>
+</main>
+<script>window.ISSUEFLOW = {{ client | safe }};</script>
+<script src="{{ base }}static/issueflow.js?v={{ ver }}"></script>
+</body>
+</html>

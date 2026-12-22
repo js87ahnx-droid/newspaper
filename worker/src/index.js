@@ -2,6 +2,7 @@
 //
 // GET /?url=<기사 주소>  (머리글 X-Reader-Key: <접근 키>)
 // GET·POST /prefs  관심 학습값 (S30a, prefs.js)
+// GET·POST /flow-hide  이슈 흐름에서 뺀 이슈 (S68, flowhide.js)
 // GET·POST /reviews, POST /reviews/reset  편집 리뷰 (S38a, reviews.js)
 //   → 그 자리에서 원문을 받아 제목·사진(원 주소)·본문 문단만 JSON 으로 돌려준다.
 //   &part=1 (S67): 막힌 매체 중 쪽이 열리는 곳 — 화면에 보이는 앞부분과 매체 설명만 (partial: true)
@@ -18,6 +19,7 @@ import { extract } from "./extract.js";
 import { translate, validate } from "./translate.js";
 import { dispatchDaily } from "./morning.js";
 import { handlePrefs } from "./prefs.js";
+import { handleFlowHide } from "./flowhide.js";
 import { handleReviews } from "./reviews.js";
 
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
@@ -132,13 +134,16 @@ export default {
     const path = new URL(req.url).pathname;
     const isPrefs = path === "/prefs" && (req.method === "GET" || req.method === "POST");
     const isReviews = (path === "/reviews" && (req.method === "GET" || req.method === "POST")) || (path === "/reviews/reset" && req.method === "POST");
-    if (!(req.method === "GET" && path === "/") && !(req.method === "POST" && path === "/translate") && !isPrefs && !isReviews) {
+    const isHide = path === "/flow-hide" && (req.method === "GET" || req.method === "POST");
+    if (!(req.method === "GET" && path === "/") && !(req.method === "POST" && path === "/translate") && !isPrefs && !isReviews && !isHide) {
       return json({ ok: false, reason: "GET / · POST /translate · GET·POST /prefs · GET·POST /reviews 만" }, 405, h);
     }
     if (!sameKey(req.headers.get("X-Reader-Key") || "", env.READER_KEY || "")) return json({ ok: false, reason: "키 없음" }, 401, h);
 
     // 관심 학습값 (S30a) — KV 한 칸
     if (isPrefs) return handlePrefs(req, env, (body, status) => json(body, status, h));
+    // 이슈 흐름에서 뺀 이슈 (S68) — 이슈마다 KV 칸
+    if (isHide) return handleFlowHide(req, env, (body, status) => json(body, status, h));
     // 편집 리뷰 (S38a) — 호별 KV 칸, 60일
     if (isReviews) return handleReviews(req, env, (body, status) => json(body, status, h), path, new URL(req.url));
 

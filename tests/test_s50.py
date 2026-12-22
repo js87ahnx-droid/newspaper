@@ -168,7 +168,7 @@ def test_publish_curated_only(tmp_path):
     (site / "archive/2026-10-15/b/index.html").write_text("old", encoding="utf-8")
     files = publish(copy.deepcopy(ed), cfg, load_interests(), load_sources(), site)
     rel = [f.relative_to(site).as_posix() for f in files]
-    assert rel == ["index.html", "archive/2026-10-16/index.html", "archive/index.html", "b/index.html", "archive/2026-10-16/b/index.html"]
+    assert rel == ["index.html", "archive/2026-10-16/index.html", "archive/index.html", "flow/index.html", "b/index.html", "archive/2026-10-16/b/index.html"]
     import json
     import re
     from pipeline.publish import REDIRECT
@@ -189,6 +189,6 @@ def test_publish_curated_only(tmp_path):
     # 끄면 기존 판 하나
     off = cfg.model_copy(update={"curated": cfg.curated.model_copy(update={"enabled": False})})
     files = publish(copy.deepcopy(ed), off, load_interests(), load_sources(), site)
-    assert len(files) == 5 and "ed-curated" not in (site / "index.html").read_text(encoding="utf-8")
+    assert len(files) == 6 and "ed-curated" not in (site / "index.html").read_text(encoding="utf-8")
     fresh = tmp_path / "fresh"                                                           # b/ 가 없던 곳엔 만들지 않는다
-    assert len(publish(copy.deepcopy(ed), cfg, load_interests(), load_sources(), fresh)) == 3 and not (fresh / "b").exists()
+    assert len(publish(copy.deepcopy(ed), cfg, load_interests(), load_sources(), fresh)) == 4 and not (fresh / "b").exists()
