@@ -31,7 +31,7 @@ classify() {   # git 오류 문구 → 원인
 git config user.name "newspaper-bot"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 # 주간 관심 학습값(S30b), 편집 자동 조정·리뷰(S38c, 메모 없음), 경제 해설 보관(S33a — 지난 호 지면은 14일 뒤 지워도 해설은 남긴다)
-for p in docs data/history .staticrypt.json data/interests-learned.json data/editing-learned.json data/reviews data/econ; do
+for p in docs data/history .staticrypt.json data/interests-learned.json data/editing-learned.json data/reviews data/econ data/issueflow.json; do
   if [ -e "$p" ]; then git add "$p"; fi
 done
 if git diff --cached --quiet; then echo "바뀐 것 없음"; out nochange; exit 0; fi

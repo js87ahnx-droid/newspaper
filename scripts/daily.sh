@@ -73,7 +73,9 @@ fi
 
 $PY -m pipeline validate
 if [ "${RESET_BUDGET:-0}" = "1" ]; then
-  $PY -c "import json, sys; from pathlib import Path; p = Path('data/raw/llm-usage.json'); d = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}; print('AI 호출 수 되돌림:', sys.argv[1], d.pop(sys.argv[1], 0)); p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(d, ensure_ascii=False), encoding='utf-8')" "$DATE"
+  for _u in llm-usage llm-usage-issueflow; do   # 지면용·이슈 흐름용(S68) 둘 다
+    $PY -c "import json, sys; from pathlib import Path; p = Path('data/raw/' + sys.argv[2] + '.json'); d = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}; print('AI 호출 수 되돌림:', sys.argv[1], d.pop(sys.argv[1], 0)); p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(d, ensure_ascii=False), encoding='utf-8')" "$DATE" "$_u"
+  done
 fi
 if [ "${RENDER_ONLY:-0}" = "1" ]; then
   # 지면만 다시 그리기 (S26e): 수집·편집·AI 호출 없이, 이 호를 만들 때 남긴 data/raw/<호>.edition.json 으로 HTML 만 새로
@@ -97,6 +99,7 @@ $PY -m pipeline edit --date "$DATE" --write-history $LLM_FLAG   # 분야 분류�
 
 status 4   # AI 요약·분석
 $PY -m pipeline enrich --date "$DATE" $LLM_FLAG
+$PY -m pipeline issueflow --date "$DATE" $LLM_FLAG || echo "::warning::이슈 흐름을 갱신하지 못했습니다 (지난 흐름으로 발행)"   # S68
 status 5   # 지면 만들기
 $PY -m pipeline publish --date "$DATE" --site docs
 fi
@@ -118,5 +121,5 @@ done < docs/.to-encrypt
 rm -f docs/.to-encrypt
 
 # 검사: 모든 지면 HTML 이 암호화됐고 기사 제목이 평문으로 남지 않았는지
-$PY tools/verify_site.py docs "data/raw/$DATE.edition.json" data/history data/reviews data/econ data/interests-learned.json data/editing-learned.json .staticrypt.json   # S66: 함께 공개되는 파일도 비밀값 검사
+$PY tools/verify_site.py docs "data/raw/$DATE.edition.json" data/history data/reviews data/econ data/issueflow.json data/interests-learned.json data/editing-learned.json .staticrypt.json   # S66: 함께 공개되는 파일도 비밀값 검사
 echo "발행 준비 완료: $DATE"
