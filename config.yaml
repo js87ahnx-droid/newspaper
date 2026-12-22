@@ -62,6 +62,13 @@ curated:
   list_max: 6
   pages: {jonghap: 0, politics: 2, economy: 2, international: 2, society: 1, interest: 2}   # 합 22쪽 이하 (나머지 면은 위 값). 종합면 0 — 접혀서 쪽 없음 (S51)
 
+# 이슈 흐름 화면 (S68): 최근 window_days 일 안에 min_days 일 이상 나온 사안. show 개를 보여 주고, 빼면 채우도록 max 개까지 싣는다
+issueflow:
+  window_days: 14
+  min_days: 3
+  show: 10
+  max: 60
+
 clustering:
   # S5 실측: MiniLM·mpnet·potion 은 한국어 짧은 문장 구별이나 다국어 연결이 약해 탈락 (docs-internal/cluster-review-*.md)
   model: multilingual-e5-large

@@ -193,6 +193,20 @@ class Curated(Strict):
         return v
 
 
+class IssueFlow(Strict):
+    """이슈 흐름 화면 (S68): 최근 window_days 일 안에 min_days 일 이상 나온 사안을 max 개까지 싣고 show 개를 보여 준다."""
+    window_days: int = Field(default=14, ge=3, le=60)
+    min_days: int = Field(default=3, ge=2, le=30)
+    show: int = Field(default=10, ge=1, le=60)
+    max: int = Field(default=60, ge=1, le=200)
+
+    @model_validator(mode="after")
+    def _order(self) -> "IssueFlow":
+        if self.min_days > self.window_days or self.show > self.max:
+            raise ValueError("min_days ≤ window_days, show ≤ max 이어야 함")
+        return self
+
+
 class Config(Strict):
     timezone: str
     window: Window
@@ -205,6 +219,7 @@ class Config(Strict):
     photos: Photos
     llm: Llm
     curated: Curated = Field(default_factory=Curated)
+    issueflow: IssueFlow = Field(default_factory=IssueFlow)
 
     @field_validator("publish_time")
     @classmethod

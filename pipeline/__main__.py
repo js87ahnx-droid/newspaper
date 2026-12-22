@@ -634,6 +634,25 @@ def cmd_learn(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_issueflow(args: argparse.Namespace) -> int:
+    """이슈 흐름 장부 (S68): 이 호(와 빠진 날)의 이슈를 여러 날 이어지는 사안에 잇는다 → data/issueflow.json."""
+    from . import issueflow
+
+    root = Path(args.root)
+    cfg, interests, sources = load_config(root), load_interests(root), load_sources(root)
+    for d in (args.date, args.start):
+        if d:
+            date.fromisoformat(d)
+    try:
+        code, notes = issueflow.run(Path(args.data), args.date, cfg.llm, cfg.llm.enabled and not args.no_llm, start=args.start,
+                                    front_of=lambda e: issueflow.front_ids(e, cfg, interests, sources))
+    except issueflow.LedgerError as e:
+        print(f"이슈 흐름: 장부를 고치지 않고 멈춤 — {e}")
+        return 1
+    print("이슈 흐름: " + "\n  ".join(notes))
+    return code
+
+
 def cmd_publish(args: argparse.Namespace) -> int:
     from .publish import publish
 
@@ -712,6 +731,11 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("learn", help="주간 관심 학습값을 Worker 에서 받아 data/interests-learned.json 에 (주에 한 번)")
     p.add_argument("--date", required=True, help="호 날짜 YYYY-MM-DD (이 날짜의 ISO 주)")
     p.set_defaults(func=cmd_learn)
+    p = sub.add_parser("issueflow", help="여러 날 이어지는 사안 장부(data/issueflow.json) 갱신 (S68)")
+    p.add_argument("--date", required=True, help="호 날짜 YYYY-MM-DD")
+    p.add_argument("--from", dest="start", help="이 날짜부터 --date 까지 모두 (지난 기록 채우기 — AI 가 실패하면 멈춤)")
+    p.add_argument("--no-llm", action="store_true", help="AI 없이 낱말로만")
+    p.set_defaults(func=cmd_issueflow)
     p = sub.add_parser("publish", help="Pages 폴더(docs/)에 오늘 호·지난 호·목록 쓰기 (암호화 전)")
     p.add_argument("--date", required=True, help="호 날짜 YYYY-MM-DD")
     p.add_argument("--site", default=str(ROOT / "docs"), help="Pages 폴더 (기본: docs/)")
