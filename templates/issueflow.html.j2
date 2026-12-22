@@ -12,6 +12,7 @@
 <script>try { document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") || "auto"); } catch (e) { /* 저장 불가 환경 */ }</script>
 <style>
   html, body { overflow: auto; height: auto; min-height: 100%; }
+  #toolbar .tb-title { display: block; }   /* 단추가 넷뿐이라 좁아도 제목이 들어간다 */
   .isf { max-width: 900px; margin: 0 auto; padding: 20px 20px 48px; background: var(--paper); min-height: calc(100vh - 44px); font-size: 15px; line-height: 1.5; }
   .isf h1 { font-size: 26px; margin: 0 0 2px; }
   .isf-sub { color: var(--muted); font-size: 13px; margin: 0 0 14px; }

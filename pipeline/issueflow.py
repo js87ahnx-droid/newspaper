@@ -159,7 +159,7 @@ def parse(res, n: int, known: set[str]) -> list[dict] | None:
         if not isinstance(g, dict) or not isinstance(g.get("ids"), list):
             continue
         tid = g.get("thread") or None
-        if tid is not None and tid not in known:
+        if tid is not None and not (isinstance(tid, str) and tid in known):
             continue
         ids = []
         for i in g["ids"]:
@@ -173,13 +173,15 @@ def parse(res, n: int, known: set[str]) -> list[dict] | None:
         name = name if _KO.search(name) and len(name) <= NAME_MAX else ""
         if tid is None and not name:
             continue
-        used.update(ids)
         line = g["line"] if isinstance(g.get("line"), str) else ""
         same = next((x for x in out if (tid and x["thread"] == tid) or (tid is None and x["thread"] is None and x["name"] == name)), None)
+        if same and len(same["ids"]) + len(ids) > cap:   # 나눠 답해도 한 사안의 상한은 같다
+            continue
+        used.update(ids)
         if same:
             same["ids"] += ids
         else:
-            out.append({"thread": tid, "name": name, "topic": g.get("topic") if g.get("topic") in TOPICS else None, "ids": ids, "line": line})
+            out.append({"thread": tid, "name": name, "topic": g["topic"] if isinstance(g.get("topic"), str) and g["topic"] in TOPICS else None, "ids": ids, "line": line})
     if res["threads"] and not out:   # 뭔가 답했는데 쓸 것이 하나도 없음 = 응답 이상
         return None
     return out
@@ -200,12 +202,24 @@ def _put(led: dict, day: str, groups: list[dict], rows: list[dict], front: set[s
     latest = updated(led)
     past = latest is not None and day < latest   # 지난 호 다시 만들기 — 이름·분야는 지금 것을 지킨다
     by = {t["id"]: t for t in led["threads"]}
-    for g in groups:
+    # 새 사안 응답을 그날 생긴 사안에 잇기: 이름이 같은 것 먼저, 그다음 이슈가 겹치는 것. 겹침으로는 사안 하나에 묶음 하나만
+    heir: dict[int, str] = {}
+    taken = {g["thread"] for g in groups if g["thread"]}
+    fresh = [(n, g) for n, g in enumerate(groups) if not g["thread"]]
+    for n, g in fresh:
+        k = next((k for k in born if by[k]["name"] == g["name"]), None)
+        if k:
+            heir[n] = k
+            taken.add(k)
+    for n, g in fresh:
+        ids = {rows[i - 1]["id"] for i in g["ids"]}
+        k = None if n in heir else max((k for k, v in born.items() if k not in taken and v & ids), key=lambda k: len(born[k] & ids), default=None)
+        if k:
+            heir[n] = k
+            taken.add(k)
+    for n, g in enumerate(groups):
         xs = [rows[i - 1] for i in g["ids"]]
-        t = by.get(g["thread"]) if g["thread"] else None
-        if t is None:
-            ids = {x["id"] for x in xs}
-            t = next((by[k] for k in born if by[k]["name"] == g["name"]), None) or next((by[k] for k, v in born.items() if v & ids), None)
+        t = by.get(g["thread"] or heir.get(n))
         ev = make_event(day, xs, g["line"], front)
         topic = g["topic"] or max(xs, key=lambda x: x.get("n_sources", 1)).get("topic")
         if t is None:
@@ -226,10 +240,11 @@ def _put(led: dict, day: str, groups: list[dict], rows: list[dict], front: set[s
         t["events"].sort(key=lambda e: e["date"])
 
 
-def _prune(led: dict) -> None:
-    now = updated(led)
+def _prune(led: dict, day: str) -> None:
+    """오래된 사안 지우기 — 처리 중인 날 기준 (늦은 날이 이미 있는 장부에 옛 기록을 채울 때 막 생긴 사안이 지워지지 않게)."""
     led["threads"] = [t for t in led["threads"] if t["events"]
-                      and _gap(t["events"][-1]["date"], now) <= (SHORT_DAYS if len(t["events"]) == 1 else LONG_DAYS)]
+                      and (t["events"][-1]["date"] >= day
+                           or _gap(t["events"][-1]["date"], day) <= (SHORT_DAYS if len(t["events"]) == 1 else LONG_DAYS))]
 
 
 def _word_groups(led: dict, day: str, rows: list[dict]) -> list[dict]:
@@ -273,7 +288,7 @@ def process_day(led: dict, day: str, hist: dict, front: set[str] | None, ask=Non
             _put(new, day, [{**g, "ids": [i + k for i in g["ids"]]} for g in groups], rows, front, born)
         if ok:
             new["days"][day] = "ai"
-            _prune(new)
+            _prune(new, day)
             return new, "ai"
     if led["days"].get(day) == "ai":
         return led, f"keep:{why}"
@@ -281,7 +296,7 @@ def process_day(led: dict, day: str, hist: dict, front: set[str] | None, ask=Non
     born = _strip_day(new, day)
     _put(new, day, _word_groups(new, day, rows), rows, front, born)
     new["days"][day] = "word"
-    _prune(new)
+    _prune(new, day)
     return new, f"word:{why}"
 
 
@@ -308,6 +323,7 @@ def run(data: Path, day: str, cfg: Llm, use_llm: bool, start: str | None = None,
     b = Budget(raw / "llm-usage-issueflow.json", date.fromisoformat(day), max(len(days) * 2, 1) if start else DAY_CALLS)
     if start:
         b.data.pop(b.day, None)   # 손으로 채울 때는 날수만큼 새로 센다
+    cfg = cfg.model_copy(update={"max_calls_per_day": b.limit})   # 상한 도달 문구가 묶기 상한을 말하게
     ask = (lambda p: call(p, cfg, b, runner, model=cfg.analysis_model, timeout=cfg.analysis_timeout_sec, system=ANALYSIS_SYSTEM)) if use_llm else None
     notes = []
     for d in days:
@@ -322,7 +338,7 @@ def run(data: Path, day: str, cfg: Llm, use_llm: bool, start: str | None = None,
         if start and st != "ai":
             notes.append(f"{d} AI 실패로 멈춤 ({st})")
             return 1, notes
-        if ask is not None and st != "ai" and "응답 이상" not in st:
+        if ask is not None and st != "ai" and "응답 이상" not in st and "응답 형식 오류" not in st:
             ask = None   # 한 번 막히면(시간 초과·한도) 이번 발행에서는 더 부르지 않는다 — 발행이 길어지지 않게, 다음 발행이 메움
         led = new
         save(path, led)

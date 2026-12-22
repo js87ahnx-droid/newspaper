@@ -127,16 +127,15 @@
       draw();
     } else if (b.classList.contains("isf-x")) {
       id = r.getAttribute("data-id");
-      gone[id] = true;
+      gone[id] = true; delete outside[id];
       change(id, true, r.getAttribute("data-name"));
       var u = $("[data-back]", r); if (u) u.focus({ preventScroll: true });
     } else if (b.hasAttribute("data-back")) {
       id = b.getAttribute("data-back");
       var name = read().hidden[id] || id;
-      var here = rows.some(function (x) { return x.getAttribute("data-id") === id; });
-      delete gone[id];
-      if (!here) outside[id] = name;
+      delete gone[id]; delete outside[id];
       change(id, false, name);
+      if (!rows.some(function (x) { return x.getAttribute("data-id") === id && !x.hidden; })) { outside[id] = name; draw(); }   // 순위가 낮아 안 보이면 알려 준다
     } else if (b.classList.contains("isf-more")) { openOff = !openOff; draw(); }
     else if (b.getAttribute("data-act") === "theme") {
       var order = ["auto", "light", "dark"], t = order[(order.indexOf(root.getAttribute("data-theme")) + 1) % order.length];

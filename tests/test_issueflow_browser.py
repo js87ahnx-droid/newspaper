@@ -279,3 +279,65 @@ def test_front_ids_include_lead_from_other_section(day):
     assert pol["issue_id"] in got and pol["issue_id"] not in {i["issue_id"] for i in ed["sections"]["front"]}
     assert {i["issue_id"] for i in ed["sections"]["front"]} <= got
     assert F.front_ids(None, CFG, None, None) is None and F.front_ids({"sections": {"front": [1]}}, CFG, None, None) is None
+
+
+def test_publish_survives_broken_ledger(tmp_path):
+    from tests.test_publish import edition
+    (tmp_path / "history").mkdir()
+    (tmp_path / F.FILE).write_text("{", encoding="utf-8")
+    files = publish(edition(), CFG, load_interests(), load_sources(), tmp_path / "docs", history_dir=tmp_path / "history")
+    assert all(f.exists() for f in files) and "아직 보여 줄" in (tmp_path / "docs/flow/index.html").read_text(encoding="utf-8")
+    assert (tmp_path / F.FILE).read_text(encoding="utf-8") == "{"
+
+
+def test_daily_continues_when_issueflow_fails(tmp_path):
+    """daily.sh 의 그 줄을 set -e 로 실제로 돌려, 명령이 실패해도 다음 줄로 간다."""
+    import shutil
+    import subprocess
+    line = next(x for x in (ROOT / "scripts" / "daily.sh").read_text(encoding="utf-8").splitlines() if "pipeline issueflow" in x)
+    bash = shutil.which("bash") if not (g := "C:/Program Files/Git/bin/bash.exe") or not __import__("os").path.exists(g) else g
+    (tmp_path / "t.sh").write_text(f"set -euo pipefail\nPY=false\nDATE=x\nLLM_FLAG=\n{line}\necho next\n", encoding="utf-8", newline="\n")
+    r = subprocess.run([bash, "t.sh"], cwd=tmp_path, capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0 and r.stdout.strip().endswith("next") and "::warning::" in r.stdout
+
+
+def test_verify_site_checks_ledger_secret(tmp_path):
+    from tools.verify_site import main
+    (tmp_path / "docs").mkdir()
+    f = tmp_path / F.FILE
+    f.write_text("{}", encoding="utf-8")
+    assert main(tmp_path / "docs", None, [f]) == 0
+    f.write_text("sk-ant-" + "a" * 20, encoding="utf-8")
+    assert main(tmp_path / "docs", None, [f]) == 1
+
+
+def test_sent_on_leave_and_many_in_batches(browser, tmp_path, monkeypatch):  # noqa: F811
+    index, srv = site(tmp_path, monkeypatch, ledger()), Server()
+    page = device(browser, index, srv)
+    page.click(".isf-row >> nth=0 >> .isf-x")
+    page.evaluate("window.dispatchEvent(new Event('pagehide'))")      # 1초를 기다리지 않고
+    page.wait_for_timeout(300)
+    assert "t1" in srv.store
+    page.evaluate("""(() => { const s = {hidden: {}, pending: {}, at: {}}; for (let i = 100; i < 220; i++) { s.hidden['t' + i] = '이름'; s.pending['t' + i] = {h: true, n: '이름', k: 'change-' + i}; }
+        localStorage.setItem('news.flowHide', JSON.stringify(s)); })()""")
+    srv.posts.clear()
+    reopen(page)
+    page.wait_for_timeout(300)
+    assert [len(p) for p in srv.posts] == [50, 50, 20] and pending(page) == []
+    page.context.close()
+
+
+def test_restore_low_rank_tells_user(browser, tmp_path, monkeypatch):  # noqa: F811
+    """쪽엔 있지만 10위 밖인 사안을 되돌리면 말없이 사라지지 않는다 (구현 리뷰 N1)."""
+    page = device(browser, site(tmp_path, monkeypatch, ledger(), relay=False), init="localStorage.getItem('news.flowHide') || localStorage.setItem('news.flowHide', JSON.stringify({hidden: {t13: '가람시 사안 13'}, pending: {}}))")
+    page.click(".isf-more")
+    page.click('[data-back="t13"]')
+    assert "순위 밖" in page.inner_text(".isf-off")
+    page.context.close()
+
+
+@pytest.mark.parametrize("w", [521, 640, 820])
+def test_flow_title_visible(browser, tmp_path, monkeypatch, w):  # noqa: F811
+    page = device(browser, site(tmp_path, monkeypatch, ledger(3), relay=False), w=w)
+    assert page.locator("#toolbar .tb-title").is_visible()
+    page.context.close()

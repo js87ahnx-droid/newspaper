@@ -136,7 +136,7 @@ export default {
     const isReviews = (path === "/reviews" && (req.method === "GET" || req.method === "POST")) || (path === "/reviews/reset" && req.method === "POST");
     const isHide = path === "/flow-hide" && (req.method === "GET" || req.method === "POST");
     if (!(req.method === "GET" && path === "/") && !(req.method === "POST" && path === "/translate") && !isPrefs && !isReviews && !isHide) {
-      return json({ ok: false, reason: "GET / · POST /translate · GET·POST /prefs · GET·POST /reviews 만" }, 405, h);
+      return json({ ok: false, reason: "GET / · POST /translate · GET·POST /prefs · GET·POST /reviews · GET·POST /flow-hide 만" }, 405, h);
     }
     if (!sameKey(req.headers.get("X-Reader-Key") || "", env.READER_KEY || "")) return json({ ok: false, reason: "키 없음" }, 401, h);
 

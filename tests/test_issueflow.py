@@ -162,7 +162,7 @@ def test_long_threads_not_pushed_out():
 def test_prune():
     L = {**F.empty(), "days": {"2026-12-22": "ai"},
          "threads": [thread(1, ds(14)), thread(2, ds(15)), thread(3, ds(60, 61)), thread(4, ds(61, 62))]}
-    F._prune(L)
+    F._prune(L, "2026-12-22")
     assert [t["id"] for t in L["threads"]] == ["t1", "t3"]
 
 
@@ -213,3 +213,48 @@ def test_pick_unknown_front():
 def test_config_rejects(bad):
     with pytest.raises(ValueError):
         IssueFlow(**bad)
+
+
+def test_redo_split_group_stays_split(tmp_path):
+    """다시 만들 때 AI 가 더 잘게 나누면 한 사안으로 합쳐지지 않는다 (구현 리뷰 B1)."""
+    write(tmp_path, "2026-12-01", iss("a"), iss("b", "산불"))
+    run(tmp_path, "2026-12-01", ai([g([1, 2], name="묶음 사안")]))
+    run(tmp_path, "2026-12-01", ai([g([1]), g([2], name="라온군 산불")]))
+    assert [(t["id"], t["name"], t["events"][0]["ids"]) for t in led(tmp_path)["threads"]] == [("t1", "가람시 버스 파업", ["a"]), ("t2", "라온군 산불", ["b"])]
+    run(tmp_path, "2026-12-01", ai([g([1], name="새 이름 파업"), g([2], name="라온군 산불")]))
+    assert [(t["id"], t["name"]) for t in led(tmp_path)["threads"]] == [("t1", "새 이름 파업"), ("t2", "라온군 산불")]
+
+
+@pytest.mark.parametrize("bad", [{"topic": ["society"]}, {"thread": ["t1"]}, {"name": 3}, {"line": {}}, {"ids": "1"}, {"ids": [[1]]}])
+def test_wrong_types_never_crash(tmp_path, bad):
+    write(tmp_path, "2026-12-01", iss("a"))
+    assert run(tmp_path, "2026-12-01", ai([{**g([1]), **bad}]))[0] == 0
+    assert led(tmp_path)["days"]["2026-12-01"] in ("ai", "word")
+
+
+def test_cap_holds_when_split():
+    got = F.parse({"threads": [g(list(range(1, 11)), "t1"), g(list(range(11, 21)), "t1"), g([11], name="다른 일 하나")]}, 40, {"t1"})
+    assert [len(x["ids"]) for x in got] == [10, 1]
+
+
+def test_backfill_older_than_latest_day(tmp_path):
+    """늦은 날이 이미 있는 장부에 옛 기록을 채워도 사안이 이어진다 (구현 리뷰 M1)."""
+    for d in ("2026-11-23", "2026-11-24", "2026-12-22"):
+        write(tmp_path, d, iss("i" + d))
+    run(tmp_path, "2026-12-22", ai([]))
+    assert run(tmp_path, "2026-11-24", ai([g([1])], [g([1], "t1")]), start="2026-11-23")[0] == 0
+    assert [len(t["events"]) for t in led(tmp_path)["threads"]] == [2]
+
+
+def test_garbled_fill_day_does_not_stop_today(tmp_path):
+    """메우는 날의 응답이 깨져도 오늘은 AI 로, 막힘이면 더 부르지 않음 (구현 리뷰 M2)."""
+    for d in (1, 2, 3):
+        write(tmp_path, f"2026-12-0{d}", iss("a"))
+    run(tmp_path, "2026-12-01", ai([]))
+    good, n = ai([g([1])]), []
+    run(tmp_path, "2026-12-03", lambda p: n.append(1) or ('{"result": "글만"}' if len(n) == 1 else good(p)))
+    assert led(tmp_path)["days"] == {"2026-12-01": "ai", "2026-12-02": "word", "2026-12-03": "ai"}
+    write(tmp_path, "2026-12-04", iss("a"))
+    log = []
+    run(tmp_path, "2026-12-04", ai(None, log=log))
+    assert len(log) == 1 and led(tmp_path)["days"]["2026-12-04"] == "word"
