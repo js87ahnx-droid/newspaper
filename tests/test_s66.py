@@ -44,7 +44,7 @@ def test_embedded_json_has_no_raw_lt():
     s = json.dumps({"t": "</script><!--<script>alert(1)"}, ensure_ascii=False).replace("<", "\\u003c")
     assert "<" not in s and json.loads(s)["t"] == "</script><!--<script>alert(1)"
     src = (ROOT / "pipeline" / "render.py").read_text(encoding="utf-8")
-    assert src.count('.replace("<", "\\\\u003c")') == 2 and '.replace("</", ' not in src
+    assert src.count('.replace("<", "\\\\u003c")') == 3 and '.replace("</", ' not in src
 
 
 def test_verify_catches_real_secret_values(tmp_path):
