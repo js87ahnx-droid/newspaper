@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 210,
+ "seq": 216,
  "days": {
   "2026-11-23": "ai",
   "2026-11-24": "ai",
@@ -32,7 +32,8 @@
   "2026-12-20": "ai",
   "2026-12-21": "ai",
   "2026-12-22": "ai",
-  "2026-12-23": "ai"
+  "2026-12-23": "ai",
+  "2026-12-24": "ai"
  },
  "threads": [
   {
@@ -1724,6 +1725,76 @@
        "source": "한국경제",
        "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
        "url": "https://www.hankyung.com/article/2026122241097",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "탄핵 규탄 대학생 집회가 국회 앞으로 번졌고 법관 사직과 증인 신청이 이어졌다",
+     "note": "",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "ad865a529a7e8ad2",
+      "4338341043cfb93f",
+      "1a6d8be4750e4283",
+      "a4f285982e0a28c2",
+      "391961e6d0d0e970",
+      "e3add70dcc7c58d1",
+      "4812a4208aed5628",
+      "72fb2536b4f845ad",
+      "cd7516076685ba81",
+      "8d07b474ccf6feee",
+      "b4626631ef92398e",
+      "07632f776410ff05",
+      "14be9df3cff6c1a2",
+      "272c3ad1d826f3d7",
+      "34c9b4bf153853a3",
+      "545786730f438b63",
+      "04b9e5d2e061aef5",
+      "40c4b3260655b7bb",
+      "8c3bd15a78404126",
+      "ff907e4476a16a21",
+      "2de4cea13ce3d24b",
+      "4259ea2ceb0c77f9",
+      "4d9156bd999693d0",
+      "ab2a401b74dafbed",
+      "d824dc88b2faa86b",
+      "dc98217f5e3f4250",
+      "de6452af1560f123"
+     ],
+     "sig": [
+      "총회",
+      "생총",
+      "소추",
+      "핵소",
+      "소집",
+      "법원",
+      "대법",
+      "주대",
+      "가결",
+      "아주",
+      "회서",
+      "남대"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "전남대, 曺탄핵소추 입장 논의 학생총회 소집",
+       "url": "https://www.yna.co.kr/view/AKR20261223092100054",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "충북대 총학생회, 29일 ‘조희대 대법원장 탄핵소추’ 학생총회 연다",
+       "url": "https://www.khan.co.kr/article/202612231504011/",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "한국외대 학생총회 개회… ‘대법원장 탄핵소추 규탄’ 가결",
+       "url": "https://www.chosun.com/national/national_general/2026/12/23/STUU6G3MNJAURAC5PI3ZWNOC44/",
        "lang": "ko"
       }
      ]
@@ -3711,6 +3782,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "한전이 지난달 해킹으로 비공개 군사정보 6건이 새 나갔다고 밝혔다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "a27d62a8ab81d0ea"
+     ],
+     "sig": [
+      "비공",
+      "한전",
+      "해킹",
+      "난달",
+      "지난",
+      "공개",
+      "사정",
+      "킹으",
+      "군사",
+      "유출",
+      "정보",
+      "료까"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\"",
+       "url": "https://www.yna.co.kr/view/AKR20261223181400003",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "한전 해킹, 軍 비공개 자료까지 털렸다… 한 달 만에 사과",
+       "url": "https://www.chosun.com/economy/industry-company/2026/12/23/GUYGGNLGMMYTSNBVGE4TKOLFG4/",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "한전 “지난달 해킹으로 비공개 군사정보 6건 유출”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9adTUyMnVmUGU5OHVfRTBUcGNHS3g1NlBWZzdTeUtnYmV6cjdIR3hqMVA3REYzeV83TDlEODhwTVlENXcweXB3MmJfbW5CQ21aa2VIbVV3?oc=5",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -5259,6 +5374,59 @@
        "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
        "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "트럼프가 칩 수출통제법 서명을 망설이는 가운데 중국이 희토류 보복을 검토했다",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "1f1ff43333181012",
+      "e5ce1a86c7e4e21a",
+      "5d1468c41ebba413",
+      "83644a20b9701c8d",
+      "86877a847377bb07",
+      "c3a03df9bba9e0f9",
+      "f1bf6da5e65de78c",
+      "af26206b9d47ef71",
+      "165ae9c70f4cee71",
+      "1c963d61ed51de7d"
+     ],
+     "sig": [
+      "제법",
+      "서명",
+      "딜레",
+      "레마",
+      "통제",
+      "럼프",
+      "트럼",
+      "보자",
+      "칩통",
+      "두고",
+      "거부",
+      "대중"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "딜레마 빠진 트럼프, 대중 칩통제법 서명 여부에 \"두고보자\"(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261223001251071",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "트럼프, 대중 칩통제법 서명 여부에 “두고보자”",
+       "url": "https://www.chosun.com/international/international_general/2026/12/23/MNSGIOJYMJRTMMDDHFSTIZRXME/",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "딜레마 빠진 트럼프, 對中 칩통제법 서명 물음에 “두고 보자”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yVTV1NFZOZnVOUmhELVp6VXdpNnduN1hrbmZYdGN6bU9HeDN6VjU4eVJrSzN2T3htMnY4WXdFNWM2aFRPd1dCak1DdWFHdTZqcTcxMEJ3?oc=5",
+       "lang": "ko"
       }
      ]
     }
@@ -8154,6 +8322,52 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "바스라 인근 유조선 피격으로 이라크가 원유 수출을 멈췄다",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "6f8142d12f8450a4",
+      "40467ec098c6a767",
+      "b5f656d8bcdc6c4e"
+     ],
+     "sig": [
+      "三艘",
+      "兹",
+      "兹海",
+      "在霍",
+      "尔木",
+      "峡",
+      "峡触",
+      "木兹",
+      "海峡",
+      "称三",
+      "触",
+      "触雷"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "이란 혁명수비대 \"호르무즈서 유조선 4척 기뢰 충돌 폭발\"",
+       "url": "https://www.yna.co.kr/view/AKR20261224002600079",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "호르무즈서 유조선 4척 피격…국제유가 3주 만에 최고",
+       "url": "https://www.hankyung.com/article/202612237422i",
+       "lang": "ko"
+      },
+      {
+       "source": "신화통신",
+       "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nN3BhMWVFWDhKcWlOTGdrV1lkYkthOGYweXNMZ0stZjFvY3dpNTc1OXRfVGRQTEdxamVqSWNlTGIyU05mc25fQkpTQmFKa1hmTF9MTnNRUC1JYUxicGIxSENVSVVFaFE3SENYQ0k2TkNEbDZScGlkSzUtalBBUVk?oc=5",
+       "lang": "zh"
+      }
+     ]
     }
    ]
   },
@@ -8712,6 +8926,50 @@
        "source": "동아일보",
        "title": "“5년 버텼는데 더 힘들어진다”…주담대 165조 금리 재산정에 영끌족 비상",
        "url": "https://www.donga.com/news/Economy/article/all/20261212/135188219/1",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "한은이 금리를 올리면 서울 집값이 2년 뒤 내릴 것으로 추정했다",
+     "note": "한은, 금리인상 시 2년 뒤 서울 집값 11.3% 하락 추정",
+     "n_sources": 8,
+     "front": false,
+     "ids": [
+      "e0b87e7429c41f04"
+     ],
+     "sig": [
+      "금리",
+      "아파",
+      "하락",
+      "효과",
+      "파트",
+      "인상",
+      "트값",
+      "리면",
+      "올리",
+      "집값",
+      "년뒤",
+      "락하"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+       "url": "https://www.yna.co.kr/view/AKR20261223044800002",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "한은 “금리 인상 3년 차에 집값 하락 효과 극대화”",
+       "url": "https://www.hani.co.kr/arti/economy/economy_general/1293296.html",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZW1XRmR3VC1PVU9lV1g3eDROMHJhMWliS0lHTHhFOUZLYnpKajU3SHpYLW40X1hhQjhmallOTC0xQS02R2dsdTZmazc5VW9jVEE?oc=5",
        "lang": "ko"
       }
      ]
@@ -9590,6 +9848,52 @@
        "source": "Politico Europe",
        "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
        "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "성탄 휴전을 앞두고 러시아가 우크라이나에 대규모 미사일 공습을 가했다",
+     "note": "휴전 직전 러 공습으로 20명 안팎 사망",
+     "n_sources": 13,
+     "front": true,
+     "ids": [
+      "9b16d968225338b5",
+      "97c28a748473f1b2",
+      "c39ca2853dfdec26"
+     ],
+     "sig": [
+      "ceasefire",
+      "ukraine",
+      "christma",
+      "hour",
+      "russian",
+      "russia",
+      "attack",
+      "missile",
+      "kill",
+      "ahead",
+      "strike",
+      "truce"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "CNN",
+       "title": "Russia strikes Kyiv just hours before temp ceasefire expected to begin",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXp4M3BoZjJ1cGZNaXNraUozX000VENnZXoxdFN1WlBENGdXOVI5ajQ5RmQzbXVCUUlIWkprQlpwMVZHLUdRQ21lZERyWVk1SW1KV0ZiX1BCbGNWVjZFSG02XzIyWDFKd0NETjhHbExJaWhTUW9hRTZuc21vMkNhQ3BiZlZRZFpYNFBNalZHLUZXRFJCSXA4bHNpanJKaXk0bUNqOThUVTZXbzZmVWJBVkVnZ3lNZHNTb1BjVQ?oc=5",
        "lang": "en"
       }
      ]
@@ -10474,6 +10778,50 @@
        "source": "조선일보",
        "title": "曺 탄핵소추 속 범보수 연대 요구… 한동훈, 23일 첫 가처분 심문",
        "url": "https://www.chosun.com/economy/economy_general/2026/12/20/GA2GKYRUGUYWKNJYGEZDSM3GGU/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "한동훈의 제명 효력정지 가처분 첫 심문이 열렸다",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "cd7121c21539fe56"
+     ],
+     "sig": [
+      "한동",
+      "심문",
+      "동훈",
+      "가처",
+      "처분",
+      "제명",
+      "동혁",
+      "장동",
+      "각한",
+      "변론",
+      "범죄",
+      "심각"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "한동훈 '제명 가처분' 첫 심문…장동혁 \"여론 조작해 정권 붕괴\"",
+       "url": "https://www.yna.co.kr/view/AKR20261223163700004",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "장동혁·한동훈 2차 징계대전 본격화…오늘 가처분 심문에 장동혁 직접 변론",
+       "url": "https://www.khan.co.kr/article/202612230727001/",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "장동혁, 법원서 한동훈 직격…“‘김경수 드루킹’보다 심각한 사건”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/23/MVQTAZBVMY3DOMBVGA4TSZJYGY/",
        "lang": "ko"
       }
      ]
@@ -11750,6 +12098,52 @@
        "source": "경향신문",
        "title": "[속보]‘투표록 조작’ 선관위 직원 1명 구속…이번에도 2명은 기각",
        "url": "https://www.khan.co.kr/article/202612222256001/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "특검이 노태악 전 선관위원장을 부르고 입찰비리 직원 구속심사를 열었다",
+     "note": "특검, 24일 노태악 전 선관위원장 피의자 조사",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "afa6cbf28b0d1ee2",
+      "d536505df9645f9e",
+      "e7b69ebeec2628b4"
+     ],
+     "sig": [
+      "외유",
+      "출장",
+      "소환",
+      "유성",
+      "노태",
+      "태악",
+      "의혹",
+      "특검",
+      "내일",
+      "관위",
+      "선관",
+      "위원"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "특검, ‘외유성 출장 의혹’ 노태악 前선관위원장 내일 첫 소환",
+       "url": "https://www.donga.com/news/Society/article/all/20261223/135255716/1",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "특검, '외유성 출장 의혹' 노태악 前선관위원장 내일 첫 소환",
+       "url": "https://www.yna.co.kr/view/AKR20261223072800004",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "[속보] 특검, ‘외유성 출장 의혹’ 노태악 前선관위원장 내일 첫 소환",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVjhlYzFETXRRWWVtekE5NHVvTXNEUl9xaV9sMkdRTHlpeWc2V0lBTEduVDNzOElERnUwSXVxbEE5WkFKanRoU1pydFpxUQ?oc=5",
        "lang": "ko"
       }
      ]
@@ -15433,6 +15827,38 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "조작기소 특검이 기록 전자화에 AI를 도입해 보안 논란이 일었다",
+     "note": "조작기소 특검, 기록 전자화 AI 도입 보안 논란",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "a4b6da936e278902"
+     ],
+     "sig": [
+      "작기",
+      "기소",
+      "조작",
+      "특검",
+      "소특",
+      "견요",
+      "뤄질",
+      "소취",
+      "안감",
+      "이뤄",
+      "자화",
+      "제차"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "[2027전망] 조작기소 특검 본격 가동…李대통령 재판 '공소취소' 이뤄질까",
+       "url": "https://www.yna.co.kr/view/AKR20261222113300004",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -16433,6 +16859,50 @@
        "source": "AP",
        "title": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready",
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODcwVnpUZklqZkxPNGR4Um1ycGZFVzlrdHBBak56QlUyVzFoTU9nY19ZX0V2aU5yMjV5Wm03ZWRwS3JzN3hZVzJmZVB3emNwX0ZJVkJzZlNRdmFRc0FzWnJJQVpXa0pSWUlYbUpHckhuZVdiM2JpSmtyeHJLbXZhcmNHVjNmMW5lcWJPclZ4ZWpyQXVIMlNVSHhlMVZrQVVL?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "케냐가 에볼라 종식을 선언해 발병국은 콩고민주공화국만 남았다",
+     "note": "",
+     "n_sources": 8,
+     "front": false,
+     "ids": [
+      "165c1e59e3f99b17"
+     ],
+     "sig": [
+      "kenya",
+      "day",
+      "ebola-free",
+      "declare",
+      "ebola",
+      "infection",
+      "itself",
+      "case",
+      "clare",
+      "countdown",
+      "officially",
+      "sol"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "케냐도 에볼라 종식 선언…민주콩고는 계속 확산",
+       "url": "https://www.yna.co.kr/view/AKR20261223186600099",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
        "lang": "en"
       }
      ]
@@ -17499,6 +17969,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "최민희 명패가 빠진 최고위에서 친청계가 징계를 부당하다고 반발했다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "5530cba6cf0fc7cb"
+     ],
+     "sig": [
+      "민희",
+      "최민",
+      "친청",
+      "청계",
+      "고위",
+      "빠진",
+      "명패",
+      "與",
+      "최고",
+      "과도",
+      "부당",
+      "반발"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "최민희 명패 빠진 與최고위…친청계 \"부당·과도\" 일제히 반발",
+       "url": "https://www.yna.co.kr/view/AKR20261223074000001",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "최민희 빠진 與최고위…친청계 “참담, 다음은 정청래냐”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261223/135252986/1",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "최민희 명패 뺀 與 최고위…친청계 “김민석은 더 무거운 징계해야”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/23/GJRDSOBZMQYTAYTDGRRTKZBWGY/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -17870,6 +18384,50 @@
        "source": "Le Monde",
        "title": "En Espagne, accord entre la droite, arrivée en tête des législatives, et l’extrême droite pour diriger le Parlement",
        "url": "https://www.lemonde.fr/international/article/2026/12/21/en-espagne-accord-entre-la-droite-arrivee-en-tete-des-legislatives-et-l-extreme-droite-pour-diriger-le-parlement_6824098_3210.html",
+       "lang": "fr"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "우파와 극우가 다수인 스페인 새 의회가 개원했다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "a64942fa787a53ef"
+     ],
+     "sig": [
+      "take",
+      "coalition",
+      "domin",
+      "droite",
+      "extr",
+      "fragile",
+      "parlement",
+      "rentr",
+      "spain'",
+      "both",
+      "espagne",
+      "parliament"
+     ],
+     "articles": [
+      {
+       "source": "Politico",
+       "title": "Spain’s fragile coalition takes power",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSy1HU3J6MzFVSi0zSTlUYWZvcEdqenZ3cUVfR1drSzNiZWN5WXc2N1MwUXNRMlZ0WHcyWG4tR1BJUmtKYjRKb1RYdzJXcFltZmtCOGJQY3FVN3NLSzljLUxXSGZ5ZGhOZHgtZC00MmM2QmQydzBCMW9FUUxzejNBX092T1d3clJVdFBBRWpjTWdfc1o2WXdGaTlyNXcwczF3UF8tVg?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Spain's right takes charge of both houses of new parliament",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUs2eXlrSFFRcXk4Y2JoNU1ReHo2TTJfdE9UQXA5LWp4V2N0QzctekRycEN5S0pELWI1SmtzaHdJYkVrX3dVZmI3VEhHS0ptRjBaSTBZQ2RGaUxSNUZFZGJrZUZZNTlEVmV1djl0dGNmbzFXWHRfaE92eXQ2cmVSMEhQbjNIbWI4czF5X1NCckZSUnhkTTA2MGJn?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Le Monde",
+       "title": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
        "lang": "fr"
       }
      ]
@@ -19398,6 +19956,55 @@
        "title": "Eisenkot leaves for first meeting with President Trump",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "트럼프가 아이젠코트와 첫 회담 뒤 이란 신규 공격 계획이 없다고 밝혔다",
+     "note": "",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "200c35bfcd0df5aa",
+      "7bbd2a3cc2a7a6f8",
+      "2a40a7cbdd0702f1",
+      "4f3c8d7060e3b804",
+      "9e5a1518b56961bb",
+      "d56de185c56a108d"
+     ],
+     "sig": [
+      "이란",
+      "럼프",
+      "트럼",
+      "젠코",
+      "이젠",
+      "라엘",
+      "스라",
+      "코트",
+      "아이",
+      "당장",
+      "란전",
+      "회담"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란전 향배 주목",
+       "url": "https://www.yna.co.kr/view/AKR20261223022800071",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "트럼프·아이젠코트 첫 대면…“美의 이스라엘 군사지원 논의”",
+       "url": "https://www.donga.com/news/Inter/article/all/20261223/135251782/1",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "네타냐후 떠난 이란전 향방은…트럼프·아이젠코트 첫 정상회담",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cEtFZ3lJN1llOEVpVUhzOXhST3RsdzBYT3djUENCcWNPWmQwNDF4czNGeGZidi0zMUVrZG8xMTdCREFUVnNKYzBJZHl6VU95NTNCb1F3?oc=5",
+       "lang": "ko"
       }
      ]
     }
@@ -25048,6 +25655,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "한준호가 본인 고발사건에서 직무를 회피했다",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "fd6d7c986fdc745a"
+     ],
+     "sig": [
+      "본인",
+      "한준",
+      "사건",
+      "준호",
+      "직무",
+      "고발",
+      "회피",
+      "보고",
+      "수사",
+      "그대",
+      "무회",
+      "사권"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "한준호, 본인 고발사건 직무회피…경찰 인사권은 그대로",
+       "url": "https://www.donga.com/news/Society/article/all/20261223/135255963/1",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "본인 사건 보고 안 받겠다는 한준호…지휘·인사권은 그대로",
+       "url": "https://www.yna.co.kr/view/AKR20261219051000530",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "한준호 장관, 본인 고발 사건 ‘직무 회피’ 신청···“수사 독립성·공정성 확보 위한 조치”",
+       "url": "https://www.khan.co.kr/article/202612231504001/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -26172,6 +26823,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "필리핀 의회가 소토를 새 부통령으로 승인했다",
+     "note": "의회, 두테르테 후임 소토 부통령 승인",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "e02e521de744048b"
+     ],
+     "sig": [
+      "sotto",
+      "vice",
+      "president",
+      "philippine",
+      "congres",
+      "approve",
+      "vicente",
+      "为菲",
+      "副总",
+      "宾副",
+      "成为",
+      "托成"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Philippine Congress approves Vicente Sotto as vice president",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkpRaGYtQ2J4QkJrMjBzVlV3aENfbzV5Q09VVHdkWF9SRmVvTWRNM0xEZWxacXk2OHFxN19KRWJmWlRwM3hPa2pJNjFnR2phMkMtX2MzV2VuRVMwaTBQVVZMMUFDSG1fdW4tYlVOcERJNkRsMmRfTnIxSHJTdGlTUGxBbWxGVHZkLUl4dkRPQklrbDZNWTZkYl8waUJ3dTQwekxPSU9NUVRib3gtcjlFanRR?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Philippine Congress Approves Sotto as New Vice President After Duterte Ouster",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/philippine-congress-approves-sotto-as-new-vice-president-after-duterte-ouster",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNby1odC1aYVJPakNIdDQ4eGFUbjQwaXpEaHhNWERFREctdkNia3MtUGd3Sm5kN2dVSWtZUUNrS0lZMTM2cDJOanNUdTBmWlMxbG5wWlBLVU45SEhSX1ZPV0ctQ2E4NmxRUEtiVmgwVEdSODlUREhMX2JxVHI0QmNJT2dLQ3MxVExiV0lCbm1LXzBKMjViSWt1NjR1bmdQa29QQzFWRU1LSFVBTFN2bGh5Q2xjNGY2QURo?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -26630,6 +27325,50 @@
        "source": "Financial Times",
        "title": "Lebanon arrests top former officials over Beirut port blast",
        "url": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "헤즈볼라 지지자들의 도로 봉쇄로 베이루트가 마비됐고 시위가 이어질 전망이다",
+     "note": "헤즈볼라 지지자 봉쇄로 베이루트 마비, 시위 지속 예고",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "bba55a7c7b775653"
+     ],
+     "sig": [
+      "beirut",
+      "hezbollah",
+      "supporter",
+      "protest",
+      "road",
+      "block",
+      "intensify",
+      "tree",
+      "acces",
+      "beyrouth",
+      "blockieren",
+      "bloquent"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+       "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Financial Times",
+       "title": "Hizbollah blocks roads in Beirut as protests intensify",
+       "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0",
        "lang": "en"
       }
      ]
@@ -27101,7 +27840,7 @@
   {
    "id": "t122",
    "name": "트럼프 백악관 대변인 인선",
-   "topic": "politics",
+   "topic": "international",
    "born": "2026-12-06",
    "events": [
     {
@@ -27281,6 +28020,50 @@
        "source": "CNN",
        "title": "Trump names new White House communications director",
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVIyQjNLREVxTXVFcWJvMXRZSF9zaFZENzZiZEFqVHFXdVNkSC1aVVZmc21sLXp3aEhZd2pQWU54TXhyVGhWdVVBcHJhQktfeE44Y3ZGZk5rX2MtcURkMk1aRWQ5R1dLck1fYU5rUmhVSks1cXhkWnZaSGFIbndJV0ZVZTViRG1U?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "트럼프가 에이젠을 새 백악관 공보국장으로 지명했다",
+     "note": "트럼프, 새 공보국장에 에너지 담당 에이젠 지명",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "c8f1d4a126071321"
+     ],
+     "sig": [
+      "agen",
+      "communication",
+      "jarrod",
+      "director",
+      "white",
+      "house",
+      "official",
+      "energy",
+      "blanche",
+      "cheung",
+      "comm",
+      "directeur"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Trump appoints Jarrod Agen as White House communications director",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+       "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
        "lang": "en"
       }
      ]
@@ -27505,6 +28288,50 @@
        "source": "Al Jazeera",
        "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
        "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "파키스탄 공습을 두고 아프간은 민간인 사망을, 파키스탄은 무장대원 사살을 주장했다",
+     "note": "파키스탄 공습에 아프간은 민간인 12명 사망, 파키스탄은 무장대원 19명 사살 주장",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "5ac788b5e8b4cc4f"
+     ],
+     "sig": [
+      "afghanistan",
+      "airstrike",
+      "pakistan",
+      "pakistani",
+      "taliban",
+      "children",
+      "killed",
+      "kill",
+      "carried",
+      "mostly",
+      "northern",
+      "pakistanai"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "아프간 \"파키스탄 공습으로 12명 사망…대부분 어린이·여성\"",
+       "url": "https://www.yna.co.kr/view/AKR20261223161400104",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
        "lang": "en"
       }
      ]
@@ -28482,6 +29309,50 @@
        "source": "Bloomberg",
        "title": "Three People Survive US Strike on Suspected Drug-Smuggling Boat",
        "url": "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "미군이 카리브해 마약 의심 선박을 공격해 2명이 숨졌다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "749528c44eeabb78"
+     ],
+     "sig": [
+      "caribbean",
+      "military",
+      "boat",
+      "drug",
+      "alleged",
+      "kill",
+      "two",
+      "strike",
+      "struck",
+      "vessel",
+      "killing",
+      "people"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3hzc3RTZjhicFpfMFF1cUtoWmV5bGhWQ1VWRXVBYzgwa3hYY004aDNkQ1FqOGktZEZkeFcwdGFCNjRhXy1QTmZ4R3hLTW51VEY2TlE5NURIS181bXVtTFZ0cVFWRUtSa1hGLUtoY3JPbjFsYnNxX1c4U011a2Q5amhBbjRBeE5pd0ZodEd6SV9ocGptR3d6aHhXQ0kxZw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "US military says it struck vessel in Caribbean, killing two",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+       "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
        "lang": "en"
       }
      ]
@@ -32176,7 +33047,7 @@
   {
    "id": "t163",
    "name": "세르비아 화약공장 폭발",
-   "topic": "incidents",
+   "topic": "international",
    "born": "2026-12-13",
    "events": [
     {
@@ -32541,6 +33412,50 @@
        "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "보안카메라에 러시아 추정 드론이 찍힌 것으로 전해졌다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "2634ed44c1e2c3f5"
+     ],
+     "sig": [
+      "ausgel",
+      "detonation",
+      "drohnen",
+      "explosionskatastrophe",
+      "explosive",
+      "laut",
+      "munitionsfabrik",
+      "nnten",
+      "russische",
+      "serbian",
+      "라에",
+      "안카"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "‘1800명 사상’ 세르비아 공장 폭발... 보안카메라에 러 추정 드론 잡혔다",
+       "url": "https://www.chosun.com/international/international_general/2026/12/23/3YQOBO3OC5EXFL4Q2IFTLFYQOM/",
+       "lang": "ko"
+      },
+      {
+       "source": "Fox News",
+       "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+       "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+       "lang": "en"
+      },
+      {
+       "source": "Der Spiegel",
+       "title": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben",
+       "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e",
+       "lang": "de"
       }
      ]
     }
@@ -34933,6 +35848,52 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "S&P가 엔비디아 신용등급을 낮췄고 황은 후계 구상을 내놓았다",
+     "note": "S&P가 경영진 감독 결함 등을 이유로 엔비디아 등급 강등",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "ab4d7058225d05ba",
+      "525fb3a7480531a7",
+      "732383bd6408ff12"
+     ],
+     "sig": [
+      "용등",
+      "등급",
+      "비디",
+      "엔비",
+      "강등",
+      "디아",
+      "신용",
+      "젠슨",
+      "하향",
+      "aa",
+      "추가",
+      "결함"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "‘젠슨 황 리스크’에 엔비디아 신용등급 강등",
+       "url": "https://www.donga.com/news/Economy/article/all/20261224/135258870/2",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "신용등급 하락한 엔비디아 ... 젠슨황의 복안은 ‘이것’",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOUXBOVzV5NGNfQnRaZ0lqbS1Ccl81YWdYUkg2V24wb29DTldqN09zN2FlMld4a2RTdGhXMWhCTTA1SjJVVHk2a2VoS0p3OHlUeG82MHlB?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "S&P, 엔비디아 신용등급 ‘AA-’로 강등…조사 결과 따라 추가 하향 경고",
+       "url": "https://www.khan.co.kr/article/202612230810001/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -35157,6 +36118,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "이스라엘 공격으로 숨진 네팔 평화유지군 4명의 시신이 네팔에 도착했다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "2128d260f25ea5ca"
+     ],
+     "sig": [
+      "peacekeeper",
+      "bodie",
+      "nepal",
+      "killed",
+      "receive",
+      "israeli",
+      "artillery",
+      "nepalese",
+      "arrive",
+      "four",
+      "syria",
+      "israel"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Nepal receives bodies of four peacekeepers killed in Israeli strike",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlJTeHpldjVTcWh4SVlzS00xT3NzZTB5SjkyQzYyTndiRjdVaFFEY2s1RTdfQXhTZkhQeERXRW1ZUmZMcDBiRzVYRUs5RlVzS0FfSktxaEc5NGpjOVpMdF90d3N2RXN2eVEyb1ZTeGk1SkhRTm1obVcwbDJuTE83UTN2WWlfMHBZcThrUjU5eW5jQnAzc1BZR2ZGOHRVcjc1aEZWaHQtQThjNXBUYlVFX0JuQTZXcUk?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Bodies of 4 Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalBEaW15NnZhMUdzTWZQOWtnQlNoaHBrU1NrcERKLWpfeHh0QWNLYWktcC1sY2hFQmJRYWFnZWRFVkRadm1IZ1habFRSckM2OXNvRGstb2lRWHFTVGpEc0lrOFcyN2JXQmRWZExObVprOTJhTjEwcFVqckZxa2FWT0E4aUVQMUE2Z3dIemttcndEenV3dkR5b3FpTkhoMWRsdGc?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+       "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -35215,7 +36220,7 @@
   },
   {
    "id": "t184",
-   "name": "한국은행 지방 이전 검토",
+   "name": "공공기관 지방 이전과 한은 반발",
    "topic": "politics",
    "born": "2026-12-17",
    "events": [
@@ -35491,6 +36496,60 @@
        "title": "오세훈 “경제수도 서울이라면서 한국은행 빼가나”···지방 이전 반대 목소리",
        "url": "https://www.khan.co.kr/article/202612211423001/",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "174개 공공기관 지방 이전이 발표돼 한은이 세종으로 가게 되자 노조가 반발했다",
+     "note": "",
+     "n_sources": 8,
+     "front": true,
+     "ids": [
+      "9b5799ba20327c8a",
+      "c8b824386398a532",
+      "d2a79f8d7501fcda",
+      "156b4b98676930d7",
+      "1574237aca2f16e6",
+      "433f6094c7a42a12",
+      "43fdf168919a9ce1",
+      "9110438dd161d7ee",
+      "9c2aef25fe6a781e",
+      "e3df08aec17c0fa4",
+      "e464dafb5c4174bf"
+     ],
+     "sig": [
+      "bank",
+      "korean",
+      "央",
+      "central",
+      "centrale",
+      "seoul",
+      "划将",
+      "国计",
+      "家机",
+      "将央",
+      "构迁",
+      "离首"
+     ],
+     "articles": [
+      {
+       "source": "Nikkei Asia",
+       "title": "South Korean government says central bank to leave Seoul",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEJiOUNIbkFRejliMEpOZGJRV3B3My1GMXhreTJlQzVRM2JjMXFxdGN4WUxmdDhzQ0hIbkhDR2Q5MkpNZFRXcjdvOHJzQnFoNk12QWNwWlZxdGFUaHFyYnlDMTNRMV9tazE0Q3ZzQmlZMjBRSDdwQ1FsaU5zaHZDVldKOU9fci1BNVNZd0N1Vm1RSzJvQnJVdHhmclZuTUFHOHdSNg?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Financial Times",
+       "title": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
+       "url": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "South Korean plan to move central bank out of Seoul sparks union protest",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
+       "lang": "en"
       }
      ]
     }
@@ -36854,7 +37913,7 @@
   {
    "id": "t196",
    "name": "일본 안보 3대 문서 개정",
-   "topic": "international",
+   "topic": "politics",
    "born": "2026-12-19",
    "events": [
     {
@@ -36947,6 +38006,50 @@
        "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZeVFvMlNWdmRoUDFaM2M2WnFTeWFnbnAweGZBbDMtX0FmZEVOZm5DeUtWcmVyTUE4MUJGSTN0LVZuYjhRUUdxS2ZCV2FicVN5YTd6UTNOM0sxa3dhNDVibl9JZlQzMndmMVpZ?oc=5",
        "lang": "zh"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "북한이 일본 안보 문서 개정에 열도 전체를 과녁으로 삼겠다고 위협했다",
+     "note": "북한, 일본 안보 3문서 개정에 열도 전체 공격 위협",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "cc59655a53cd006d"
+     ],
+     "sig": [
+      "과녁",
+      "열도",
+      "문서",
+      "안보",
+      "정에",
+      "개정",
+      "北",
+      "째로",
+      "통째",
+      "위협",
+      "전체",
+      "일본"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "北, 日안보 3문서 개정에 “긴장 고조 시 열도 전체 우리의 과녁”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261223/135251785/1",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "北, 日안보 3문서 개정에 \"재침기도…열도 전체 과녁 될 수도\"",
+       "url": "https://www.yna.co.kr/view/AKR20261223011300504",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "북한, 일본 ‘안보 3문서’ 개정에 “열도가 통째로 우리 과녁” 위협",
+       "url": "https://www.hani.co.kr/arti/politics/defense/1293276.html",
+       "lang": "ko"
       }
      ]
     }
@@ -37461,6 +38564,50 @@
        "title": "US military is carrying out exercises in the Caribbean Sea near Cuba",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "미국이 쿠바 인근 군사훈련에서 기습작전 연습까지 검토한다는 보도가 나왔다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "ade323faf547c087"
+     ],
+     "sig": [
+      "near",
+      "cuba",
+      "military",
+      "exercise",
+      "fuel",
+      "possible",
+      "fear",
+      "command",
+      "conducting",
+      "军演",
+      "加勒",
+      "勒比"
+     ],
+     "articles": [
+      {
+       "source": "한겨레",
+       "title": "쿠바 코앞서 군사훈련 나선 미국…“동요시키려 기습작전 연습도 검토”",
+       "url": "https://www.hani.co.kr/arti/international/america/1293357.html",
+       "lang": "ko"
+      },
+      {
+       "source": "CNN",
+       "title": "US military exercises near Cuba fuel fears of possible operation",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjVrdE9CQXcxWW9fN0gtenB5dU9ETlFIYUZ6TUR5MlFsckF6WW5BWkt3Vy1vbW13dVRIbXNMdmpfWWc4NS1NakIxSTI2NU82dHNSQTk4RmV6Um1zVEhoYVlMZEdPTDUwNVZOXzBQei13VElkVnhfTGNpc0FHZElub1llSks4bXVjdF9ZWm43NUNhYzZRSnNKeTk4dDhHNUVSZWxjTTVQdDRiQQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "차이신",
+       "title": "美国在古巴附近加勒比海域军演 古巴称已更新防御计划",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQ3F5NmQ4QlpIUUJnSWgzQWZpLXo1X19PZlBPTlRtZ2ZaUkx6SGZSdmdWdnBKQ3JEUjB3Zm13Y2xEOVhxU3djQ1hoT1lYS1hDeWZjNXhwZHBWTEdEdlkzZHE2d0Y2N0pQdUE?oc=5",
+       "lang": "zh"
       }
      ]
     }
@@ -38076,6 +39223,50 @@
        "lang": "zh"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "칼리드가 안와르의 부총리직 제안에도 내각을 떠나기로 했다",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "8a267cc65a0e493c"
+     ],
+     "sig": [
+      "cabinet",
+      "malaysia",
+      "anwar",
+      "khaled",
+      "亚国",
+      "将辞",
+      "布将",
+      "辞职",
+      "防部",
+      "国防",
+      "来西",
+      "西亚"
+     ],
+     "articles": [
+      {
+       "source": "SCMP",
+       "title": "Malaysia’s Khaled to quit cabinet despite Anwar’s direct overtures about deputy PM job",
+       "url": "https://www.scmp.com/week-asia/people/article/3379139/malaysias-khaled-quit-cabinet-despite-anwars-direct-overtures-about-deputy-pm-job",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Malaysia Defense Minister Resigns Following Party’s Cabinet Exit",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/malaysia-defense-minister-resigns-following-party-s-cabinet-exit",
+       "lang": "en"
+      },
+      {
+       "source": "신화통신",
+       "title": "马来西亚国防部长宣布将辞职",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjMzgyeVNXc0J1LWo2dHRLUHU0M004YVhCZDR1czFpTTlLQWdGR29hSk5wdnFOaDlCNzVNXzN3SlVPZExBdVNrd2h6cG5JQ3NScmJZWHQ5VE1Xdkd1OWNJaHY3UFdGb0oyXy1yeEMwTDNOVU9EYVpLcWYzMUl1N2s?oc=5",
+       "lang": "zh"
+      }
+     ]
     }
    ]
   },
@@ -38230,7 +39421,7 @@
   {
    "id": "t209",
    "name": "적십자 본부 트럼프 재단 매각 논란",
-   "topic": "politics",
+   "topic": "international",
    "born": "2026-12-23",
    "events": [
     {
@@ -38276,6 +39467,53 @@
        "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
        "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "line": "트럼프가 적십자 부지 매각 계획 철회 가능성을 시사했다",
+     "note": "적십자 본부를 재단에 매각, 법·윤리 논란",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "9a892b19319730fb",
+      "3f629f4f5e451e53",
+      "47037cdc9b31d36b",
+      "a88f91c45e9e2a3c"
+     ],
+     "sig": [
+      "building",
+      "cros",
+      "red",
+      "american",
+      "fact",
+      "hau",
+      "headquarter",
+      "wieder",
+      "schon",
+      "trump'",
+      "neue",
+      "ein"
+     ],
+     "articles": [
+      {
+       "source": "BBC",
+       "title": "Inside Trump's $25m deal to buy American Red Cross building",
+       "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Five facts about the American Red Cross headquarters building in Washington",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTUyTTZQRHpKZDlPVndvWURFRmt3cktaWTRxZEpveGxxdUcyZTBUR0g5VXpaeE1QZk5MSjRHa21RMWphMTE5VF9BOVNOMGtsRURtY0w3Z2RjOUZWRGxMeG5xVzcyMi1fTlFjeEtmRFhrZDVDUno1ejFkd214S2F5T2ZDSFdyRXJ4VWhfSUpjTEk0LXFPYnBPTnpyS2VhZWxHcDVlTktHV0FwQXZuRGludWE4dw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Der Spiegel",
+       "title": "Donald Trump: Er will schon wieder ein neues Haus",
+       "url": "https://www.spiegel.de/ausland/donald-trump-er-will-schon-wieder-ein-neues-haus-a-49bbf3b5-2c86-4818-a7a3-e7ed3d49f70f",
+       "lang": "de"
       }
      ]
     }
@@ -38329,6 +39567,325 @@
        "title": "국힘 원로들 “제발 통합을” 주문에도…장동혁 “당내 문제보다 대여투쟁 중요”",
        "url": "https://www.khan.co.kr/article/202612221713001/",
        "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t211",
+   "name": "클린트 이스트우드 별세",
+   "topic": "entertainment_sports",
+   "born": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "line": "이스트우드가 96세로 세상을 떠났다",
+     "note": "이스트우드 96세로 별세, 아카데미 4관왕",
+     "n_sources": 15,
+     "front": true,
+     "ids": [
+      "eb49f3308126cde6",
+      "192e8b2e02c6fc98",
+      "8f2bda72f9116cf0",
+      "979591ffcd2d238f"
+     ],
+     "sig": [
+      "oscar-winning",
+      "director",
+      "die",
+      "actor",
+      "hollywood",
+      "dead",
+      "tough",
+      "guy",
+      "film",
+      "star",
+      "aged",
+      "titan"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Clint Eastwood dead at 96",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Telegraph",
+       "title": "Clint Eastwood, Oscar-winning Hollywood icon, dies aged 96",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjQySEdIRndicUdxQkc4aFgzTFdOdGdET1FNMlBfMGRYNndHbVZXVUFmZjBjd2Q2SkJYSERpVGQ4aE1GRGJzemREaWt0RkZlQVNxY0o1cF9wck5lOWJ1QTFFRUFzclFRZkVWSGRkWEV6WkwyMFd5aTlEd0hMQ21WSDJaeHhPM0lVZV90Zk0tSFloeE9LYWktNEFJcw?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t212",
+   "name": "핀란드 영공 드론 격추",
+   "topic": "international",
+   "born": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "line": "핀란드가 자국 영공에 들어온 미확인 물체를 격추했다",
+     "note": "핀란드가 2차대전 후 처음으로 자국 영공에서 미확인 물체를 격추했다",
+     "n_sources": 9,
+     "front": false,
+     "ids": [
+      "45ec31b2f622900c",
+      "2701747209af2f67"
+     ],
+     "sig": [
+      "finland",
+      "shoot",
+      "down",
+      "drone",
+      "airspace",
+      "suspected",
+      "flying",
+      "fighter",
+      "jet",
+      "security",
+      "latest",
+      "finnish"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "Finnish fighter jets shoot down suspected drone flying over Finland’s airspace",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Finland fighter jet shoots down drone in latest security scare",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Finland Shoots Down Suspect Drone or Missile in Its Airspace",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelZjalI0dU1SUmF5WUJSSDZoYkdGdDdDVGtIcU9CUnlrb05jZ3JpXzRpdkg4U24zS2p1Q0pGLUczRXBaWlAwNkF3QkZTM29xNmI3eDk4M0ttbDRTVW5pNWVVSHA2Y0I1dGpyQkxRdUNSQnRKNGZBN3RqUm8xZC0tVjFOemU1V1FXUjdkMURjVWZCck5BVFRLT1JDRWw5U085THRJN0hJNUNveWxfUEMxNUYxbXU?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t213",
+   "name": "지미 라이 입원과 석방 요구",
+   "topic": "international",
+   "born": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "line": "지미 라이가 병원으로 옮겨지자 미국과 영국이 석방을 촉구했다",
+     "note": "지미 라이 입원 보도, 영미 석방 촉구에 중국 반발",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "4898d91a4fbc3559",
+      "550d1349e7236213"
+     ],
+     "sig": [
+      "jimmy",
+      "lai",
+      "release",
+      "call",
+      "hospitalization",
+      "hong",
+      "kong",
+      "uk",
+      "report",
+      "hospitalisation",
+      "hospitalised",
+      "mogul"
+     ],
+     "articles": [
+      {
+       "source": "Washington Post",
+       "title": "U.S., Britain call for Jimmy Lai’s release amid his hospitalization",
+       "url": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "UK calls for release of Jimmy Lai following reports of hospitalisation",
+       "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Nikkei Asia",
+       "title": "Jimmy Lai hospitalization reports put jailed Hong Kong mogul back in focus",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVIxVkU2V1AwSHU5b1QyQ0NxdF81djFYaWFyc0E5MGZvcU9LSWp2TGR6ZEZBNFhpMUlvVXZwRURaaDI1ams2UGxQSkFfRVVTQU1sNnU3Umc2RW9uR0hINUdlVXFjdnkzT0s1MWk0U1VFbjVYRmpmN1Q2V1dja0NldGJVRXY3dURSYnQwODlUeG1sMm8xVXpHRnBIQjZ4SFNHYUd5RHVwejRvUGtWcHVibWROY2h6UUh6NGdZQnc3VGd5emhxWkxvS1pVVQ?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t214",
+   "name": "페루 산사태 피해",
+   "topic": "international",
+   "born": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "line": "페루 산사태 피해가 커져 인근 볼리비아도 피해를 입었다",
+     "note": "페루 산사태 사망 54명·실종 60명, 볼리비아도 피해",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "730413f52ff2ff11"
+     ],
+     "sig": [
+      "landslide",
+      "peru",
+      "ni",
+      "el",
+      "boue",
+      "coul",
+      "rou",
+      "pluie",
+      "provoqu",
+      "li",
+      "moin",
+      "nouvelle"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "At least 23 dead after landslide in Peru",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSkRTNjVvcUxvTjFEdG5DdkQ1ZTBMbmJoUi12SEVfeHlLRHo3SUw0cEU5a1oyYUNrQWhWSERhZF9udmFlTUFoU05RV0g1bldFaDZjWlVKQU1CcFEwYnlWLVhkNHh4VGhoSjc5eHd2NkpUdGs1TzR2dzBvS3RQbzBFblZDTDJnQQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Death toll from landslide in southern Peru climbs to 34",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzdmdmxhOWVXdzgzZWpBQnNBSllUWVRCTVBZOTk3eF9mMjA1elVpTTlQZHZiU0ZNN01CRE1pSDVTYndndjRQMk9BSzN3YnpPTzd4cGg3U0E4RUZpb1pwdk5TUkVRdHZpZjRXLTROeWxaUGlpSzhYZ183d2Y1dS0xRHFPYl9qaDhGNmg3eVJNVlA1UmxBMmpwZ1pWY25NWHN5dnFR?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Dozens dead in second landslide to hit Peru in a week",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t215",
+   "name": "미국 소말리아 난민 추방",
+   "topic": "international",
+   "born": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "line": "미국이 소말리아 난민 출국을 요구했으나 법원이 집행을 잠시 막았다",
+     "note": "소말리아 난민 2월 15일까지 출국 요구, 법원은 집행 일시 중단",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "7b311d461045843a",
+      "e8e61c6f815ae513"
+     ],
+     "sig": [
+      "refugee",
+      "somali",
+      "leave",
+      "mullin",
+      "self-deportation",
+      "两月",
+      "卡索",
+      "国拟",
+      "拟驱",
+      "无绿",
+      "月离",
+      "期两"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "美 \"소말리아 난민 2월 15일까지 출국 안하면 추방\"",
+       "url": "https://www.yna.co.kr/view/AKR20261223118800009",
+       "lang": "ko"
+      },
+      {
+       "source": "Fox News",
+       "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+       "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "US Homeland Security gives Somali refugees two months to leave",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlBjMnR5WWJmWmtvUlFJemVhLUgxbEFUemVPdThHOEFZLVBJSmN0eGh6Z18tbTRMTjZfUzk2dmJfUlJTbllmTGlPa2w5Z3c2VWZqa3RyVTZPbTlOWGdidHY5MXdHX1duWlhuRjNUbFRCaXJGbW9SMEtlUWNUanc0Vi1pdHY5VURkWkg3Uy1pT3hIU0V3ZXpVaHZvSDBtcmVpOVVzMFNVeG1tY0RoaXFoNzd3?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t216",
+   "name": "닛산-도요타 엔진 제휴 협상",
+   "topic": "industry",
+   "born": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "line": "닛산이 도요타와 엔진 분야 제휴를 협상 중이라는 보도가 나왔다",
+     "note": "닛산, 도요타와 하이브리드 제휴 협상… 혼다 변수",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "e3de3183a73932dd",
+      "27d6f99800067682"
+     ],
+     "sig": [
+      "nissan",
+      "toyota",
+      "tie-up",
+      "닛산",
+      "capital",
+      "engine",
+      "도요",
+      "엔진",
+      "요타",
+      "제휴",
+      "타와",
+      "supply"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "\"닛산, 도요타와 엔진분야 제휴 협상\"…日자동차 업계 재편 주목",
+       "url": "https://www.yna.co.kr/view/AKR20261223179700073",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "닛산, 도요타와 엔진 제휴 논의…日 자동차 업계 재편될까",
+       "url": "https://www.hankyung.com/article/202612239239i",
+       "lang": "ko"
+      },
+      {
+       "source": "Nikkei Asia",
+       "title": "Toyota, Nissan in talks on engine supply and capital tie-up",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFdQRG5VQk96NkN4MVRRMG9yWkZINlJNWHo1TmRKVGhwbW4zbUpicHRDSHZibnpFSDJIMFE3TEM2VHY4YTgtYzhfa21ROVdWaF82encwa0pxZThuWE51bHF3TzRaUUJielc1TkxFWUpDek9LeDlKRGZCQlZwTzlCM2JiSXQza0VHc3FrZExVQ2JQbjQwX0kxbkF6UnVrdXJZdWQ5Q0p2V0xVQnM?oc=5",
+       "lang": "en"
       }
      ]
     }
