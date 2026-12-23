@@ -293,3 +293,33 @@ def test_from_reports_missing_days(tmp_path):
     assert run(tmp_path, "2026-12-01", ai([]), start="2026-11-30")[0] == 1
     code, notes = run(tmp_path, "2026-12-03", ai([]), start="2026-12-01")
     assert code == 0 and "2026-12-01, 2026-12-02" in notes[0]
+
+
+def test_cap_and_split_hold_when_joined_by_name(tmp_path):
+    """이름으로 잇더라도 상한을 넘지 않고, AI 가 이름을 바꾸며 나눈 두 사안은 합치지 않는다 (구현 리뷰 3차 M1·M2)."""
+    write(tmp_path, "2026-12-01", iss("z"))
+    write(tmp_path, "2026-12-02", *[iss(f"a{i:02}") for i in range(40)])
+    run(tmp_path, "2026-12-01", ai([g([1])]))
+    run(tmp_path, "2026-12-02", ai([g(list(range(1, 11)), "t1"), g(list(range(11, 21)))]))
+    assert [[len(e["ids"]) for e in t["events"]] for t in led(tmp_path)["threads"]] == [[1, 10]]
+    run(tmp_path, "2026-12-02", ai([g([1, 2], "t1"), g([3])]))                       # 상한 안이면 합침
+    assert [[len(e["ids"]) for e in t["events"]] for t in led(tmp_path)["threads"]] == [[1, 3]]
+    for order in (1, -1):
+        run(tmp_path, "2026-12-02", ai([g([1], "t1", name="가람시 파업 재판"), g([2])][::order]))
+        assert sorted((t["name"], len(t["events"])) for t in led(tmp_path)["threads"]) == [("가람시 버스 파업", 1), ("가람시 파업 재판", 2)]
+        run(tmp_path, "2026-12-02", ai([g([1], "t1")]))
+
+
+def test_day_rows_choice_and_order():
+    xs = [iss("few", n=2, placed=False), iss("many", n=9, placed=False), iss("in1", n=1), iss("in5", n=5), iss("three", n=3, placed=False)]
+    assert [x["id"] for x in F.day_rows({"issues": xs})] == ["in5", "in1", "many", "three"]
+    assert len(F.day_rows({"issues": [iss(f"i{i}") for i in range(310)]})) == 300
+
+
+@pytest.mark.parametrize("day,n", [("2026-12-04", 2), ("2026-12-05", 1)])
+def test_word_match_only_within_three_days(tmp_path, day, n):
+    write(tmp_path, "2026-12-01", iss("a"))
+    write(tmp_path, day, iss("b"))
+    run(tmp_path, "2026-12-01", ai([g([1])]))
+    run(tmp_path, day, llm=False)
+    assert len(led(tmp_path)["threads"][0]["events"]) == n

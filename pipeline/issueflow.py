@@ -149,13 +149,18 @@ def known_threads(led: dict, day: str) -> list[dict]:
     return [r[3] for r in rows[:KNOWN_MAX]]
 
 
+def _cap(n: int) -> int:
+    """한 사안에 넣을 수 있는 그날 이슈 수 — 넘으면 분야 전체를 묶은 것으로 본다."""
+    return max(8, int(n * 0.25))
+
+
 def parse(res, n: int, known: set[str]) -> list[dict] | None:
     """AI 응답 다듬기. 모양이 아니면 None. 번호는 1부터 n."""
     if not isinstance(res, dict) or not isinstance(res.get("threads"), list):
         return None
     used: set[int] = set()
     out: list[dict] = []
-    cap = max(8, int(n * 0.25))
+    cap = _cap(n)
     for g in res["threads"]:
         if not isinstance(g, dict) or not isinstance(g.get("ids"), list):
             continue
@@ -206,20 +211,30 @@ def _put(led: dict, day: str, groups: list[dict], rows: list[dict], front: set[s
     # 새 사안 응답을 그날 생긴 사안에 잇기: 이름이 같은 것 먼저(장부에 이미 있는 같은 이름도 — AI 가 id 를 빠뜨린 것), 그다음 이슈가 겹치는 것. 겹침으로는 사안 하나에 묶음 하나만
     heir: dict[int, str] = {}
     taken = {g["thread"] for g in groups if g["thread"]}
+    said = {g["thread"]: g for g in groups if g["thread"]}
+    drop: set[int] = set()   # 합치면 상한을 넘는 묶음
     fresh = [(n, g) for n, g in enumerate(groups) if not g["thread"]]
     for n, g in fresh:
         k = next((k for k in born if by[k]["name"] == g["name"]), None) or next(
             (t["id"] for t in reversed(led["threads"]) if t["name"] == g["name"] and any(_gap(e["date"], day) <= LONG_DAYS for e in t["events"])), None)
+        if k in said:   # AI 가 같은 응답에서 이미 id 로 쓴 사안
+            if said[k]["name"] not in ("", g["name"]):
+                k = None    # 그 사안의 이름을 바꾸면서 따로 나눈 것 — 합치지 않는다
+            elif len(said[k]["ids"]) + len(g["ids"]) > _cap(len(rows)):
+                drop.add(n)
+                continue
         if k:
             heir[n] = k
             taken.add(k)
     for n, g in fresh:
         ids = {rows[i - 1]["id"] for i in g["ids"]}
-        k = None if n in heir else max((k for k, v in born.items() if k not in taken and v & ids), key=lambda k: len(born[k] & ids), default=None)
+        k = None if n in heir or n in drop else max((k for k, v in born.items() if k not in taken and v & ids), key=lambda k: len(born[k] & ids), default=None)
         if k:
             heir[n] = k
             taken.add(k)
     for n, g in enumerate(groups):
+        if n in drop:
+            continue
         xs = [rows[i - 1] for i in g["ids"]]
         t = by.get(g["thread"] or heir.get(n))
         ev = make_event(day, xs, g["line"], front)
@@ -329,6 +344,7 @@ def run(data: Path, day: str, cfg: Llm, use_llm: bool, start: str | None = None,
     b = Budget(raw / "llm-usage-issueflow.json", date.fromisoformat(day), max(len(days) * 2, 1) if start else DAY_CALLS)
     if start:
         b.data.pop(b.day, None)   # 손으로 채울 때는 날수만큼 새로 센다
+    spent0 = b.spent["usd"]
     cfg = cfg.model_copy(update={"max_calls_per_day": b.limit})   # 상한 도달 문구가 묶기 상한을 말하게
     ask = (lambda p: call(p, cfg, b, runner, model=cfg.analysis_model, timeout=cfg.analysis_timeout_sec, system=ANALYSIS_SYSTEM)) if use_llm else None
     notes, stalled = [], False
@@ -362,7 +378,7 @@ def run(data: Path, day: str, cfg: Llm, use_llm: bool, start: str | None = None,
         n = sum(1 for t in led["threads"] for e in t["events"] if e["date"] == d)
         notes.append(f"{d} {st} · 이슈 {len(day_rows(hist))}건 → 사안 {n}개 (장부 {len(led['threads'])}개)")
     if use_llm:
-        notes.append(f"AI {b.used}회, API 요금 환산 ${b.spent['usd']:.2f}")
+        notes.append(f"AI {b.used}회, API 요금 환산 ${b.spent['usd'] - spent0:.2f} (이번 실행)")
     return 0, notes
 
 
