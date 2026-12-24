@@ -33,7 +33,8 @@
   "2026-12-21": "ai",
   "2026-12-22": "ai",
   "2026-12-23": "ai",
-  "2026-12-24": "ai"
+  "2026-12-24": "ai",
+  "2026-12-25": "ai"
  },
  "threads": [
   {
@@ -1798,6 +1799,70 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "대학가 탄핵 규탄이 이어지는 가운데 조희대 측이 기피신청을 보류함",
+     "note": "조희대 측 기피신청 보류, 가처분은 상황 보며 결정",
+     "n_sources": 6,
+     "front": true,
+     "ids": [
+      "7b28b3ef0ad23a15",
+      "7bcfe57de683a24a",
+      "62127128f0bf604e",
+      "9b0bf0e7f7c1431b",
+      "e8a721b2b179149f",
+      "1e8b2040ad94ec0e",
+      "b34177618e56fac3",
+      "cc6e95b5d6f003ab",
+      "606f8c1fc6a6abb7",
+      "7a263b4e33b9e4f8",
+      "05b15584fd162253",
+      "24f592326f3ea54e",
+      "8280b67820166597",
+      "bf2868ad0caf1641",
+      "cde69fcce6475df9",
+      "f6dca6c8218c48cc",
+      "04fba0049daa37d6",
+      "256b00195aea10b4",
+      "654cd827eb521302",
+      "68a7e42f137f7a40",
+      "ff1afe63a42878af"
+     ],
+     "sig": [
+      "기피",
+      "보류",
+      "무정",
+      "분은",
+      "판관",
+      "가처",
+      "처분",
+      "신청",
+      "조희",
+      "희대",
+      "직무",
+      "재판"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "조희대 측 “재판관 기피 신청 보류, 직무정지 가처분은 추후 결론”",
+       "url": "https://www.chosun.com/national/court_law/2026/12/24/KBT3UFEJZFCXFBN6RU2B5ZKGQY/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 조희대 측 \"탄핵심판 재판관 기피 신청 잠정 보류\"",
+       "url": "https://www.yna.co.kr/view/AKR20261224051900004",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "[속보] 조희대 측 \"탄핵심판 재판관 기피 신청 잠정 보류\"",
+       "url": "https://www.hankyung.com/article/2026122400887",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -2749,6 +2814,51 @@
        "source": "한겨레",
        "title": "고려대 기말시험 ‘함정 문항’으로 120명 AI 부정행위 적발",
        "url": "https://www.hani.co.kr/arti/society/society_general/1293018.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "관세사 수석 합격자를 수사하고 정부는 검증 대상 8901명을 추림",
+     "note": "관세사 수석 입건, 정부는 8901명 2차 검증 중",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "d91169e864f9f54a",
+      "1ae3f31275319748"
+     ],
+     "sig": [
+      "세사",
+      "수석",
+      "관세",
+      "수사",
+      "부정",
+      "격자",
+      "합격",
+      "정행",
+      "행위",
+      "의혹",
+      "의심",
+      "시험"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "경찰, ‘AI 부정행위’ 의혹 관세사 수석 합격자 수사",
+       "url": "https://www.chosun.com/national/national_general/2026/12/24/4RAU2PQRE5HF3OFIIKJ7ZYJVXY/",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "[단독] 국가자격시험 ‘AI 부정 의심’ 8901명…관세사 수석도 수사의뢰",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BSTZMSXZYZzMzUTl2akhSSEZGOFlpOXZIZ0p4NjJFMlNuWEZ0TE5mWnJqWlA2NHp3SzFfU0ZnWTFrOFlJdHFibUlwU0luNm1GV0pvUQ?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "국가시험 ‘AI 부정’ 무려 8901명 의심 적발…관세사 수석도 수사 의뢰",
+       "url": "https://www.donga.com/news/Society/article/all/20261224/135264447/2",
        "lang": "ko"
       }
      ]
@@ -5427,6 +5537,52 @@
        "title": "딜레마 빠진 트럼프, 對中 칩통제법 서명 물음에 “두고 보자”",
        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yVTV1NFZOZnVOUmhELVp6VXdpNnduN1hrbmZYdGN6bU9HeDN6VjU4eVJrSzN2T3htMnY4WXdFNWM2aFRPd1dCak1DdWFHdTZqcTcxMEJ3?oc=5",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "싱가포르가 메가스피드를 기소하고 트럼프가 칩 수출통제법 서명 뜻을 밝힘",
+     "note": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 28일 기소",
+     "n_sources": 8,
+     "front": true,
+     "ids": [
+      "ec7b4664698e12bc",
+      "654cf2bd208bdab0",
+      "eb374e6586571460"
+     ],
+     "sig": [
+      "megaspeed",
+      "charge",
+      "criminal",
+      "singapore",
+      "nvidia",
+      "bring",
+      "former",
+      "court",
+      "face",
+      "inculp",
+      "monday",
+      "proceed"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
+       "url": "https://www.yna.co.kr/view/AKR20261224135800009",
+       "lang": "ko"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Singapore to charge Megaspeed in court on Monday",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+       "lang": "en"
       }
      ]
     }
@@ -8368,6 +8524,51 @@
        "lang": "zh"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "트럼프의 공격 계획 없음 발언에 유가가 급락함",
+     "note": "이란 공격 임박설 후퇴에 브렌트유 90달러대로 하락",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "b3b05c2ddcadfe52",
+      "60785f0db4cf5394"
+     ],
+     "sig": [
+      "immediate",
+      "action",
+      "iran",
+      "oil",
+      "당장",
+      "획없",
+      "comment",
+      "mixed",
+      "제유",
+      "ruling",
+      "signal",
+      "급락"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락",
+       "url": "https://www.yna.co.kr/view/AKR20261224006000072",
+       "lang": "ko"
+      },
+      {
+       "source": "Wall Street Journal",
+       "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+       "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Oil falls on Trump comments ruling out immediate Iran action",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -9897,6 +10098,55 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "성탄 휴전이 발효됐으나 양측이 서로 위반했다고 공방함",
+     "note": "크리스마스 휴전 시작, 양측 위반 공방",
+     "n_sources": 6,
+     "front": true,
+     "ids": [
+      "f7035a7661041371",
+      "265c31e124902d91",
+      "033e532838c14531",
+      "37fdc8fb426d4d6f",
+      "f24fd54c1e60d11d",
+      "d3b1deed8cfc9deb"
+     ],
+     "sig": [
+      "russia",
+      "ukraine",
+      "accuse",
+      "ceasefire",
+      "each",
+      "other",
+      "holiday",
+      "allege",
+      "begrenzte",
+      "compromise",
+      "d'artillerie",
+      "d'avoir"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Washington Post",
+       "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+       "url": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -10397,6 +10647,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "임웅순 외교장관이 루비오 국무장관과 첫 통화를 함",
+     "note": "",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "20fce65a78cbfe10"
+     ],
+     "sig": [
+      "웅순",
+      "임웅",
+      "루비",
+      "비오",
+      "통화",
+      "오와",
+      "흑자",
+      "대미",
+      "불공",
+      "외교",
+      "공정",
+      "교장"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "임웅순, 美루비오와 첫 통화서 \"대미흑자, 불공정 무역 탓 아냐\"(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261224026151504",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "임웅순 외교장관, 루비오에 “대미 무역 흑자, 불공정 무역 때문 아냐”",
+       "url": "https://www.khan.co.kr/article/202612240853001/",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "임웅순 외교장관, 루비오 美 국무장관과 통화서 “대미 무역 흑자는 불공정 관행 때문 아냐”",
+       "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/24/EZM5TISRJRADVNBQQYDMLSTJBQ/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -10822,6 +11116,50 @@
        "source": "조선일보",
        "title": "장동혁, 법원서 한동훈 직격…“‘김경수 드루킹’보다 심각한 사건”",
        "url": "https://www.chosun.com/economy/economy_general/2026/12/23/MVQTAZBVMY3DOMBVGA4TSZJYGY/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "배현진이 당원권 정지 징계 무효소송에서 승소함",
+     "note": "배현진 징계 무효 판결에 당권 갈등 격화",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "4fd688d55f1c096e"
+     ],
+     "sig": [
+      "배현",
+      "현진",
+      "무효",
+      "징계",
+      "승소",
+      "동혁",
+      "당원",
+      "원권",
+      "장동",
+      "소송",
+      "정지",
+      "사퇴"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "배현진 '국민의힘 당원권 정지' 징계 무효소송 승소",
+       "url": "https://www.yna.co.kr/view/AKR20261224055300004",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "[속보] 배현진, ‘당원권 1년 정지 무효’ 소송 1심서 승소",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBieEdWUExpNkZpXzlueHl5eTU4Q3hZR05RRkFUUGsxT3hSb1FjN2g5WG5HT0hXSE5va04tTUJ4a2FMN1V0SXljQmdjNHVaY0ZxQmJFcDJB?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "[속보]배현진, ‘당원권 1년 정지 무효’ 소송 1심 승소",
+       "url": "https://www.donga.com/news/Politics/article/all/20261224/135260628/1",
        "lang": "ko"
       }
      ]
@@ -12144,6 +12482,50 @@
        "source": "매일경제",
        "title": "[속보] 특검, ‘외유성 출장 의혹’ 노태악 前선관위원장 내일 첫 소환",
        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVjhlYzFETXRRWWVtekE5NHVvTXNEUl9xaV9sMkdRTHlpeWc2V0lBTEduVDNzOElERnUwSXVxbEE5WkFKanRoU1pydFpxUQ?oc=5",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "노태악 전 선관위원장이 피의자로 조사받으러 출석함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "5d5bd747488f861b"
+     ],
+     "sig": [
+      "노태",
+      "외유",
+      "유성",
+      "태악",
+      "관위",
+      "선관",
+      "출장",
+      "출석",
+      "위원",
+      "의혹",
+      "원장",
+      "특검"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "'외유성 출장 의혹' 노태악 전 선관위원장, 피의자 조사 출석",
+       "url": "https://www.yna.co.kr/view/AKR20261224037900004",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "[속보]노태악 전 중앙선관위원장, 묵묵부답 특검 출석···외유성 출장 의혹",
+       "url": "https://www.khan.co.kr/article/202612240926001/",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "노태악, 선관위 특검 첫 피의자 출석…‘외유성 출장’ 의혹엔 침묵",
+       "url": "https://www.donga.com/news/Society/article/all/20261224/135261232/1",
        "lang": "ko"
       }
      ]
@@ -22848,7 +23230,7 @@
   {
    "id": "t84",
    "name": "DL 이해욱 회장 갑질 논란",
-   "topic": "industry",
+   "topic": "society",
    "born": "2026-12-01",
    "events": [
     {
@@ -23071,6 +23453,50 @@
        "source": "한국경제",
        "title": "박상신 DL이앤씨 대표, '심야 소집' 논란 사과…\"책임 있게 변화\"",
        "url": "https://www.hankyung.com/article/2026121145166",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "이해욱 회장이 이사회에서 사과하고 노조는 경찰 고소를 예정함",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "892123b2da28e39d"
+     ],
+     "sig": [
+      "해욱",
+      "dl",
+      "이해",
+      "사과",
+      "회장",
+      "사회",
+      "이사",
+      "회서",
+      "심야",
+      "갑질",
+      "소집",
+      "고소"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261224115251003",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "이해욱 DL그룹 회장, 이사회서 심야소집 논란 사과… 플랜트 정상화 간담회 열어",
+       "url": "https://www.chosun.com/economy/real_estate/2026/12/24/GI4GGZLBG42TMYRTG5QTAZTCGU/",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
+       "url": "https://www.khan.co.kr/article/202612241444001/",
        "lang": "ko"
       }
      ]
@@ -27372,6 +27798,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "헤즈볼라가 성탄 연휴 동안 시위를 중단함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "6e9b96cb7c9f060b"
+     ],
+     "sig": [
+      "hezbollah",
+      "lebanon",
+      "protest",
+      "manifestation",
+      "rioter",
+      "suspend",
+      "condemn",
+      "pm",
+      "suspension",
+      "liban",
+      "annonce",
+      "pause"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+       "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Le Monde",
+       "title": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html",
+       "lang": "fr"
+      }
+     ]
     }
    ]
   },
@@ -30435,59 +30905,6 @@
    ]
   },
   {
-   "id": "t142",
-   "name": "삼성전자 모덱서스 인수",
-   "topic": "semis_ai",
-   "born": "2026-12-10",
-   "events": [
-    {
-     "date": "2026-12-10",
-     "line": "삼성전자가 데이터센터 냉각업체 모덱서스를 약 19조원에 인수하기로 함",
-     "note": "",
-     "n_sources": 8,
-     "front": null,
-     "ids": [
-      "3ad32227172d874e",
-      "6e861d4794e14fde"
-     ],
-     "sig": [
-      "samsung",
-      "modexu",
-      "cooling",
-      "data",
-      "billion",
-      "buy",
-      "center",
-      "electronic",
-      "solution",
-      "centre",
-      "biggest",
-      "bet"
-     ],
-     "articles": [
-      {
-       "source": "AP",
-       "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjVhU2JVQ0RFbHpHZTVQQWRTcGZpU2hSY1NIc19qajl0SDFOZ1ZNWnNWendwZG5heXpHWnphaWVHdktlal9ZNzJrcThPRjNXNW5PS05malBJS3ROSjJCYzJUTEd1YWxTdnpFTjQ4bXFtdElkMHVVM19ySHRnZWhGVThsbkpuOHl2VmM3d1lTNUZodW5WSWJSNmNB?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "Bloomberg",
-       "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
-       "lang": "en"
-      },
-      {
-       "source": "CNBC",
-       "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-       "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "t143",
    "name": "AOC 상원의원 도전",
    "topic": "politics",
@@ -31716,7 +32133,7 @@
   {
    "id": "t152",
    "name": "미중 무역휴전 연장",
-   "topic": "international",
+   "topic": "economy",
    "born": "2026-12-11",
    "events": [
     {
@@ -31966,6 +32383,57 @@
        "title": "트럼프, “올바른 합의” 단서로 내년 1월 만료 ‘미중 무역 휴전’ 연장 시사",
        "url": "https://www.hani.co.kr/arti/international/international_general/1292654.html",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "미국과 중국이 무역휴전을 내년 7월 10일까지 6개월 연장하기로 합의함",
+     "note": "",
+     "n_sources": 14,
+     "front": true,
+     "ids": [
+      "26671ad6c39a1002",
+      "0d36a5d363538fdf",
+      "45beed6a9bbe1841",
+      "48d80a42b02be6db",
+      "5ef84161971a3525",
+      "dcfdb33958a1e9cb",
+      "48dc97ec5a3e188f",
+      "bb60d2382b36a06a"
+     ],
+     "sig": [
+      "trade",
+      "truce",
+      "month",
+      "extend",
+      "extension",
+      "july",
+      "six",
+      "bessent",
+      "chip",
+      "bill",
+      "confirm",
+      "administration"
+     ],
+     "articles": [
+      {
+       "source": "Nikkei Asia",
+       "title": "US and China extend trade truce by 6 months to July 10",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc0Rhb2Z4TloxVk56UUtGSG1Ialk0VDdLMmcyUWdzMkF6TE83dEZ0RDhIVGMwUFJNT2NWUVpEYlZpblBlampBQzlQTS1TSTZycHI4R1hKUkJ2c3RVRUQySEdMYzNKMnBVWW1BSE1qcl9xejhELWhuZjRab2Z6bmVrZFR6QzNJMXI0S0x3eHdWMTlobTdYYjY2VUJ4ZTFWamVZVE5BT0V6QkhHeGRPMm1FZkNJMTJKcWNSRlJWLWFqZGY2RndKakRQWA?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "US, China to Extend Trade Truce by Six Months, Bessent Says",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+       "lang": "en"
+      },
+      {
+       "source": "Financial Times",
+       "title": "US and China agree 6-month extension to trade truce",
+       "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+       "lang": "en"
       }
      ]
     }
@@ -36552,6 +37020,54 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "대통령이 한은 반발에도 공공기관 이전 의지를 재확인하고 노조는 국정조사를 요구함",
+     "note": "대통령, 한은 반발에 이전 강행 의지 재확인",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "306c5df7a94375b5",
+      "9256cb146976f7c2",
+      "62f48c151c549285",
+      "fa1614149223a33c",
+      "47d8a6022d687596"
+     ],
+     "sig": [
+      "립성",
+      "독립",
+      "소재",
+      "재지",
+      "정되",
+      "되는",
+      "결정",
+      "아냐",
+      "따라",
+      "대통",
+      "통령",
+      "겨냥"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 李대통령 \"공공기관 독립성, 소재지 따라 결정되는 것 아냐\"",
+       "url": "https://www.yna.co.kr/view/AKR20261224099500001",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "[속보] 李대통령 “공공기관 독립성, 소재지 따라 결정되는 것 아냐”",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xb3dCNEE0dVVyNGpQX09mOU9tZDVfQW8zNjhWbkMxSk1ZVE9VeFRpdlRCdkVLTzFRbXhVY2lxU2tNREtjeXc?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "[속보] 李대통령 “공공기관 독립성, 소재지 따라 결정되는 것 아냐”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WUUxkLVZGal9WTi1nTl93bFFWNHBlc2JDdVpvZnVLZHdNYXNMMExYa3p5SW1kdk1yXzlSV2pXVFhicXVfUlc0WjdPQVRvNGRJVl90VWt3?oc=5",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -37453,6 +37969,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "폴라드가 유엔 첫 여성 수장으로 두 달간 임시 취임함",
+     "note": "폴라드, 유엔 첫 여성 수장으로 임시 취임",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "3aec6b720f31865e",
+      "608e4eaa8a1506ab"
+     ],
+     "sig": [
+      "catherine",
+      "pollard",
+      "deadlock",
+      "interim",
+      "diplomate",
+      "guyanienne",
+      "leadership",
+      "onu",
+      "rale",
+      "rim",
+      "sworn",
+      "taire"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Fox News",
+       "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+       "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+       "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -38052,6 +38613,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "북한이 일본을 향해 실천적 대응조치를 강구하겠다고 위협함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "121d315eff4a0661"
+     ],
+     "sig": [
+      "악의",
+      "업고",
+      "재침",
+      "발판",
+      "제국",
+      "강구",
+      "응조",
+      "천적",
+      "실천",
+      "북한",
+      "조치",
+      "대응"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\"",
+       "url": "https://www.yna.co.kr/view/AKR20261224012100504",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "북한 “일본, 악의 제국 미국 업고 재침 발판…실천적 대응조치 강구”",
+       "url": "https://www.khan.co.kr/article/202612240737001/",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "북한, 일본 ‘안보 3문서’ 개정 연일 비난…“악의 제국 미 업고 재침 발판”",
+       "url": "https://www.hani.co.kr/arti/politics/defense/1293486.html",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -38608,6 +39213,50 @@
        "title": "美国在古巴附近加勒比海域军演 古巴称已更新防御计划",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQ3F5NmQ4QlpIUUJnSWgzQWZpLXo1X19PZlBPTlRtZ2ZaUkx6SGZSdmdWdnBKQ3JEUjB3Zm13Y2xEOVhxU3djQ1hoT1lYS1hDeWZjNXhwZHBWTEdEdlkzZHE2d0Y2N0pQdUE?oc=5",
        "lang": "zh"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "트럼프가 쿠바 군사 개입 여부를 몇 주 안에 결정하겠다고 함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "4242aa7d5069ba7c"
+     ],
+     "sig": [
+      "intervention",
+      "cidera",
+      "prochaine",
+      "semaine",
+      "militaire",
+      "contre",
+      "donald",
+      "cuba",
+      "dan",
+      "d'une",
+      "qu'il",
+      "relationship"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "As Trump considers military intervention, the rocky US-Cuba relationship comes into focus",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc21SQWNPT0xIaEJSYS1kMEJmZDZsQnpmcDNkaG4xa0NkT0JkeXZzSGxCNV9IbDd1WjVUTDYxRFpJdUs1UGEzWlpQYkRJZ2c2SkxuNE95OE1lWnB5Y0E4Z3llaTZSanNkc19SZ3lKV2hsdllaR3JSNDk1QlF0OWo0NGg0T2NCRzc1amVLanpBekNsTjgzeF82Nw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Le Figaro",
+       "title": "Donald Trump assure qu'il décidera dans les «prochaines semaines» d'une intervention militaire contre Cuba",
+       "url": "https://www.lefigaro.fr/international/donald-trump-assure-qu-il-decidera-dans-les-prochaines-semaines-d-une-intervention-militaire-contre-cuba-20261224",
+       "lang": "fr"
+      },
+      {
+       "source": "Le Monde",
+       "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
+       "lang": "fr"
       }
      ]
     }
@@ -39267,6 +39916,50 @@
        "lang": "zh"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "국왕이 사임한 각료들에게 안와르 내각에 남으라고 명령함",
+     "note": "UMNO 각료 사임 vs 국왕 잔류 명령 충돌",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "2b8f07f1d973977c"
+     ],
+     "sig": [
+      "minister",
+      "king",
+      "resigned",
+      "stay",
+      "malaysia",
+      "cabinet",
+      "order",
+      "anwar",
+      "government",
+      "malaysia'",
+      "umno",
+      "quit"
+     ],
+     "articles": [
+      {
+       "source": "SCMP",
+       "title": "Malaysia’s king orders resigned ministers to stay in Anwar’s cabinet",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYVF2MmdVc2xOUXlMTG83Y0x4eEFlODRTZGo2Rlo0dDNmN2t2OEZBTVdpYVZoNDJDcHFGd01NVkZPSi1yMG90QmlNRjdWNDVrMGtjejdlS0lHb1dLYm5EZkxHdWtoZ2VVdDdENUpfeDhrbVVOd1h1VzRkaW5rZ1p0alNBQjkwS0ZPUXpaSU1ON1A2ak1LQjJLN0dnVWJzMVpkRllIRkR0NnBHaGZ3X3R3QkluZmJkNHliNnZaU1RoUG1ZSjc1RUUzaTd0WlNGbnIzb1hj?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Malaysia King Blocks UMNO Ministers From Quitting Anwar’s Cabinet",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-24/malaysia-king-blocks-umno-ministers-from-quitting-anwar-s-cabinet",
+       "lang": "en"
+      },
+      {
+       "source": "Nikkei Asia",
+       "title": "Malaysia's king says resigned ministers must stay in government",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFl0anNKM09ONUVReUJNZEtnR1BDQXYxNGRxSUE0QndZNmNzb29SclA1MW9waW00eG95cTA2al9BZVJVVDJGM3pqODIxdWdSNEJFUWpIYWRELVZ0dzl0cDVGdkVIWWh1Qm1RTWVwNlUtdGFZUU5nZjRRcm8wVmZlcnNPZ2stdUVHOHdYMVZXZEZKLVE5RUIxNldIUW0?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -39421,7 +40114,7 @@
   {
    "id": "t209",
    "name": "적십자 본부 트럼프 재단 매각 논란",
-   "topic": "international",
+   "topic": "politics",
    "born": "2026-12-23",
    "events": [
     {
@@ -39514,6 +40207,50 @@
        "title": "Donald Trump: Er will schon wieder ein neues Haus",
        "url": "https://www.spiegel.de/ausland/donald-trump-er-will-schon-wieder-ein-neues-haus-a-49bbf3b5-2c86-4818-a7a3-e7ed3d49f70f",
        "lang": "de"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "플로리다 트럼프 도서관 건립을 막으려는 소송이 기각됨",
+     "note": "",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "b7e758765e116f3e"
+     ],
+     "sig": [
+      "library",
+      "presidential",
+      "judge",
+      "lawsuit",
+      "dismisse",
+      "block",
+      "miami",
+      "florida",
+      "planned",
+      "throw",
+      "trump'",
+      "challenging"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "US judge dismisses lawsuit to block Trump’s presidential library in Florida",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGJ0YkhCT3VvczdDU2lMY1BuYVh1VXBxSXBITDBpNjBOZDJnWktwLVhDTmcwVUlWQm5oVlFWd2IxX24tN0JfVjZhT245aTFoUllIQTZES2hiREU4dy1CalVIR3BsZDJ1U25tbHVxWFp4ZTk4YkM5dXV0UXUyMmZzU2t0SGszVzFBUWVV?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+       "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+       "lang": "en"
+      },
+      {
+       "source": "Washington Post",
+       "title": "Judge throws out challenge to Trump’s planned presidential library in Miami",
+       "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/",
+       "lang": "en"
       }
      ]
     }
@@ -39835,6 +40572,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "법원이 소말리아 난민 4천400명 추방을 1월 8일까지 막음",
+     "note": "법원, 소말리아 난민 4천400명 추방 1월 8일까지 중단",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "09450cace29dbb34"
+     ],
+     "sig": [
+      "refugee",
+      "somali",
+      "administration",
+      "judge",
+      "donne",
+      "expulsion",
+      "fugi",
+      "juge",
+      "somalien",
+      "suspendant",
+      "voulue",
+      "난민"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "美법원, 소말리아 난민 4천400명 추방 1월8일까지 일시 제동",
+       "url": "https://www.yna.co.kr/view/AKR20261224027400009",
+       "lang": "ko"
+      },
+      {
+       "source": "Politico",
+       "title": "Federal judge pauses Trump’s Somali refugee deportation plan",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZkVIaDVScUt3YXRGN1h2VXlIc0FGMVJoRHFnd0prYmNnNzlJMzdtZGU1emtLNnBibVkwM25SRDZWd05IeHN0T0pmUHRLMmRlZ1dYOHZpUGRHR0NaQ2lJM05xLW43aE82aGRpSHlsS1pXYWJ1REEyTlZsRnFlYlFtZnM4MExQUE5DMHVpTlQ4eE5oUQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+       "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -39885,6 +40666,50 @@
        "source": "Nikkei Asia",
        "title": "Toyota, Nissan in talks on engine supply and capital tie-up",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFdQRG5VQk96NkN4MVRRMG9yWkZINlJNWHo1TmRKVGhwbW4zbUpicHRDSHZibnpFSDJIMFE3TEM2VHY4YTgtYzhfa21ROVdWaF82encwa0pxZThuWE51bHF3TzRaUUJielc1TkxFWUpDek9LeDlKRGZCQlZwTzlCM2JiSXQza0VHc3FrZExVQ2JQbjQwX0kxbkF6UnVrdXJZdWQ5Q0p2V0xVQnM?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "line": "제휴설에 닛산 주가가 급등하고 혼다도 가세함",
+     "note": "닛산 제휴설에 주가 14% 급등, 혼다도 가세",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "002b0ef2c7ab1dcf"
+     ],
+     "sig": [
+      "nissan",
+      "toyota",
+      "honda",
+      "tie-up",
+      "talk",
+      "report",
+      "tie",
+      "share",
+      "approached",
+      "auto",
+      "combine",
+      "envole"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Nissan Resumes Talks to Combine With Honda, Financial Times Says",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXNFQVBlLTg4dWNZbDJHaUVzak9Qd0lpc2Nja09ZN2ZuRnhvV0dDR29mZGo5d1NhVFlHMEwtd1ZDQzVuZ3J5S3pKOS1pdUlVbXE3LVZVQUZpZnB5MWN5NGtwR0xadXBPNzRua3pVUEgyQ2xOZU9QLW1xRWVSYnNwTlFBT0hSekZka0xIcjhaMjBGalFQTk9acEF6dGNwNG5xbG9iSmNNOVVidTRmRFdzdmo1WWE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Nikkei Asia",
+       "title": "Nissan shares jump 14% on report of engine tie-up talks with Toyota",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHRmcXZ6QTc3cG55WXlRb2dVZUhINDRmSlVwblMyY2NMUll0eHR3dnQ3TVQ5a3dCV3dmN3pNbEpRT0ZYYUF5anRxY3A2Y3RreFZGYjhPT2pRWU5iUFZLb3Fhc1dlOFljRlZ6RTVQMHV5WXp0X0tMb2p5dERBbHFEdm9GUUw0VFcyQ1g4RGhZUW5jU3JFNVVnVTJuN2otZWwyMF9VYThjSHA1bGc?oc=5",
        "lang": "en"
       }
      ]
