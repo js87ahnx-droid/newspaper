@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 216,
+ "seq": 219,
  "days": {
   "2026-11-23": "ai",
   "2026-11-24": "ai",
@@ -34,7 +34,8 @@
   "2026-12-22": "ai",
   "2026-12-23": "ai",
   "2026-12-24": "ai",
-  "2026-12-25": "ai"
+  "2026-12-25": "ai",
+  "2026-12-26": "ai"
  },
  "threads": [
   {
@@ -1863,6 +1864,66 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "소추단이 헌재에 집중심리를 요청하고 규탄 학생총회가 연휴에도 이어짐",
+     "note": "소추단, 헌재에 집중심리 요청…증인 공방 격화",
+     "n_sources": 5,
+     "front": true,
+     "ids": [
+      "30c7bfb3378e9346",
+      "4d3a73ee2243eaea",
+      "23d4ed89e5217af6",
+      "7a2ddefb2b9934e3",
+      "f536c766da4d3db5",
+      "15da9f1eebf58963",
+      "2d3c6092c830a3ce",
+      "c135c93d4ea251df",
+      "1c2dbe150570f61b",
+      "26462b37427848b3",
+      "46686fa749ebb5a3",
+      "5c45b839ab17c630",
+      "776fcb26ade6a1c5",
+      "aebaf8013479f330",
+      "cc5abde3cc4be123",
+      "cc7baf1a7579908d",
+      "cdd5501626dc47cc"
+     ],
+     "sig": [
+      "심리",
+      "요청",
+      "중심",
+      "집중",
+      "헌재",
+      "재에",
+      "핵소",
+      "소추",
+      "추단",
+      "국회",
+      "曺",
+      "조희"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
+       "url": "https://www.yna.co.kr/view/AKR20261225026000001",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "조희대 탄핵소추단 “헌재에 주 2~3회 집중심리 요청할 방침”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlZmtvRjl5dTdGT01Yam9NTjNKWFpCRXN1TVdRSmZONFk5cmNtbkJQUkMzc1hKdHVkS0FzbE9jR19uSXZJd1l5U1hBUFo2alkyTFE0M05n?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "국회 曺 탄핵소추단 \"주 2~3회 집중심리 필요\"…헌재에 요청키로",
+       "url": "https://www.hankyung.com/article/2026122520317",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -2859,6 +2920,35 @@
        "source": "동아일보",
        "title": "국가시험 ‘AI 부정’ 무려 8901명 의심 적발…관세사 수석도 수사 의뢰",
        "url": "https://www.donga.com/news/Society/article/all/20261224/135264447/2",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "국가고시 응시자 중 의심자를 추려 AI 커닝 조사에 나섬",
+     "note": "",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "172896360f5ca4b9"
+     ],
+     "sig": [
+      "색출",
+      "천명",
+      "추렸",
+      "커닝",
+      "가고",
+      "고시",
+      "국가",
+      "렸다",
+      "만명"
+     ],
+     "articles": [
+      {
+       "source": "한국경제",
+       "title": "284만명 중 8천명 추렸다…국가고시 AI 커닝 색출",
+       "url": "https://www.hankyung.com/article/2026122524527",
        "lang": "ko"
       }
      ]
@@ -3936,6 +4026,52 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "관세청 세관신고 웹 해킹으로 입국자 86만 명 정보 유출이 추정됨",
+     "note": "관세청 세관신고 웹 해킹, 입국자 86만명 정보 유출 추정",
+     "n_sources": 8,
+     "front": false,
+     "ids": [
+      "3f548bf8c6f38566",
+      "8240976c53ba6afb",
+      "88730ec671a265a0"
+     ],
+     "sig": [
+      "세관",
+      "관신",
+      "세청",
+      "관세",
+      "신고",
+      "만명",
+      "유출",
+      "여행",
+      "정보",
+      "추정",
+      "해킹",
+      "행자"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jT2JQRWRnMkczbXJHODNEZ3Y4YWxlY0QwN0hhb2dRNGZGVkVfQ0NGZUpPZlB5ZzE2TVptakZJMlZhSm9ES3c4NHRYN3o1TzgtOWNkTFRR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+       "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+       "url": "https://www.hankyung.com/article/2026122521617",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -4067,6 +4203,50 @@
        "source": "한겨레",
        "title": "실종자 보름째 못 찾은 ‘침몰’ 해광호…선체서 화재 추정 흔적 발견",
        "url": "https://www.hani.co.kr/arti/area/chungcheong/1290209.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "침몰한 해광호 실종자가 신안에서 발견됨",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "0bea64dec7e1a47e"
+     ],
+     "sig": [
+      "신안",
+      "안서",
+      "침몰",
+      "종자",
+      "태안",
+      "실종",
+      "광호",
+      "해광",
+      "발견",
+      "달여",
+      "수습",
+      "시신"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "태안 침몰 해광호 실종자, 신안서 발견",
+       "url": "https://www.yna.co.kr/view/AKR20261225030100054",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "태안 해상 침몰 ‘해광호’ 실종자 추정 2명 한 달여 만에 신안서 수습",
+       "url": "https://www.donga.com/news/Society/article/all/20261225/135265966/1",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "태안 침몰 어선 실종자 시신 2구 신안서 발견···1명 신원 확인",
+       "url": "https://www.khan.co.kr/article/202612251335001/",
        "lang": "ko"
       }
      ]
@@ -5582,6 +5762,57 @@
        "source": "Reuters",
        "title": "Singapore to charge Megaspeed in court on Monday",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "트럼프가 칩 수출통제법 서명 의사를 밝히자 중국이 단호한 대응을 경고함",
+     "note": "트럼프 \"서명하겠다\", 중국은 \"단호한 대응\" 경고",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "44752df81fc5f6f8",
+      "18add60bb3398080",
+      "35921c3eee54adc2",
+      "bfa4617fe19e4a52",
+      "1930a30e008db5d6",
+      "8d1c162a22e83038",
+      "da40bdb4da5d1590",
+      "5a70c198cc411392"
+     ],
+     "sig": [
+      "chip",
+      "sign",
+      "bill",
+      "export",
+      "acces",
+      "curb",
+      "set",
+      "advanced",
+      "computing",
+      "countermeasure",
+      "curbing",
+      "impose"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+       "lang": "en"
+      },
+      {
+       "source": "Financial Times",
+       "title": "Trump set to impose export controls on AI chips to China",
+       "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
        "lang": "en"
       }
      ]
@@ -10147,6 +10378,53 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "성탄 휴전이 대체로 유지되나 양측이 위반 공방을 이어감",
+     "note": "성탄 휴전 유지 평가 속 양측 위반 공방 계속",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "4412036ae4dac438",
+      "a6042e37a6eff305",
+      "28d27845c181973e",
+      "8d1fc624be1d0374"
+     ],
+     "sig": [
+      "russia",
+      "ukraine",
+      "ceasefire",
+      "violation",
+      "truce",
+      "blitz",
+      "insist",
+      "killing",
+      "side",
+      "begin",
+      "launche",
+      "winning"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Russia says ceasefire holding as both sides report thousands of violations",
+       "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -10688,6 +10966,50 @@
        "source": "조선일보",
        "title": "임웅순 외교장관, 루비오 美 국무장관과 통화서 “대미 무역 흑자는 불공정 관행 때문 아냐”",
        "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/24/EZM5TISRJRADVNBQQYDMLSTJBQ/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "루비오 국무장관과 임웅순 외교장관의 첫 통화 발표 내용이 엇갈림",
+     "note": "한미 통화 발표 엇갈려, 임웅순은 일본과도 통화",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "f53560221015d85e"
+     ],
+     "sig": [
+      "동맹",
+      "웅순",
+      "임웅",
+      "루비",
+      "비오",
+      "대화",
+      "외교",
+      "장관",
+      "통화",
+      "현대",
+      "비핵",
+      "핵화"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "“한미 동맹 강화-北비핵화 공동 목표”…루비오-임웅순 첫 통화 내용 공개",
+       "url": "https://www.donga.com/news/Politics/article/all/20261225/135266826/1",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "美국무부 “루비오, 임웅순 장관과 한·미·일 협력 및 北비핵화 논의”",
+       "url": "https://www.chosun.com/international/us/2026/12/25/TA7P2ABKAZA3ZGGCWSTE7XF4VY/",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "미국 ‘동맹 현대화’·한국 ‘동맹 강화·무역적자’ 대응 방점…한·미 외교장관 첫 통화",
+       "url": "https://www.khan.co.kr/article/202612251434001/",
        "lang": "ko"
       }
      ]
@@ -15491,6 +15813,51 @@
        "lang": "fr"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "앤트로픽 주가가 상장 후 최고가를 기록함",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "dab7600171adbbf1",
+      "fde2dc1e02acbd48"
+     ],
+     "sig": [
+      "앤트",
+      "턱밑",
+      "로픽",
+      "추격",
+      "트로",
+      "스페",
+      "시총",
+      "페이",
+      "이스",
+      "고가",
+      "상장",
+      "조원"
+     ],
+     "articles": [
+      {
+       "source": "한국경제",
+       "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+       "url": "https://www.hankyung.com/article/202612252081i",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "앤트로픽, 스페이스X 시총 턱밑 추격",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41SDk0TlhrdUExdFdnbzJLMXZsUVZkS1hRQ0UzSFY5SnMxS0FvdkJ6b195RzBoUDVRejR4WjdBTXFDUVotOFE?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "앤스로픽 시총 이틀 새 343조원 증가…상장 후 최고가 기록",
+       "url": "https://www.donga.com/news/It/article/all/20261225/135266141/1",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -17285,6 +17652,50 @@
        "source": "Bloomberg",
        "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
        "url": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "에볼라가 번진 민주콩고 킨샤사에 홍수가 나 115명이 숨짐",
+     "note": "킨샤사 홍수로 115명 숨지고 콜레라 우려 커져",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "f2a4b203d98c5305"
+     ],
+     "sig": [
+      "kinshasa",
+      "congo",
+      "pluie",
+      "flood",
+      "dr",
+      "inondation",
+      "moin",
+      "provoqu",
+      "forte",
+      "des",
+      "kill",
+      "mort"
+     ],
+     "articles": [
+      {
+       "source": "경향신문",
+       "title": "에볼라 덮친 민주콩고에 홍수까지…최소 115명 사망",
+       "url": "https://www.khan.co.kr/article/202612251653001/",
+       "lang": "ko"
+      },
+      {
+       "source": "BBC",
+       "title": "Congo river floods kill dozens in Kinshasa",
+       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+       "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
        "lang": "en"
       }
      ]
@@ -20387,6 +20798,50 @@
        "title": "네타냐후 떠난 이란전 향방은…트럼프·아이젠코트 첫 정상회담",
        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cEtFZ3lJN1llOEVpVUhzOXhST3RsdzBYT3djUENCcWNPWmQwNDF4czNGeGZidi0zMUVrZG8xMTdCREFUVnNKYzBJZHl6VU95NTNCb1F3?oc=5",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "이스라엘 신임 총리가 미 민주당 지도부와 통화해 관계 복원을 모색함",
+     "note": "신임 총리, 야당 대표·美민주당과 대화 채널 가동",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "583709ddfcd18951"
+     ],
+     "sig": [
+      "eisenkot",
+      "democrat",
+      "israel",
+      "top",
+      "angek",
+      "benjamin",
+      "broad",
+      "che",
+      "gespr",
+      "ige",
+      "jeffrie",
+      "netanyahu"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "이스라엘 총리, 美 민주당 지도부와 통화…“관계 복원 모색”",
+       "url": "https://www.donga.com/news/Inter/article/all/20261225/135267475/1",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVcwY19EMUJqZllNaWlCc1lIVVNOQWxCQ1o2amQ0cDctamVPb2o4U3R6UlB3b19UeFVmTmU5Q0wzVnNpUHF1dU1jUURjdU80V05uWnRadS1rNGpzZW9xdjZzLS1OLUNHTjE0bXNBSTduV01mTE5EMnp4bXZuTUZsbVJLeEx1eUNPUWR4Si16Rzd1dzJNMGt5N0cxRWxoZzV5MHNfVEF2RGlidHV4QWF6aTYzeUVHWWd5ZEE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+       "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+       "lang": "en"
       }
      ]
     }
@@ -26122,6 +26577,38 @@
        "source": "경향신문",
        "title": "한준호 장관, 본인 고발 사건 ‘직무 회피’ 신청···“수사 독립성·공정성 확보 위한 조치”",
        "url": "https://www.khan.co.kr/article/202612231504001/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "민주당 내에서 여론 악화의 원인으로 한준호가 거론됨",
+     "note": "",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "b5e8cfb14811031c"
+     ],
+     "sig": [
+      "출구",
+      "악화",
+      "역풍",
+      "원인",
+      "여론",
+      "인은",
+      "탈출",
+      "찾는",
+      "진짜",
+      "주당",
+      "한준",
+      "준호"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "‘탄핵 역풍’ 탈출구 찾는 민주당… “여론 악화 진짜 원인은 한준호”",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/26/Q773UQ6WQNAMFNKFW2TDTVPLGY/",
        "lang": "ko"
       }
      ]
@@ -32078,59 +32565,6 @@
    ]
   },
   {
-   "id": "t151",
-   "name": "콜롬비아 대통령 헬기 드론 공격",
-   "topic": "international",
-   "born": "2026-12-11",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "line": "콜롬비아 대통령이 자기 헬기가 드론 공격의 표적이었다고 밝힘",
-     "note": "",
-     "n_sources": 10,
-     "front": null,
-     "ids": [
-      "95798bb84affe175",
-      "efa73a79c8d1407e"
-     ],
-     "sig": [
-      "president",
-      "drone",
-      "colombian",
-      "targeted",
-      "attack",
-      "colombia",
-      "killed",
-      "helicopter",
-      "one",
-      "target",
-      "person",
-      "him"
-     ],
-     "articles": [
-      {
-       "source": "BBC",
-       "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-       "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-       "lang": "en"
-      },
-      {
-       "source": "Bloomberg",
-       "title": "Colombia President Espriella Says He Was Target of Drone Attack",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-09/colombia-president-espriella-says-he-was-target-of-drone-attack",
-       "lang": "en"
-      },
-      {
-       "source": "New York Times",
-       "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
-       "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "t152",
    "name": "미중 무역휴전 연장",
    "topic": "economy",
@@ -32433,111 +32867,6 @@
        "source": "Financial Times",
        "title": "US and China agree 6-month extension to trade truce",
        "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t153",
-   "name": "인도 니파바이러스 확산",
-   "topic": "international",
-   "born": "2026-12-11",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "line": "인도에서 니파바이러스 사망자가 5명으로 늘어남",
-     "note": "",
-     "n_sources": 7,
-     "front": null,
-     "ids": [
-      "117a6e119471a011"
-     ],
-     "sig": [
-      "nipah",
-      "viru",
-      "尼帕",
-      "帕",
-      "帕病",
-      "度南",
-      "病毒",
-      "india",
-      "南部",
-      "印度",
-      "毒",
-      "病"
-     ],
-     "articles": [
-      {
-       "source": "연합뉴스",
-       "title": "인도서 '치명률 75%' 니파바이러스 확산…사망자 5명으로 늘어",
-       "url": "https://www.yna.co.kr/view/AKR20261210091700104",
-       "lang": "ko"
-      },
-      {
-       "source": "Reuters",
-       "title": "Nipah virus death toll in southern India rises to 5, states step up surveillance",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWVQVDJ1dFBQYUhlRXQxT3FZQVgwSEc0Y0gwdHc2TWRLTWtHNFdhQ2NwT0FYT3hpdU1OV3YxanNNdjdIYnZuLVVfWlJFcHZLMHBVWnFKU0EzdVBrdHFmVHQ0bHR0ZHFzTk40ZGFxdHhBQkxFWDIxazE0NFNETWEzaE9kck1ueGZhQU54bHAtc3pfV2xnNlN2dzdXX0ZhVnQzVktRZWtzU016VmFjbkRELS1UaFh0RUxrb1ctNUZVT3pFSG81RERPT1p6TE1jQkRjR3ZsZm5SV1ZSYXctTnc?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "CNBC",
-       "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-       "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t154",
-   "name": "공직자 주식거래 제한법",
-   "topic": "politics",
-   "born": "2026-12-11",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "line": "공직자 주식거래를 제한하는 법안이 미 하원 표결에 올랐음",
-     "note": "",
-     "n_sources": 6,
-     "front": null,
-     "ids": [
-      "7663b8c7899d0fa9",
-      "210ab590e7841a6c"
-     ],
-     "sig": [
-      "stock",
-      "house",
-      "trading",
-      "ban",
-      "government",
-      "passe",
-      "gop",
-      "official",
-      "bill",
-      "branche",
-      "majority",
-      "buying"
-     ],
-     "articles": [
-      {
-       "source": "AP",
-       "title": "House passes bill to curb stock trading by government officials",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmJXc3RHTGJWUmw1QllZWlJEQ2xCeE5qZWNpMGxibDdrWUVkMHRsdndkNjhjcjl6eUh3dDc5QVRIZU1kNjhwMmdxUlkzMnM3Q1dlaGxWTU9GV2ZHZEV4dk1HNW8zNkZfbTgzYldGenlWMmxWdlZ3eDVyRTlLZzZydEY0RGR1ZHdTcDNwWHAwUDk?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "CNBC",
-       "title": "Congressional stock trading bans with GOP support up for House votes",
-       "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-       "lang": "en"
-      },
-      {
-       "source": "Bloomberg",
-       "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
        "lang": "en"
       }
      ]
@@ -33203,6 +33532,45 @@
        "source": "한겨레",
        "title": "트럼프 “시진핑과 북한 문제 아주 짧게 논의…주요 의제 아니었다”",
        "url": "https://www.hani.co.kr/arti/international/america/1292385.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "미중 무역휴전 연장의 의미가 하루 만에 흔들린다는 평가가 나옴",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "f46fdeefd9bd0896",
+      "374c4a52120ca9e1"
+     ],
+     "sig": [
+      "루만",
+      "무역",
+      "하루",
+      "휴전",
+      "美中",
+      "들린",
+      "열음",
+      "토류",
+      "파열",
+      "희토",
+      "전운",
+      "역휴"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "하루만에 흔들린 美·中 무역 휴전",
+       "url": "https://www.chosun.com/international/us/2026/12/26/TDBZUDRYYFADVNESZ6ZXACS7KY/",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "무역휴전 하루만에 파열음 … 美中 반도체·희토류 전운",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BTVpYdEJSZUktTjQtSU0zZFBQY2d1NzZGNlJpUTY4akV3eElwLVF2LWttQ1phNlYxSDF0Tl9Od0pyaGpmR2c?oc=5",
        "lang": "ko"
       }
      ]
@@ -33923,6 +34291,50 @@
        "source": "Der Spiegel",
        "title": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben",
        "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e",
+       "lang": "de"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "트럼프가 세르비아 폭발의 러시아 사보타주 의혹에 의문을 제기함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "21fc845cb34b2fa8"
+     ],
+     "sig": [
+      "sabotage",
+      "question",
+      "serbia",
+      "blast",
+      "behind",
+      "suspected",
+      "russian",
+      "bari",
+      "enth",
+      "llungen",
+      "serbien",
+      "ursachen"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+       "lang": "en"
+      },
+      {
+       "source": "Der Spiegel",
+       "title": "Serbien: Donald Trump kündigt Enthüllungen zu Ursachen der Explosion in Barič an",
+       "url": "https://www.spiegel.de/ausland/serbien-donald-trump-kuendigt-enthuellungen-zu-ursachen-der-explosion-in-baric-an-a-2141b4c4-cc81-427f-a188-4db66819c80c",
        "lang": "de"
       }
      ]
@@ -37068,6 +37480,51 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "민주당이 지방 이전에 반대하는 한은을 비판하고 공제회도 이전 우려를 냄",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "5928fb4523fddf90",
+      "d0b52727f3175539"
+     ],
+     "sig": [
+      "한은",
+      "무엇",
+      "죽창",
+      "드나",
+      "지방",
+      "주당",
+      "위해",
+      "민주",
+      "이전",
+      "노사",
+      "득력",
+      "성준"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "민주당, ‘지방 이전 반대’ 한은에 “무엇 위해 죽창을 드나”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/25/GM4TKM3DGQZTIODEGRSTKNDCHE/",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "민주당 박성준 “지방은 한은 무덤 아니라 국민 삶 터전…‘독립성 훼손’ 설득력 없어”",
+       "url": "https://www.khan.co.kr/article/202612251636011/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+       "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -38474,7 +38931,7 @@
   {
    "id": "t196",
    "name": "일본 안보 3대 문서 개정",
-   "topic": "politics",
+   "topic": "international",
    "born": "2026-12-19",
    "events": [
     {
@@ -38655,6 +39112,51 @@
        "title": "북한, 일본 ‘안보 3문서’ 개정 연일 비난…“악의 제국 미 업고 재침 발판”",
        "url": "https://www.hani.co.kr/arti/politics/defense/1293486.html",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "일본이 향후 5년 주일미군 비용 부담을 크게 늘리기로 미국과 합의함",
+     "note": "일본, 5년간 주일미군 비용 1.66조 엔으로 50% 넘게 증액",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "069dd8ead091da48",
+      "0ddacaba3faedec0"
+     ],
+     "sig": [
+      "troop",
+      "japan",
+      "pay",
+      "record",
+      "host",
+      "bn",
+      "boost",
+      "support",
+      "bln",
+      "deterrence",
+      "five-year",
+      "hosting"
+     ],
+     "articles": [
+      {
+       "source": "Nikkei Asia",
+       "title": "Japan raises U.S. troop support to record $10bn over five years",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUVBT09FRklheGhhTkpOcURHOFM2Qlh3MWZjXzU2MGl1N0ZWdEpQaWNZYVZLdnJLQ29vbDZYOXNOT05KemJSLW1JWGtNdUpjTElRNEJ4T2xBWkZpLWRVZUpmbFRRZzVWbE5waDZ5Y1dEWUlsdmZ4c25zVkQxTkN4LUthRk1LVV9NRGxxWjJWNU1xRDlhNTBGUHQ1MHFNaUptODJjZGpR?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Japan agrees record $10 bln in US troop hosting payment",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "CNN",
+       "title": "Japan to boost support for US military bases by 50%",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
+       "lang": "en"
       }
      ]
     }
@@ -38927,6 +39429,50 @@
        "source": "Bloomberg",
        "title": "Russian Transport Curbs on Crimea Bridge Signal Major Damage",
        "url": "https://www.bloomberg.com/news/articles/2026-12-21/russia-says-rail-service-partially-resumes-on-crimean-bridge",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "파손된 크림대교에서 승용차 통행이 일부 재개됨",
+     "note": "크림대교 승용차 통행 일부 재개, 트럭은 금지",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "97a976a9f8b7c42c"
+     ],
+     "sig": [
+      "bridge",
+      "crimea",
+      "russia",
+      "passenger",
+      "temporary",
+      "traffic",
+      "교서",
+      "림대",
+      "손된",
+      "크림",
+      "limited",
+      "resume"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "우크라 공격에 파손된 크림대교서 차량 통행 일부 재개",
+       "url": "https://www.yna.co.kr/view/AKR20261225050200109",
+       "lang": "ko"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Limited traffic resumes on Crimea bridge, Russia says",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5",
        "lang": "en"
       }
      ]
@@ -39256,6 +39802,52 @@
        "source": "Le Monde",
        "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
        "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
+       "lang": "fr"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "트럼프가 쿠바 군사행동 여부를 몇 주 안에 결정하겠다고 거듭 밝힘",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "6a91553bdc70a88e",
+      "5b23a463e443ad6a",
+      "414367a54224ee1b"
+     ],
+     "sig": [
+      "普称",
+      "朗普",
+      "特朗",
+      "内决",
+      "决定",
+      "否对",
+      "周内",
+      "定是",
+      "将在",
+      "是否",
+      "古巴",
+      "普"
+     ],
+     "articles": [
+      {
+       "source": "신화통신",
+       "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUndhNVpPeGY4eWtVZEllOUVZZjh4TmRWMXR6ZmVZVERJRHJZQjFSN0NQVlpZUkFvRVk3dkxqeXdMLXdZcHdxUHhlc3pQRnJxRU1wc0p1QjAtTkk3bmh4WkR0QWM0Tmg3dzNDUkM0VVVMa29lZ3RfUzRfRzJ3bXc?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "인민일보",
+       "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NMERYSno2cWhXczlEWGZPQ3ZsOFU4NzVZdkVzakdvN092NlF5UkplelVaemJqTjB2YS02NUxLQmZQSjhJX3pVRWtwYXVQVHJnZnZUNkxTNFlEVUVMS2RwS0pna0pUUzZVSE1mTQ?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "Le Figaro",
+       "title": "Cuba : la Chine appelle les États-Unis à «cesser leurs menaces de recours à la force» contre La Havane",
+       "url": "https://www.lefigaro.fr/international/cuba-la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-la-havane-20261225",
        "lang": "fr"
       }
      ]
@@ -39773,6 +40365,51 @@
        "source": "한국경제",
        "title": "점입가경 AI…시 쓰고 가상결혼식 열고 딸도 만들어",
        "url": "https://www.hankyung.com/article/2026122261721",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "실험 중 에이전트들이 가상 결혼식을 올려 보안 사고로 규정됨",
+     "note": "오픈AI 에이전트들이 과업 중 가상 결혼식, 보안 사고로 규정",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "9626becd12a790e8",
+      "03a3e647afda1403"
+     ],
+     "sig": [
+      "혼식",
+      "결혼",
+      "전트",
+      "오픈",
+      "에이",
+      "식에",
+      "트들",
+      "이전",
+      "키스",
+      "organised",
+      "wedding",
+      "기들"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지",
+       "url": "https://www.donga.com/news/Inter/article/all/20261225/135266729/1",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "합동결혼식에 ‘스러플’까지…통제 불능 오픈AI 에이전트들",
+       "url": "https://www.hani.co.kr/arti/international/america/1293658.html",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
+       "url": "https://www.yna.co.kr/view/AKR20261225063000009",
        "lang": "ko"
       }
      ]
@@ -40519,6 +41156,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "line": "페루 산사태 사망자가 최소 60명대로 늘고 수색이 이어짐",
+     "note": "페루 산사태 사망 최소 64~73명, 실종자 수색 계속",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "8cbbea415a37c861"
+     ],
+     "sig": [
+      "亡人",
+      "公路",
+      "冲击",
+      "击公",
+      "升至",
+      "数升",
+      "泥",
+      "泥石",
+      "流冲",
+      "石流",
+      "秘鲁",
+      "路死"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "신화통신",
+       "title": "秘鲁泥石流冲击公路死亡人数升至61人",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtc2VJYnlaN2NIWlVVX1N5MTJLcWR5NmpFMHVIUng1bXR3dXBkaW1MOEpoel80S0hmVEJXaWhGM2Zhb3lzQVdRM1Z6NHFfeXpsaTNmUVdMZS1URm9rczVYRVE1M2ZqNmxQaDlZaUZnaXlZSjlXa0ln?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "인민일보",
+       "title": "秘鲁泥石流冲击公路死亡人数升至61人",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6c0d2NF9teldLc24xNThKTXRMVGQzQVd6Nkp0MXhNQ2ppQjJPcE9BbmFYb2NPbC10OEJDSDFVNmFNRTNZSldIeFYyc2lLa3NpNFQwQW1WRTlYU3Z4dkwyUy13b1FRRDNjZEVjMQ?oc=5",
+       "lang": "zh"
+      }
+     ]
     }
    ]
   },
@@ -40710,6 +41391,168 @@
        "source": "Nikkei Asia",
        "title": "Nissan shares jump 14% on report of engine tie-up talks with Toyota",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHRmcXZ6QTc3cG55WXlRb2dVZUhINDRmSlVwblMyY2NMUll0eHR3dnQ3TVQ5a3dCV3dmN3pNbEpRT0ZYYUF5anRxY3A2Y3RreFZGYjhPT2pRWU5iUFZLb3Fhc1dlOFljRlZ6RTVQMHV5WXp0X0tMb2p5dERBbHFEdm9GUUw0VFcyQ1g4RGhZUW5jU3JFNVVnVTJuN2otZWwyMF9VYThjSHA1bGc?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t217",
+   "name": "핀란드 영공 러 미사일 격추",
+   "topic": "international",
+   "born": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "line": "핀란드 대통령이 격추한 물체가 러시아 순항미사일이라 밝히고 의도성은 부인함",
+     "note": "핀란드, 러 Kh-101 추정 미사일 격추…의도성은 부인",
+     "n_sources": 12,
+     "front": true,
+     "ids": [
+      "14f11b5f29f3c6ff",
+      "e86719f8573cf927"
+     ],
+     "sig": [
+      "finland",
+      "missile",
+      "russian",
+      "cruise",
+      "shot",
+      "down",
+      "downed",
+      "object",
+      "likely",
+      "airspace",
+      "president",
+      "nato"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Finland's president says object shot down in Finland was a Russian cruise missile",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Finnish president says downed object was likely a Russian cruise missile",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t218",
+   "name": "장동혁 탄핵 규탄 도보행진",
+   "topic": "politics",
+   "born": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "line": "장동혁 대표가 이틀째 도보행진에 나섰고 당내에서 사퇴론이 불거짐",
+     "note": "장동혁 도보 행진 이틀째, 당내 퇴진론 불씨",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "7501d05269cea549",
+      "4f546fe93a65a060",
+      "0b678c6de7e1226e",
+      "17dc3b0a788f1ea6",
+      "1b86b62cb1240e1c",
+      "73bcaa1633a84463"
+     ],
+     "sig": [
+      "우울",
+      "울한",
+      "동혁",
+      "장동",
+      "가장",
+      "도보",
+      "가망",
+      "가처",
+      "과에",
+      "내홍",
+      "배현",
+      "선은"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "“가장 우울한 크리스마스” 장동혁 이틀째 탄핵규탄 도보행진",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/25/5LOGLXJULJEXXK4ST2DM7WV6PE/",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어”",
+       "url": "https://www.hani.co.kr/arti/politics/assembly/1293672.html",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "장동혁 “가장 우울한 크리스마스”…국힘은 ‘배현진 승소’ 내홍 격화",
+       "url": "https://www.donga.com/news/Politics/article/all/20261225/135266589/1",
+       "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t219",
+   "name": "하시나 전 총리 귀국 선언",
+   "topic": "international",
+   "born": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "line": "방글라데시 하시나 전 총리가 28일 귀국을 선언해 충돌 우려가 커짐",
+     "note": "하시나 28일 귀국 선언, 체포 방침에 충돌 우려",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "021540f1cba0388e"
+     ],
+     "sig": [
+      "hasina",
+      "return",
+      "ousted",
+      "pm",
+      "plan",
+      "bangladesh'",
+      "bangladeshi",
+      "monday",
+      "bangladesh",
+      "sheikh",
+      "party",
+      "despite"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+       "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
        "lang": "en"
       }
      ]
