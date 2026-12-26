@@ -35,7 +35,8 @@
   "2026-12-23": "ai",
   "2026-12-24": "ai",
   "2026-12-25": "ai",
-  "2026-12-26": "ai"
+  "2026-12-26": "ai",
+  "2026-12-27": "ai"
  },
  "threads": [
   {
@@ -1921,6 +1922,57 @@
        "source": "한국경제",
        "title": "국회 曺 탄핵소추단 \"주 2~3회 집중심리 필요\"…헌재에 요청키로",
        "url": "https://www.hankyung.com/article/2026122520317",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "소추단이 헌재에 사실조회 등 24건을 신청하고 대학가 규탄 결의가 이어짐",
+     "note": "대통령 철회 요청에 국힘은 탄핵 입장부터 요구",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "2c84abcd8c7c3e5c",
+      "81c4f314735e6ae5",
+      "09b238234431baa1",
+      "4dfc2e58403777dc",
+      "7d18deb9c90df8ec",
+      "12b3cd807cf70261",
+      "62d21bf1e1839eab",
+      "c63bf37076f72d9f"
+     ],
+     "sig": [
+      "철회",
+      "요청",
+      "필리",
+      "리버",
+      "버스",
+      "스터",
+      "국힘",
+      "힘에",
+      "필버",
+      "장부",
+      "입장",
+      "부터"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
+       "url": "https://www.yna.co.kr/view/AKR20261226028452001",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+       "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293751.html",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "대학가 탄핵 규탄에 침묵하던 李… 국힘 향해 “필리버스터 철회해달라”",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/26/X2PKTLKHV5AMLGKCTKXFGZRN3Q/",
        "lang": "ko"
       }
      ]
@@ -5816,6 +5868,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "칩 수출통제법 서명이 임박하고 중국은 세계 경제 혼란이라며 반발함",
+     "note": "미 칩 수출통제법 서명 임박, 중국은 보복 예고",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "302eae37e79dca46",
+      "33196d32dbb40228"
+     ],
+     "sig": [
+      "격차",
+      "벌릴",
+      "개월",
+      "공하",
+      "과의",
+      "출통",
+      "칩수",
+      "block",
+      "규제",
+      "대중",
+      "새로",
+      "수출"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
+       "url": "https://www.yna.co.kr/view/AKR20261226003800071",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "美, 새로운 대중 반도체 규제 성공하면 AI 격차 2개월 이상 더 벌릴 수 있어",
+       "url": "https://www.chosun.com/economy/tech_it/2026/12/26/YT3MIX3SGZB45FBH26HH4A363Q/",
+       "lang": "ko"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Can the US block China’s access to AI chips?",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -8800,6 +8897,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "이라크 친이란 조직이 미 대사관을 위협하고 이란은 호르무즈 유조선 화재를 기뢰 탓으로 돌림",
+     "note": "친이란 무장조직의 대사관 위협에 이라크 최고 경계",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "89a75ed1ad24b30d",
+      "643f2e6e406e8ce3"
+     ],
+     "sig": [
+      "iraq",
+      "embassy",
+      "security",
+      "angriff",
+      "bagdad",
+      "droht",
+      "kataib",
+      "miliz",
+      "proiranische",
+      "us-botschaft",
+      "alert",
+      "baghdad"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "이라크 친이란 무장조직, 바그다드 美대사관 위협…긴장 고조",
+       "url": "https://www.yna.co.kr/view/AKR20261226052500109",
+       "lang": "ko"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+       "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -10425,6 +10567,53 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "성탄 휴전이 끝나자마자 러시아가 키이우 등 우크라이나에 미사일 공격",
+     "note": "휴전 종료 한 시간 만에 러, 우크라 전역 공습",
+     "n_sources": 11,
+     "front": true,
+     "ids": [
+      "782e001ea9270584",
+      "3b19c8866b32735b",
+      "38fe1ef16b641414",
+      "3bd51b480af19f8b"
+     ],
+     "sig": [
+      "end",
+      "truce",
+      "missile",
+      "kyiv",
+      "ceasefire",
+      "ukraine",
+      "russia",
+      "hit",
+      "attack",
+      "russian",
+      "mayor",
+      "ballistic"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -11482,6 +11671,52 @@
        "source": "동아일보",
        "title": "[속보]배현진, ‘당원권 1년 정지 무효’ 소송 1심 승소",
        "url": "https://www.donga.com/news/Politics/article/all/20261224/135260628/1",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "한동훈이 대통령의 탄핵 취소를 촉구하고 이호선이 1억 원 손배소를 냄",
+     "note": "한동훈, 시국선언 집회서 대통령에 탄핵 취소 촉구",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "3923a7a91b025b0f",
+      "57bcf48ff7ee6858",
+      "e3d01fe356f88dcd"
+     ],
+     "sig": [
+      "끌려",
+      "려내",
+      "내려",
+      "취소",
+      "동훈",
+      "한동",
+      "령이",
+      "해야",
+      "말해",
+      "이리",
+      "가면",
+      "가다"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "한동훈 “李대통령이 탄핵 취소 말해야… 이리 가면 끌려내려 올 것”",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/26/P5BED3EXXRHZHGDF6GOGHJGRTQ/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "韓 \"李대통령이 탄핵 취소 말해야…이리 가면 끌려내려 올 것\"",
+       "url": "https://www.yna.co.kr/view/AKR20261226041100001",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "한동훈 “이 대통령이 탄핵 취소 말해야…이런 식으로 가다간 끌려내려올 것”",
+       "url": "https://www.khan.co.kr/article/202612261659001/",
        "lang": "ko"
       }
      ]
@@ -13713,6 +13948,51 @@
        "source": "Bloomberg",
        "title": "US Clears $12 Billion Sale of Missile Warning Systems to Saudis",
        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-clears-12-billion-sale-of-missile-warning-systems-to-saudis",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "후티 미사일 파편으로 리야드에서 2명이 숨지고 예멘 학교 공격 공방도 이어짐",
+     "note": "리야드서 후티 미사일 파편에 2명 숨지고 24명 부상",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "7ffa6d3efea33aeb",
+      "1b88c46d6ff7c7fc"
+     ],
+     "sig": [
+      "houthi",
+      "missile",
+      "intercepted",
+      "riyadh",
+      "women",
+      "saudi",
+      "two",
+      "arabie",
+      "debri",
+      "interception",
+      "riyad",
+      "saoudite"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXVRRXk3YjRjSjRhVkJyMnN4d1NaLXRCX3FEeW0zTDQxT0JQTldxclJEbUc5UV9SaURCZWN3M0xSTHBZYVIwNnNMbXFnbHpIdWVESGNrR0t4bUh3WHYxb1FTWHlPMnFJajhUUzMwOW5rTkhVMkxvT0NfQWY4ckRpZG9hMzloazNTTmF3YTUxdzQ1c29oSl9tR3ozYmJETVc3Tjl2MUpJM1NfNkxRQlE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
        "lang": "en"
       }
      ]
@@ -17696,6 +17976,50 @@
        "source": "Al Jazeera",
        "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
        "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "민주콩고 에볼라 사망이 7천 명을 넘고 확진은 1만4천 명에 이름",
+     "note": "민주콩고 에볼라 사망 7,021명, 치명률 50% 넘어",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "5ddbb9d47564a50e"
+     ],
+     "sig": [
+      "ebola",
+      "congo",
+      "death",
+      "outbreak",
+      "toll",
+      "top",
+      "fastest-growing",
+      "hinder",
+      "malgr",
+      "mocratique",
+      "pid",
+      "positif"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "민주콩고 에볼라 사망자 7천명 넘어…확진 1만4천명",
+       "url": "https://www.yna.co.kr/view/AKR20261226046500109",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "Congo says Ebola outbreak death toll tops 7,000",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
        "lang": "en"
       }
      ]
@@ -22655,6 +22979,38 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "탄핵 국면 전환만 기다린다며 김민석 리더십을 무책임하다고 보는 시각이 나옴",
+     "note": "",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "9c66687c1dfef077"
+     ],
+     "sig": [
+      "국면",
+      "다리",
+      "더십",
+      "면전",
+      "십에",
+      "환만",
+      "무책",
+      "일각",
+      "전환",
+      "책임",
+      "기다",
+      "리더"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "탄핵 국면전환만 기다리나…김민석 리더십에 일각 \"무책임\" 비판",
+       "url": "https://www.yna.co.kr/view/AKR20261226040100001",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -26612,6 +26968,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "한준호가 지만원 현수막 논란에 유권해석 전수점검을 지시함",
+     "note": "한준호 장관, 지만원 현수막 유권해석 전수점검 지시",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "f9b01d46bb012730"
+     ],
+     "sig": [
+      "수막",
+      "수점",
+      "옹호",
+      "유권",
+      "전수",
+      "점검",
+      "지시",
+      "해석",
+      "현수",
+      "권해",
+      "한준",
+      "준호"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "한준호, '지만원 옹호' 현수막 논란에 유권해석 전수점검 지시",
+       "url": "https://www.yna.co.kr/view/AKR20261226050400530",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "‘지만원 옹호’ 현수막 허용 논란…한준호, 유권해석 전수점검 지시",
+       "url": "https://www.khan.co.kr/article/202612262126001/",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "‘지만원 옹호’ 현수막 논란에…한준호, 유권해석 전수점검 지시",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZWFUSGRwLW1iUXhZRzJ6Ul9ZMnB6ZTRSNTFXSUw5RnUxWHY4bnRmRkczakoxWmwwbngwMGU3UGVwRVczWkc0UWd6N2daMVl0bV9EOWx3?oc=5",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -28329,6 +28729,50 @@
        "lang": "fr"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "헤즈볼라가 베이루트 공항 인근 도로를 가장 오래 봉쇄함",
+     "note": "헤즈볼라, 베이루트 공항 도로 최장 봉쇄",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "8895e8d3bb96e98e"
+     ],
+     "sig": [
+      "hezbollah",
+      "beirut",
+      "airport",
+      "beyrouth",
+      "bloque",
+      "disrupting",
+      "liban",
+      "roport",
+      "sit-in",
+      "stage",
+      "acces",
+      "longest"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -29289,6 +29733,50 @@
        "source": "AP",
        "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "파키스탄이 광산 테러 보도를 문제 삼아 알자지라 지국을 폐쇄함",
+     "note": "파키스탄, 광산 테러 보도 문제 삼아 알자지라 지국 폐쇄",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "0ab8b662443730fe"
+     ],
+     "sig": [
+      "al",
+      "jazeera",
+      "pakistan",
+      "bureau",
+      "closure",
+      "islamabad",
+      "shut",
+      "down",
+      "analyst",
+      "barrick",
+      "coverage",
+      "criticise"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "파키스탄, 알자지라 취재·보도 등 활동 금지…지국 폐쇄",
+       "url": "https://www.yna.co.kr/view/AKR20261226038700084",
+       "lang": "ko"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "Al Jazeera network banned from operating in Pakistan",
+       "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
        "lang": "en"
       }
      ]
@@ -33059,59 +33547,6 @@
    ]
   },
   {
-   "id": "t156",
-   "name": "키이우 차량 폭발 군 간부 사망",
-   "topic": "incidents",
-   "born": "2026-12-12",
-   "events": [
-    {
-     "date": "2026-12-12",
-     "line": "키이우 차량 폭발로 준장 등 군 간부 3명을 포함해 4명이 숨짐",
-     "note": "키이우 차량 폭발로 준장 등 군 간부 3명 포함 4명 사망",
-     "n_sources": 8,
-     "front": null,
-     "ids": [
-      "a3d94309990e8cf5",
-      "c182606aee7b0d33"
-     ],
-     "sig": [
-      "kyiv",
-      "car",
-      "killed",
-      "ukrainian",
-      "four",
-      "bomb",
-      "blast",
-      "central",
-      "general",
-      "among",
-      "bombing",
-      "commander"
-     ],
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Four killed in Kyiv car blast, police say",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "SCMP",
-       "title": "Car explosion kills 4 in central Kyiv",
-       "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
-       "lang": "en"
-      },
-      {
-       "source": "BBC",
-       "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "t157",
    "name": "한미 핵잠·농축 협의 재개",
    "topic": "politics",
@@ -33194,6 +33629,51 @@
        "source": "한겨레",
        "title": "이 대통령 “한-미, 핵연료 재처리 빠른 시간 내 최종 결론 이를 것”",
        "url": "https://www.hani.co.kr/arti/politics/bluehouse/1291989.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "대통령이 핵잠 건조 절차가 이미 시작됐다고 밝힘",
+     "note": "李 대통령, 핵잠 상세설계 착수 밝히고 자력방위 강조",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "ef7c25cb8585a4dd",
+      "3ac15a8a58218021"
+     ],
+     "sig": [
+      "건조",
+      "절차",
+      "시작",
+      "핵잠",
+      "이미",
+      "력방",
+      "자력",
+      "방위",
+      "시대",
+      "력한",
+      "강력",
+      "열겠"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "李 “핵잠 이미 건조절차 시작…강력한 자력방위 시대 열 것”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261226/135269068/2",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "李대통령 \"핵잠 건조절차 이미 시작…강력한 자력방위 시대열것\"",
+       "url": "https://www.yna.co.kr/view/AKR20261226031200001",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "李 \"핵추진잠수함, 독자기술로 건조 가능…이미 절차 시작\"",
+       "url": "https://www.hankyung.com/article/2026122630477",
        "lang": "ko"
       }
      ]
@@ -33572,169 +34052,6 @@
        "title": "무역휴전 하루만에 파열음 … 美中 반도체·희토류 전운",
        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BTVpYdEJSZUktTjQtSU0zZFBQY2d1NzZGNlJpUTY4akV3eElwLVF2LWttQ1phNlYxSDF0Tl9Od0pyaGpmR2c?oc=5",
        "lang": "ko"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t159",
-   "name": "미 하원 이란전 중단 결의안",
-   "topic": "international",
-   "born": "2026-12-12",
-   "events": [
-    {
-     "date": "2026-12-12",
-     "line": "하원이 이란전 중단 결의안을 213대 208로 통과시킴",
-     "note": "하원이 이란전 중단 결의안을 213대 208로 통과시켰다",
-     "n_sources": 5,
-     "front": null,
-     "ids": [
-      "13171b961458d5e3",
-      "4dced977b383c1d1",
-      "2945e63d99a11221"
-     ],
-     "sig": [
-      "resolution",
-      "iran",
-      "war",
-      "house",
-      "limit",
-      "passe",
-      "power",
-      "irankrieg",
-      "sentantenhau",
-      "us-repr",
-      "authority",
-      "advance"
-     ],
-     "articles": [
-      {
-       "source": "Fox News",
-       "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
-       "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
-       "lang": "en"
-      },
-      {
-       "source": "New York Times",
-       "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
-       "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
-       "lang": "en"
-      },
-      {
-       "source": "Reuters",
-       "title": "US House backs resolution seeking to end Iran war",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t160",
-   "name": "싱가포르 이민시스템 여권정보 유출",
-   "topic": "incidents",
-   "born": "2026-12-12",
-   "events": [
-    {
-     "date": "2026-12-12",
-     "line": "창이공항 170만 명 여권 정보 유출과 유명인 여권 해킹 주장이 나옴",
-     "note": "",
-     "n_sources": 5,
-     "front": null,
-     "ids": [
-      "7e272501feda7f8b",
-      "c5bd2e7eaff5939d",
-      "1f4532d53666ade7",
-      "33a7ef4b471500f4",
-      "ca6a2a96fbe4ad61"
-     ],
-     "sig": [
-      "changi",
-      "창이",
-      "airport",
-      "이공",
-      "가포",
-      "싱가",
-      "포르",
-      "공항",
-      "만명",
-      "여권",
-      "유출",
-      "정보"
-     ],
-     "articles": [
-      {
-       "source": "동아일보",
-       "title": "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출",
-       "url": "https://www.donga.com/news/Inter/article/all/20261211/135182280/1",
-       "lang": "ko"
-      },
-      {
-       "source": "연합뉴스",
-       "title": "싱가포르 창이공항 \"승객 170만명 여권 정보 유출\"…조사 착수",
-       "url": "https://www.yna.co.kr/view/AKR20261211058200104",
-       "lang": "ko"
-      },
-      {
-       "source": "SCMP",
-       "title": "Singapore’s Changi Airport investigates cyberattack involving personal data of 1.7 million passengers",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUVN4UFp6aDBxVW9YMlJuN0t4Rm93ckRqNm1zU2RCbXpZWnp3TzltUEg5NV9GSkNHQnhaaURralp0WVJRNHd1ODhjS2tXaFFEYkNiR3pEZGpzRWZKQnF1U1NVSk9qZVNRT0JOcFRlMjdlNFc4WWxDcU5pWkVjNzRkUlhmNElaZlhPYU9CT2paSkJxWjlZY2lXNUo0aEN4ZjJSck1makRWdm41YmdTNWxLa1JqNVNYZEkxTE9rR2U4NnBlT2x3LV9rVFdoNHY4Z2lKTEhuSXVWdVRBTk82MnAyMDYwckszT185OFJsRjFIcVUycVR5ekNQclFn?oc=5",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t161",
-   "name": "인도네시아 신임 부통령 지명",
-   "topic": "international",
-   "born": "2026-12-12",
-   "events": [
-    {
-     "date": "2026-12-12",
-     "line": "인도네시아 최고 의회가 농업장관을 프라보워의 부통령으로 지명함",
-     "note": "",
-     "n_sources": 4,
-     "front": null,
-     "ids": [
-      "37b52ccf264befa3",
-      "6a7a1bec9701e432"
-     ],
-     "sig": [
-      "indonesia'",
-      "agriculture",
-      "president",
-      "sulaiman",
-      "vp",
-      "vice",
-      "minister",
-      "parliament",
-      "amran",
-      "indonesia",
-      "pick",
-      "appoint"
-     ],
-     "articles": [
-      {
-       "source": "Nikkei Asia",
-       "title": "Indonesia's top assembly names Agriculture Minister Sulaiman as new VP",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTi1lYzdVU3loMTJKZ1E1dmZ5SVpzbl9Uel91dXo2UlYwTDhqczk2eU1aZmVTSDN1NWVkdmJ0bHh0QmJ2OFlKSzNJbVRYRFdCX1gwVjktQnh0c1B6RXlJV01PNWJlRXk3TUV0Z3JKckZycUxNYUc2MklIdkdtN094LWNjNGxvZ0tUdGsyM2JvZEtlVVFTNFlWVHhmb19UNGxwVU9naS1n?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "AP",
-       "title": "Indonesia's Parliament chooses new VP as president seeks to fend off challenges to his power",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnVjRUFtelJQMzdaUVRVbjlWMjNqV1N6SzZBVkRnSGJHTDBiNFU1V2ZVaFM0c1B6X3FCZTJnTEE2d2h4ZThWazZ4TDB6bDVrMVhfbk5SRHZnNG1xZTkxeGJ2RDlVYzQzeDVtMjR4dmV6VkJneGJ2Y0xUcl9YVGR5TWtDdHJNX3pQYTdrY3lUYUFPekUtbWVSb2Y0QzlzbUduUVE?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "Reuters",
-       "title": "Indonesia's parliament convenes to appoint new vice president",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGY0enZpRE9qSmpJTGMzakZCT0RZZDRKeEtkbnhCV0lmZ0FUWnBDWmV2cWV3eXBfTk85SXhmTUo5MDRzcC1obTRKRk5pc0VMTnB3TUVaNUx5TTRoYTVHMFhiVWYxaVdqaWoxNzZ2aVdQY2VydFFtcnZlS04ydng5Z0lxSFVzWTBUWXhTanNxaTdTd1czaEx2eWJjM3duZ0M5WUYwbUp5SWozZlRkOHl6cnBJUzhDc1F6RDJJQWo0NmZFQQ?oc=5",
-       "lang": "en"
       }
      ]
     }
@@ -34335,6 +34652,50 @@
        "source": "Der Spiegel",
        "title": "Serbien: Donald Trump kündigt Enthüllungen zu Ursachen der Explosion in Barič an",
        "url": "https://www.spiegel.de/ausland/serbien-donald-trump-kuendigt-enthuellungen-zu-ursachen-der-explosion-in-baric-an-a-2141b4c4-cc81-427f-a188-4db66819c80c",
+       "lang": "de"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "세르비아 대선 유력 후보가 폭발 배후를 러시아로 단정하는 데 선을 그음",
+     "note": "세르비아 대선 유력 후보, 폭발 배후 러시아 단정에 선 그어",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "0f90f8ce45331cd9"
+     ],
+     "sig": [
+      "belgrad",
+      "blame",
+      "frontrunner",
+      "nahe",
+      "radomir",
+      "rfen",
+      "saicic",
+      "serbian",
+      "serbien",
+      "sidentschaftskandidat",
+      "sprengstoffwerk",
+      "vorw"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "세르비아 유력 대선 주자 \"폭발 참사 배후로 러 단정은 잘못\"",
+       "url": "https://www.yna.co.kr/view/AKR20261226046100098",
+       "lang": "ko"
+      },
+      {
+       "source": "Fox News",
+       "title": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
+       "url": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts",
+       "lang": "en"
+      },
+      {
+       "source": "Der Spiegel",
+       "title": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
+       "url": "https://www.spiegel.de/ausland/serbien-praesidentschaftskandidat-radomir-saicic-warnt-nach-explosion-in-sprengstoffwerk-nahe-belgrad-vor-vorwuerfen-gegen-russland-a-add44133-81be-4ab3-84f9-0c650d062142",
        "lang": "de"
       }
      ]
@@ -35259,6 +35620,44 @@
        "source": "조선일보",
        "title": "李 “외교엔 갈등 있기 마련...‘왜 부당 요구 당했나’ 공격은 국익부합 안해”",
        "url": "https://www.chosun.com/politics/politics_general/2026/12/22/RACFMP6WGBE6TKJVBATRMDWPIA/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "한미 외교장관 발표 온도차에 외교부가 관례라고 설명함",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "b429418345403a77"
+     ],
+     "sig": [
+      "각측",
+      "교부",
+      "교장",
+      "도차",
+      "부각",
+      "온도",
+      "장관",
+      "외교",
+      "한미",
+      "강조",
+      "발표",
+      "각이"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "한미 외교장관 발표 온도차에…외교부 “각측 강조 요소 부각이 관례”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261226/135269109/2",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "한미 외교장관 통화 발표 온도차… 외교부 “사전 협의 거쳐 각측 강조점 부각”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/26/MFSGKZDCGQ4TSYZVMNRTKMJZMM/",
        "lang": "ko"
       }
      ]
@@ -36264,6 +36663,50 @@
        "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
        "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "인도 북동부 불법 탄광 폭발로 최소 8명이 숨짐",
+     "note": "인도 불법 탄광 폭발로 최소 5~8명 사망, 다수 매몰",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "c41296dbe0752d02"
+     ],
+     "sig": [
+      "mine",
+      "gale",
+      "ill",
+      "meghalaya",
+      "一煤",
+      "印度",
+      "度东",
+      "煤",
+      "煤矿",
+      "矿爆",
+      "광서",
+      "노동"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망",
+       "url": "https://www.yna.co.kr/view/AKR20261226048200084",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "At least 5 killed in coal mine blast in India, local media reports",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RMVNrR2ZWN1BmWllqdjFPUV92czNzQTRVbUhEZ2dUMWtWeE9yb1hpb2VwRFdQMWtyNFZFWDdMeFlFdXpjMGhRVjg5dDh1WkNtak1EZlBoaldiQXpqN2lDQmJza3prelE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "신화통신",
+       "title": "印度东北部一煤矿爆炸 至少5人死亡",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93V1RnMzk4cVkxVVpFblVhX0pudm9FZDJuM2FYMkJQWTBuenNQTDlCR3F6YUxGeGk3aDlvYkhCLTk4eEJKTU4taFk0SkQ1OGFSeWU2RTBtSlVOaTRqNWEwYm9RU2xBdEZFMVRTeFdFT1BvYUpwT1RwRkRiZGdvTUE?oc=5",
+       "lang": "zh"
       }
      ]
     }
@@ -37522,6 +37965,53 @@
        "source": "연합뉴스",
        "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
        "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "대통령이 한은 세종 이전 반대 이유를 국힘에 묻고 이전 의지를 거듭 밝힘",
+     "note": "대통령, 한은 춘천은 되고 세종은 왜 안 되나",
+     "n_sources": 6,
+     "front": true,
+     "ids": [
+      "a932713d166498a1",
+      "4d3cb588fe702650",
+      "f013c1cf55f40cd0",
+      "2e4a9e244539dd8b"
+     ],
+     "sig": [
+      "종은",
+      "춘천",
+      "세종",
+      "한은",
+      "이전",
+      "공약",
+      "안되",
+      "국힘",
+      "되나",
+      "반대",
+      "전은",
+      "되고"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "李 “한은 춘천 이전 공약했던 국힘, 세종은 반대…이유 제시해달라”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261226/135269161/2",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "李 대통령, 국힘 향해 “춘천은 되고 세종은 안되는 이유 궁금”",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tYUFoMmwtOGFBWXlpNFdXRHNmLUpWV25pRTRkYWpPVEJMdEVYTE16Q0tWMlR0YmV2bXoxWFdZY2NQS2pYb3JvQlN3VXdoX1FmNUE?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "李대통령 \"'한은 춘천 이전 공약' 국힘, 세종은 반대…왜 안되나\"(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261226028451001",
        "lang": "ko"
       }
      ]
@@ -39851,6 +40341,52 @@
        "lang": "fr"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "헬기 탑재 미 군함이 쿠바 인근에서 포착되며 군사행동 우려 커짐",
+     "note": "쿠바 인근 미 군함 포착, 훈련이라지만 긴장 고조",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "7d6d6debf4113b4c",
+      "0c2f451b827d89e6",
+      "594a341669600d14"
+     ],
+     "sig": [
+      "warship",
+      "spotted",
+      "cuba",
+      "fear",
+      "coast",
+      "military",
+      "mount",
+      "strike",
+      "navy",
+      "grow",
+      "near",
+      "cuban"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "US warship spotted off Cuba as fears of military strike mount",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US warship spotted off Cuban coast as fears of a strike grow",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "CNN",
+       "title": "US warship spotted off the coast of Cuba",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dem9Bd0lkemJMYVU4ZzlaZ2dUd0FqXzVSVVhSelBXRDFWbkltUndHcnd2d3BURVJQRk5uSjFscHlJNG9Cd18xMkpFS1UxUEhUeTEtYVRzU1VkZzZGTVpoNVpqSGpDQVVmQkZxSVp3NE02cDhTZkpn?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -40037,6 +40573,51 @@
        "title": "김정은 “핵태세 강화 결정적 추가 조치”… 군 수뇌부에 포병·정찰 전문 전진 배치",
        "url": "https://www.chosun.com/politics/north_korea/2026/12/22/WP4CJO5JZFBAJFCMVRB5EWLBVI/",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "김정은이 딸과 함께 삼지연 스키휴양지 준공식에 참석함",
+     "note": "김정은, 삼지연 스키장 개장…딸과 함께 공개 행보",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "a5aac042337ea033",
+      "d7b2eef2e625b109"
+     ],
+     "sig": [
+      "kim",
+      "ski",
+      "resort",
+      "north",
+      "jong",
+      "korea",
+      "opening",
+      "open",
+      "mark",
+      "life",
+      "aimed",
+      "boosting"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
+       "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+       "lang": "en"
       }
      ]
     }
@@ -41447,6 +42028,44 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "러시아 추정 미사일이 핀란드 무기고로 향하다 격추됐다고 군이 밝힘",
+     "note": "러시아 추정 미사일, 핀란드 무기고 향하다 격추",
+     "n_sources": 2,
+     "front": true,
+     "ids": [
+      "1d6890ce66dd2842"
+     ],
+     "sig": [
+      "arm",
+      "depot",
+      "gezielt",
+      "ins",
+      "munitionsdepot",
+      "nahm",
+      "visier",
+      "apparent",
+      "ein",
+      "finnland",
+      "flying",
+      "toward"
+     ],
+     "articles": [
+      {
+       "source": "Washington Post",
+       "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+       "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
+       "lang": "en"
+      },
+      {
+       "source": "Der Spiegel",
+       "title": "Finnland: Nahm Russland gezielt ein Munitionsdepot ins Visier?",
+       "url": "https://www.spiegel.de/ausland/finnland-nahm-russland-gezielt-ein-munitionsdepot-ins-visier-a-8f47c84b-7140-431d-a116-9d7ee573d111",
+       "lang": "de"
+      }
+     ]
     }
    ]
   },
@@ -41504,6 +42123,45 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "장동혁이 연휴에도 도보행진을 이어가며 비판에 반박함",
+     "note": "장동혁·한동훈·오세훈, 연휴에도 각자 탄핵반대 행보",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "00907634bf262928",
+      "ee15f2a8740c6273"
+     ],
+     "sig": [
+      "도보",
+      "보투",
+      "투쟁",
+      "張",
+      "핵반",
+      "반대",
+      "吳",
+      "내외",
+      "당내",
+      "동회",
+      "만민",
+      "민공"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "張, 당내외 '탄핵반대 도보투쟁' 비판에 \"청년 열정 짓밟나…비겁\"",
+       "url": "https://www.yna.co.kr/view/AKR20261226024300001",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "국힘, ‘조희대 탄핵반대’ 여론전…대표는 거리로, 당은 문화제",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wdnpheXpmVFY3YzRSdElPOTdTZXFEZV9EcnZxN2FacTl2cXE1amxReTAyYmwzN2FJeWFLc3NtS09oSk4zSWhjVUR0ck1JUlZCV3Z6aExR?oc=5",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -41553,6 +42211,50 @@
        "source": "Al Jazeera",
        "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
        "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "line": "하시나 귀국을 앞두고 지지자들이 도로를 막고 차량을 불태움",
+     "note": "하시나 귀국 예고에 지지자 도로 봉쇄, 국경 보안 강화",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "5eacf0711d873c7e"
+     ],
+     "sig": [
+      "bangladesh",
+      "hasina",
+      "ousted",
+      "return",
+      "pm",
+      "plan",
+      "bangladeshi",
+      "dismisse",
+      "ministre",
+      "reaffirm",
+      "sheikh",
+      "torched"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Cars torched in Bangladesh as ousted Hasina supporters await her return",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zZHl4UmxqeTR2OWxmb01BeXZodEgtN0JWWUlUWTlaXzVkYUlNNHJMY3VON1drek9zbEtOVDFZaElScUNYS05QWDU1RVpOZGF2anl2Zl9VTVBuQ3RheWRsMzRYMEVuRGM?oc=5",
        "lang": "en"
       }
      ]
