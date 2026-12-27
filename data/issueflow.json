@@ -36,7 +36,8 @@
   "2026-12-24": "ai",
   "2026-12-25": "ai",
   "2026-12-26": "ai",
-  "2026-12-27": "ai"
+  "2026-12-27": "ai",
+  "2026-12-28": "ai"
  },
  "threads": [
   {
@@ -1973,6 +1974,67 @@
        "source": "조선일보",
        "title": "대학가 탄핵 규탄에 침묵하던 李… 국힘 향해 “필리버스터 철회해달라”",
        "url": "https://www.chosun.com/politics/assembly/2026/12/26/X2PKTLKHV5AMLGKCTKXFGZRN3Q/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "국회 측이 헌재에 주 2~3회 심리를 요청했고 29일 준비기일이 잡힘",
+     "note": "",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "5bdff1b1f0c0cd5f",
+      "367fa610159d11a7",
+      "554f479333dfc410",
+      "99e05267576a27b0",
+      "ac2071587a2b4d60",
+      "646455f9bdc8562e",
+      "c4d2ba8e3f477c07",
+      "bc4698caec4cdc90",
+      "c68944f027c886e0",
+      "fdf0d783dc070606",
+      "0c02f6ea83647f1a",
+      "15b6f21add5227d3",
+      "396c86c16022eb90",
+      "5f46e0313ae4a531",
+      "7de392bb6f28cfaf",
+      "94ee5c02f129f2d9",
+      "9aa51162f964d758",
+      "ef767487b0a797be"
+     ],
+     "sig": [
+      "대적",
+      "민석",
+      "책무",
+      "시대",
+      "김민",
+      "당원",
+      "조희",
+      "희대",
+      "핵은",
+      "曺",
+      "모아",
+      "들에"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "김민석, 휴일 당원들에 메시지 “曺탄핵, 시대적 책무…힘 모아달라”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261227/135270123/2",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "김민석 “曺 탄핵은 내란 청산 위한 시대적 책무...흔들림없이 나아가겠다”",
+       "url": "https://www.chosun.com/politics/politics_general/2026/12/27/DJEYMZMZFVBUFFPGQ6B47AXGJE/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "김민석, 당원들에 \"조희대 탄핵, 시대적 책무…힘 모아주시길\"",
+       "url": "https://www.yna.co.kr/view/AKR20261227023800001",
        "lang": "ko"
       }
      ]
@@ -5913,6 +5975,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "트럼프가 칩통제법 시행 시 중국의 대만 공격이 불가피하다고 경고했다는 보도가 나옴",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "e2d2c2a4e76cb8d8",
+      "6b8bdc8472dcc026"
+     ],
+     "sig": [
+      "벌릴",
+      "제법",
+      "시행",
+      "통제",
+      "격차",
+      "도체",
+      "반도",
+      "대중",
+      "분석",
+      "수출",
+      "있어",
+      "중국"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어",
+       "url": "https://www.chosun.com/economy/tech_it/2026/12/28/UDMFBR2CONEKVKYGD5C4G5YROA/",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "“‘대중국 반도체 통제법’ 시행 시 미-중 AI 격차 2개월 더 벌릴 것” 분석",
+       "url": "https://www.hani.co.kr/arti/international/international_general/1293806.html",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "\"트럼프, 與의원들에 '칩통제법으로 中 대만공격 불가피' 경고\"",
+       "url": "https://www.yna.co.kr/view/AKR20261228002900071",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -9547,6 +9654,52 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "한은이 내년 통화정책 방향에서 인상 문구를 뺐고 금리 부담 추정이 나옴",
+     "note": "자영업자 대출 1097조, 금리 0.75%p↑면 이자 5.8조↑",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "43579faaf350a0fa",
+      "ced0e0ecc42737a3",
+      "d6877511fab4613c"
+     ],
+     "sig": [
+      "자영",
+      "영업",
+      "업자",
+      "이자",
+      "금리",
+      "르면",
+      "오르",
+      "육박",
+      "준금",
+      "기준",
+      "늘어",
+      "다중"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어”",
+       "url": "https://www.donga.com/news/Economy/article/all/20261227/135270877/1",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
+       "url": "https://www.yna.co.kr/view/AKR20261226047400002",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "자영업자 빚 1100조원 육박… 60%는 다중채무자",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/27/HFTDIMTFGI3TOMRYHFTDMZLEGI/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -10611,6 +10764,51 @@
        "source": "Bloomberg",
        "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
        "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "우크라이나가 자국산 탄도미사일로 러시아 브랸스크를 처음 타격함",
+     "note": "우크라가 자국산 탄도미사일로 러 브랸스크를 처음 타격했다",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "537ad140be07f287",
+      "463604f51d391448"
+     ],
+     "sig": [
+      "using",
+      "missile",
+      "ukraine",
+      "ballistic",
+      "strike",
+      "타격",
+      "우크",
+      "크라",
+      "미사",
+      "사일",
+      "러시",
+      "russia"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "우크라이나, 자국산 미사일로 첫 러시아 타격",
+       "url": "https://www.chosun.com/international/international_general/2026/12/28/GNRGGZJWGFQTSMZRMZSTKMDDGU/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "젤렌스키 \"우크라산 미사일만으로 러시아 본토 첫 타격\"",
+       "url": "https://www.yna.co.kr/view/AKR20261227063200108",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
        "lang": "en"
       }
      ]
@@ -13086,6 +13284,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "노태악 전 선관위원장이 28일 두 번째 피의자 조사를 받음",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "c2343917091a8483"
+     ],
+     "sig": [
+      "노태",
+      "태악",
+      "특검",
+      "소환",
+      "관위",
+      "선관",
+      "조사",
+      "위원",
+      "원장",
+      "당지",
+      "동비",
+      "부당"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "노태악 전 선관위원장, 28일 두 번째 특검 피의자 조사",
+       "url": "https://www.chosun.com/national/court_law/2026/12/27/EHYSBK3LJFH43GFLNKY7FYJU74/",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "[속보] 특검, 28일 노태악 전 중앙선관위원장 2차 소환 조사",
+       "url": "https://www.hankyung.com/article/2026122739437",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "특검, 내일 노태악 2차 소환…'활동비 부당지급 의혹' 추궁",
+       "url": "https://www.yna.co.kr/view/AKR20261227038400004",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -13993,6 +14235,50 @@
        "source": "Reuters",
        "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "후티 미사일 파편으로 리야드에서 2명이 숨지고 24명이 다침",
+     "note": "후티 미사일 파편에 리야드서 2명 숨지고 24명 부상",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "a7d606e57bae35ce"
+     ],
+     "sig": [
+      "houthi",
+      "two",
+      "riyadh",
+      "missile",
+      "killed",
+      "attack",
+      "authoritie",
+      "debri",
+      "injure",
+      "intercepted",
+      "saudi",
+      "dozen"
+     ],
+     "articles": [
+      {
+       "source": "New York Times",
+       "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
        "lang": "en"
       }
      ]
@@ -18023,6 +18309,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "민주콩고 에볼라 확진이 1만4천 명을 넘어섬",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "3ca43652205149bf"
+     ],
+     "sig": [
+      "congo",
+      "ebola",
+      "case",
+      "soar",
+      "dr",
+      "top",
+      "clinic",
+      "confirmed",
+      "nurse",
+      "survive",
+      "data",
+      "government"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Congo Ebola cases top 14,000, government data show",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Ebola in Congo tops 14,000 confirmed cases",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -21168,6 +21498,52 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "새 정부 반대 토요 시위가 폭력으로 번져 100명이 체포됨",
+     "note": "이스라엘 시위 폭력화, 총리 '강경 대응' 천명",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "8c681b2be06ce636",
+      "a9f782d73bbd0180",
+      "e3c38fde5920fd01"
+     ],
+     "sig": [
+      "protest",
+      "violent",
+      "eisenkot",
+      "anti-government",
+      "firm",
+      "vow",
+      "incitement",
+      "hand",
+      "turn",
+      "israel",
+      "against",
+      "warn"
+     ],
+     "articles": [
+      {
+       "source": "Washington Post",
+       "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+       "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+       "lang": "en"
+      },
+      {
+       "source": "CNN",
+       "title": "Israel protest turns violent as new prime minister warns against incitement",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -23008,6 +23384,38 @@
        "source": "연합뉴스",
        "title": "탄핵 국면전환만 기다리나…김민석 리더십에 일각 \"무책임\" 비판",
        "url": "https://www.yna.co.kr/view/AKR20261226040100001",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "탄핵 국면 전환만 기다린다며 김민석 리더십을 무책임하다고 보는 시각이 나옴",
+     "note": "",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "621af87f458c8d26"
+     ],
+     "sig": [
+      "국면",
+      "면전",
+      "십에",
+      "환만",
+      "더십",
+      "기다",
+      "다리",
+      "일각",
+      "리더",
+      "무책",
+      "전환",
+      "비판"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "탄핵 국면전환만 기다리나…김민석 리더십에 일각 \"무책임\" 비판(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261226040151001",
        "lang": "ko"
       }
      ]
@@ -28773,6 +29181,55 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "이스라엘이 헤즈볼라 군사조직 최고위 인사를 공습으로 제거함",
+     "note": "",
+     "n_sources": 12,
+     "front": true,
+     "ids": [
+      "13c82937c27d85e1",
+      "71d7c35045c409d7",
+      "826ebe1f2264137e",
+      "5216e264383a751c",
+      "8e9ad6c847f68d69",
+      "a6a7475f3a19b602"
+     ],
+     "sig": [
+      "hezbollah",
+      "israel",
+      "lebanon",
+      "commander",
+      "strike",
+      "military",
+      "chief",
+      "kill",
+      "targeted",
+      "staff",
+      "beirut",
+      "target"
+     ],
+     "articles": [
+      {
+       "source": "New York Times",
+       "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -33358,6 +33815,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "중국이 대미 무역장벽 조사를 마치고 결과 발표를 보류함",
+     "note": "중국, 대미 무역장벽 조사 완료하고 결과는 보류",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "ac84d025a1c9c8bc"
+     ],
+     "sig": [
+      "两起",
+      "务部",
+      "商务",
+      "垒",
+      "垒调",
+      "壁",
+      "壁垒",
+      "易",
+      "易壁",
+      "美两",
+      "贸易",
+      "起贸"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "中, '무역 휴전' 분위기 속 대미 무역장벽 조사 결과 발표 보류",
+       "url": "https://www.yna.co.kr/view/AKR20261227054200083",
+       "lang": "ko"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "China Completes Its US Trade-Barrier Investigations",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "China completes US trade barrier probes, holds back findings",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -33674,6 +34175,50 @@
        "source": "한국경제",
        "title": "李 \"핵추진잠수함, 독자기술로 건조 가능…이미 절차 시작\"",
        "url": "https://www.hankyung.com/article/2026122630477",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "대통령이 2030년대 중반까지 핵잠 건조를 서둘러야 한다고 거듭 강조함",
+     "note": "이 대통령, 2030년대 중반 목표로 핵잠 건조 속도전 강조",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "5b4965710b5ec6c5"
+     ],
+     "sig": [
+      "건조",
+      "둘러",
+      "서둘",
+      "중반",
+      "핵잠",
+      "반까",
+      "년대",
+      "조해",
+      "연료",
+      "협의",
+      "의만",
+      "핵연"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "李대통령, 연이틀 ‘핵잠’ 강조 “2030년대 중반까지 건조 서둘러야”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/27/HEZTCOJSMIYGKZJZGQ4DOZJWMQ/",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "이 대통령 “핵연료 필요한 건 2030년대 중반…핵잠 서둘러 건조”",
+       "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293836.html",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "李대통령 \"서둘러 핵잠 건조해야…한미 실무 협의만 남아\"",
+       "url": "https://www.hankyung.com/article/2026122742427",
        "lang": "ko"
       }
      ]
@@ -34823,58 +35368,6 @@
        "source": "Al Jazeera",
        "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t165",
-   "name": "푸지데몬 스페인 귀국",
-   "topic": "international",
-   "born": "2026-12-13",
-   "events": [
-    {
-     "date": "2026-12-13",
-     "line": "카탈루냐 분리주의 푸지데몬이 9년 만에 귀국해 독립을 재촉구함",
-     "note": "푸지데몬, 9년 만에 귀국해 독립 재촉구",
-     "n_sources": 8,
-     "front": null,
-     "ids": [
-      "cdefaf776f3c65c2"
-     ],
-     "sig": [
-      "puigdemont",
-      "spain",
-      "carle",
-      "separatist",
-      "exile",
-      "catalan",
-      "return",
-      "catalogne",
-      "retour",
-      "ind",
-      "pendantiste",
-      "self-imposed"
-     ],
-     "articles": [
-      {
-       "source": "AP",
-       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Puigdemont returns to Catalonia. Can he revive its independence push?",
-       "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss",
-       "lang": "en"
-      },
-      {
-       "source": "Reuters",
-       "title": "Catalan separatist Puigdemont heads back to Spain from Belgian exile after amnesty ruling",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
        "lang": "en"
       }
      ]
@@ -38015,6 +38508,53 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "대통령이 한은 노조위원장에 세종 이전 동참을 촉구하고 한은은 대응 TF를 가동함",
+     "note": "대통령이 한은 노조위원장에 세종 이전 동참을 촉구했다",
+     "n_sources": 6,
+     "front": true,
+     "ids": [
+      "1b45bb950ff4eff8",
+      "28596b547c8edf2a",
+      "74989ed94069b728",
+      "5ef8cee323e69ae8"
+     ],
+     "sig": [
+      "조위",
+      "노조",
+      "선비",
+      "위원",
+      "정신",
+      "발휘",
+      "원장",
+      "한은",
+      "비정",
+      "휘해",
+      "이전",
+      "제대"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "李대통령 “한은 노조위원장, 세종 이전 선비정신 제대로 발휘해 달라”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/27/MUZTMNRWGI3TSZBVMFQWCZRXMI/",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PTEVrZ29SSHN1SjNQblVLanZKS0dOX0FjOE1jVmZXN3I4TUFOcFFSb1QxX0hEcUhYdU03NUNjQnp1OFc2clFlWFRCUFV5QkQtWXc?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "李대통령 \"한은 노조위원장, 선비정신으로 지방 이전 앞장서길\"",
+       "url": "https://www.yna.co.kr/view/AKR20261227060600001",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -40387,6 +40927,55 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "미군이 카리브해 병력을 늘리자 쿠바 대통령이 항복은 없다고 밝힘",
+     "note": "카리콤, 미·쿠바 충돌 막자며 중재 제안했으나 내부 분열",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "3a7ae123bc58ebf0",
+      "5b1e09429ea4976a",
+      "62bd3d1300f97848",
+      "d6af81157fb8e4c3",
+      "61e190759fafccee",
+      "b4f7516dad712dbb"
+     ],
+     "sig": [
+      "mediate",
+      "offer",
+      "cuba",
+      "caribbean",
+      "tension",
+      "between",
+      "escalate",
+      "nation",
+      "group",
+      "action",
+      "carib",
+      "caricom"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+       "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+       "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -40617,6 +41206,50 @@
        "source": "SCMP",
        "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
        "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "김정은의 딸 주애가 삼지연 스키장에서 찍은 사진이 또 공개됨",
+     "note": "북 주애 스키 사진 또 공개, 관광 홍보와 명품 논란",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "e3e966b46c15e1db"
+     ],
+     "sig": [
+      "주애",
+      "스키",
+      "김주",
+      "가죽",
+      "백두",
+      "두산",
+      "관광",
+      "코트",
+      "daughter",
+      "gear",
+      "sanctioned",
+      "shredding"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "백두산 삼지연 관광단지서 스키 타는 김주애",
+       "url": "https://www.donga.com/news/Politics/article/all/20261228/135273291/2",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "주애, 이번엔 가죽 코트 입고 스키 ‘씽씽’···백두산 일대 관광객 유치 효과는 ‘글쎄’",
+       "url": "https://www.khan.co.kr/article/202612271619001/",
+       "lang": "ko"
+      },
+      {
+       "source": "CNN",
+       "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0hkSXVlNFYtRUtaVW1zQnFZb2FvZ0R1WGhJa0IxWkxQZGE3TVNnOGtZVjNvX3VNY200bUNfVG1EUExwb3EwSjZHR1VOeHNEaFFxVjlzbVJVQ2R6eHVJQmEyZDJxQXRYSmtmendreENrV3pTb2RDSVFmeXVJNWhZeU5hVHdEbGFmQ2xtY3Jja2xCZFFIM18yWVM4WDFVMXhOUFZjWGlFdTlTc0QwY0tPMVNTd0ZLSUkxMThqZ0pzWmZ1ekxvZ3c?oc=5",
        "lang": "en"
       }
      ]
@@ -42066,6 +42699,51 @@
        "lang": "de"
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "핀란드 경찰이 격추된 물체가 러시아 Kh-101 미사일임을 확인함",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "ddd6c174ca6dcdb1",
+      "aab8cc33711f5c59"
+     ],
+     "sig": [
+      "미사",
+      "사일",
+      "나토",
+      "영공",
+      "격추",
+      "란드",
+      "핀란",
+      "침범",
+      "드론",
+      "긴장",
+      "고조",
+      "송기"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "핀란드 “영공 침범 러 미사일 추정 물체 격추” 나토 긴장감 고조",
+       "url": "https://www.donga.com/news/Inter/article/all/20261228/135273282/2",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "핀란드, 미사일 격추 이어 러 수송기 영공 침범 의심…나토 동부 긴장 고조",
+       "url": "https://www.hani.co.kr/arti/international/international_general/1293768.html",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "성탄연휴 나토 상공에 러 드론·미사일 잇단 출몰…유럽 결집",
+       "url": "https://www.yna.co.kr/view/AKR20261227008300009",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -42159,6 +42837,44 @@
        "source": "매일경제",
        "title": "국힘, ‘조희대 탄핵반대’ 여론전…대표는 거리로, 당은 문화제",
        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wdnpheXpmVFY3YzRSdElPOTdTZXFEZV9EcnZxN2FacTl2cXE1amxReTAyYmwzN2FJeWFLc3NtS09oSk4zSWhjVUR0ck1JUlZCV3Z6aExR?oc=5",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "장동혁이 28일 도보행진을 마무리하며 국민이 바꿔야 한다고 말함",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "8d3e36c2ae7cc349"
+     ],
+     "sig": [
+      "동훈",
+      "세훈",
+      "오세",
+      "동혁",
+      "장동",
+      "한동",
+      "각개",
+      "개전",
+      "다툼",
+      "동회",
+      "로따",
+      "만민"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "장동혁 도보투쟁, 오세훈 1인 시위, 한동훈 만민공동회…각개전투 여론전 지속",
+       "url": "https://www.donga.com/news/Politics/article/all/20261227/135271283/1",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "장동혁·한동훈·오세훈 따로따로…‘조희대 탄핵 반대’ 주도권 다툼",
+       "url": "https://www.hani.co.kr/arti/politics/politics_general/1293839.html",
        "lang": "ko"
       }
      ]
@@ -42256,6 +42972,50 @@
        "title": "Cars torched in Bangladesh as ousted Hasina supporters await her return",
        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zZHl4UmxqeTR2OWxmb01BeXZodEgtN0JWWUlUWTlaXzVkYUlNNHJMY3VON1drek9zbEtOVDFZaElScUNYS05QWDU1RVpOZGF2anl2Zl9VTVBuQ3RheWRsMzRYMEVuRGM?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "line": "하시나 귀국 예고에 당국이 체포를 경고하고 폭력이 확산됨",
+     "note": "하시나 귀국 예고에 체포 경고, 폭력 확산",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "f2be03236528e283"
+     ],
+     "sig": [
+      "bangladesh",
+      "return",
+      "hasina",
+      "sheikh",
+      "arrestation",
+      "cas",
+      "ex-premi",
+      "hasina'",
+      "ministre",
+      "pay",
+      "planned",
+      "promise"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+       "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Le Figaro",
+       "title": "Bangladesh : l’ex-première ministre risque l’arrestation immédiate en cas de retour au pays",
+       "url": "https://www.lefigaro.fr/international/bangladesh-l-ex-premiere-ministre-risque-l-arrestation-immediate-en-cas-de-retour-au-pays-20261227",
+       "lang": "fr"
       }
      ]
     }
