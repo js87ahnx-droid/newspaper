@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 219,
+ "seq": 221,
  "days": {
   "2026-11-23": "ai",
   "2026-11-24": "ai",
@@ -37,7 +37,8 @@
   "2026-12-25": "ai",
   "2026-12-26": "ai",
   "2026-12-27": "ai",
-  "2026-12-28": "ai"
+  "2026-12-28": "ai",
+  "2026-12-29": "ai"
  },
  "threads": [
   {
@@ -2038,6 +2039,68 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "헌재가 재판관 회피 없이 탄핵심판을 진행하기로 하고 대학가 규탄 결의가 이어짐",
+     "note": "헌재, 회피 없이 조희대 탄핵심판 진행",
+     "n_sources": 6,
+     "front": true,
+     "ids": [
+      "2add9804b3bfd030",
+      "42ce7fa6c36730f9",
+      "4a245f6d1428f1cd",
+      "873432494c1fc884",
+      "63707974aec9adf5",
+      "2e00cec8b01f242d",
+      "432eeae15708f298",
+      "bb3fda8bd1af645b",
+      "3c242cc8e95efff0",
+      "200a6f9d361024b4",
+      "40ee91f60c9a5e0a",
+      "d7b97fb5872da87a",
+      "1c85fd1c81abfe60",
+      "3c120351dc4fb8d4",
+      "3cee2b6f487530c0",
+      "42f42b005278f84a",
+      "555756f8b3206a36",
+      "71b2a9f99472d690",
+      "98784bc5698c64a5"
+     ],
+     "sig": [
+      "판관",
+      "회피",
+      "헌재",
+      "재판",
+      "없이",
+      "핵심",
+      "심판",
+      "진행",
+      "성대",
+      "曺",
+      "피없",
+      "구성"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 헌재 \"조희대 탄핵심판, 재판관 회피없이 진행\"",
+       "url": "https://www.yna.co.kr/view/AKR20261228154000004",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "조희대 측 “김상환 헌재소장·오영준 재판관, 탄핵심판 회피해야”",
+       "url": "https://www.chosun.com/national/court_law/2026/12/28/JNREHK4EPVA6RINLWNA6SOZM5Y/",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "헌재 “曺탄핵심판 재판관 회피 없이 현재 구성대로 진행”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261228/135279461/2",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -2136,7 +2199,7 @@
   {
    "id": "t3",
    "name": "AI 커닝 시험 부정행위",
-   "topic": "society",
+   "topic": "incidents",
    "born": "2026-11-23",
    "events": [
     {
@@ -3063,6 +3126,50 @@
        "source": "한국경제",
        "title": "284만명 중 8천명 추렸다…국가고시 AI 커닝 색출",
        "url": "https://www.hankyung.com/article/2026122524527",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "경찰이 관세사 수석 합격자에 이어 남편도 입건함",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "22cb5f2feb5d5a7e"
+     ],
+     "sig": [
+      "세사",
+      "관세",
+      "편도",
+      "남편",
+      "정행",
+      "수석",
+      "격자",
+      "입건",
+      "부정",
+      "행위",
+      "합격",
+      "혐의"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "경찰, ‘AI 부정행위’ 혐의로 관세사 수석 합격자 이어 남편도 입건",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yd1haRjlvRlZqWFBXdGs1WFNKdU8xRWlmeGJoZlhYUVctaGZJRmI2TzN6X3BXZXlXd182U3VxeE9kVVp0cXVXR1VhUmZpUTlPTTBicTJR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "경찰, 화공안전사 'AI 부정행위' 수사…관세사 수석 합격자의 남편",
+       "url": "https://www.yna.co.kr/view/AKR20261228162400004",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "‘AI 부정 의혹' 관세사 수석 합격자 남편도 부정행위 입건",
+       "url": "https://www.hani.co.kr/arti/society/society_general/1294052.html",
        "lang": "ko"
       }
      ]
@@ -4183,6 +4290,52 @@
        "source": "한국경제",
        "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
        "url": "https://www.hankyung.com/article/2026122521617",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "CU·투썸플레이스·교보증권 등에서 개인정보 유출이 잇따라 드러남",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "ca4b2225251ea4fb",
+      "851f8f94260c3d97",
+      "80736af823e02e6c"
+     ],
+     "sig": [
+      "cu",
+      "점주",
+      "무자",
+      "근무",
+      "정보",
+      "이달",
+      "유출",
+      "번째",
+      "인정",
+      "개인",
+      "들어",
+      "번엔"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째",
+       "url": "https://www.yna.co.kr/view/AKR20261228055100030",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "[단독] CU서 일한 죄…점주·알바생 4만8000명 정보 또 털렸다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qbl9TZHhtMTZhSlVjQ3p6RGZUUkdaTkVtV1A1RkRuaUs4U3pMNGFXTWNXY0NnRE43cFR1S2tEUUh3ZndXcUdLeXNkVzZYZ3AtdVROLXJR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "CU, 이번엔 점주·근무자 4만8000명 정보 유출… 이달만 두 번째",
+       "url": "https://www.chosun.com/economy/market_trend/2026/12/28/G42TQMLCGBSDGMTDGQ2TGNZWGE/",
        "lang": "ko"
       }
      ]
@@ -6018,6 +6171,56 @@
        "title": "\"트럼프, 與의원들에 '칩통제법으로 中 대만공격 불가피' 경고\"",
        "url": "https://www.yna.co.kr/view/AKR20261228002900071",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "트럼프가 칩 수출통제법에 서명하지 않되 발효는 막지 않겠다고 밝힘",
+     "note": "트럼프, 칩 통제법 서명 거부하나 자동 발효 허용",
+     "n_sources": 13,
+     "front": true,
+     "ids": [
+      "6295c6ba2658e29b",
+      "cc48fd6e6f127000",
+      "24c7e61609c06c8f",
+      "132a666f67dceefe",
+      "52e8e3bcb90fc2c1",
+      "89d1becb93fc1870",
+      "94f9225f31006b61"
+     ],
+     "sig": [
+      "bill",
+      "sign",
+      "become",
+      "chip",
+      "without",
+      "law",
+      "let",
+      "export",
+      "signature",
+      "won",
+      "control",
+      "export-control"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "CNN",
+       "title": "Trump says he won’t sign chip export bill, but will allow it to take effect",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Trump says he will let export-control bill become law without his signature",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+       "lang": "en"
       }
      ]
     }
@@ -9049,6 +9252,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "미국이 이란에 직접협상을 제안하는 서한을 보냈으나 이란은 응답하지 않음",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "f29ef260e19bfaa0",
+      "035e4520ceb31e4b"
+     ],
+     "sig": [
+      "베선",
+      "서한",
+      "선트",
+      "밴스",
+      "직접",
+      "무응",
+      "주며",
+      "츠앱",
+      "란은",
+      "응답",
+      "이란",
+      "협상"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "美밴스·베선트, 이란에 직접협상 제안 서한…이란은 무응답",
+       "url": "https://www.yna.co.kr/view/AKR20261228006600071",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "미 밴스·베선트, 와츠앱 번호주며 ‘직접 대화’ 서한…“이란, 무시”",
+       "url": "https://www.hani.co.kr/arti/international/international_general/1293897.html",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "미 밴스·베선트, 왓츠앱 연락처 주며 “직접 협상” 서한…이란은 3주째 ‘무응답’",
+       "url": "https://www.khan.co.kr/article/202612280931001/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -10810,6 +11058,51 @@
        "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "우크라이나가 자국산 미사일만으로 러시아 본토 타격에 처음 성공함",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "66e8147f0c007a8e",
+      "3345b130aeeff401"
+     ],
+     "sig": [
+      "けで",
+      "でロ",
+      "ゼレ",
+      "ミサ",
+      "ルだ",
+      "国産",
+      "産ミ",
+      "だけ",
+      "イル",
+      "レン",
+      "サイ",
+      "シア"
+     ],
+     "articles": [
+      {
+       "source": "BBC",
+       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+       "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "요미우리신문",
+       "title": "ウクライナ軍、国産ミサイルだけでロシア領内への攻撃に初成功…ゼレンスキー氏「今年掲げた目標を達成」",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93WGNQRl83VE54bXA4amdPXzV3SFI4X3BzU0Z2MS1ZS1VnaVpqSzd4ZGhxVmVQRHg4MGNXNFZxQk5JaG5NODdFWk9Pdl9sTF9rRTNBem5Eei1lbi13TWJGSG5n?oc=5",
+       "lang": "ja"
+      },
+      {
+       "source": "NHK",
+       "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
+       "lang": "ja"
       }
      ]
     }
@@ -13325,6 +13618,51 @@
        "source": "연합뉴스",
        "title": "특검, 내일 노태악 2차 소환…'활동비 부당지급 의혹' 추궁",
        "url": "https://www.yna.co.kr/view/AKR20261227038400004",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "특검이 선관위 공무원 2명 구속영장을 청구하고 노태악을 재소환함",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "9751e64464f26ab0",
+      "690b9b9ba720a11b"
+     ],
+     "sig": [
+      "속영",
+      "영장",
+      "은폐",
+      "구속",
+      "부실",
+      "선관",
+      "관위",
+      "특검",
+      "안관",
+      "보안",
+      "관리",
+      "청구"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "특검, '부실 보안관리 은폐' 선관위 공무원 2명 구속영장",
+       "url": "https://www.yna.co.kr/view/AKR20261228113800004",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "선관위 특검, 직원 2명 구속영장 청구…‘보안 부실 은폐’ 혐의",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WUjJZdk9FanpCR1drMC1nZTFvRmVHdTlSMjRwU05MbVlUSFVNMXNkbUcwS1c2T2h2U0k0UXZlUGM2VHNNTm1JNGtydzFjeE1xbVp0cGtR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "[속보]선관위특검, ‘보안관리 부실 은폐·허위보고 의혹’ 선관위 2명 구속영장 청구",
+       "url": "https://www.khan.co.kr/article/202612281602001/",
        "lang": "ko"
       }
      ]
@@ -20020,6 +20358,52 @@
        "lang": "ja"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "세키 문부과학상이 정치자금 논란으로 사임함",
+     "note": "세키 문부과학상 정치자금 논란으로 사임",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "8bffa5545e8f2be8",
+      "6d26bdc8ec5e740b",
+      "249ef72d792232e5"
+     ],
+     "sig": [
+      "education",
+      "minister",
+      "fundraising",
+      "resign",
+      "takaichi",
+      "japan",
+      "quit",
+      "scandal",
+      "cabinet",
+      "second",
+      "blow",
+      "exit"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "Japan’s education minister resigns over fundraising scandal in blow to Takaichi",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVNjSjhBUG9wVVItc3NMbTAxMk5KTUNtTDAzR2prRkNZYzdidjJ5WWdjZDM2YWNHcXI4RHRkblNZak13akdtdWRxVllRd1huU2VYV3hBTjl2WUwzZUZOWTh3Nkd2RnJHU1lRSlhoQjZfckpVb1NWaS1iM1BXZ3B5dkc2T0FNNHJrUTh1S1lMTWp3WmpCWElfLURBYmlQazNFUzIyVDhsLU52WU0?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
+       "url": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -21549,8 +21933,8 @@
   },
   {
    "id": "t69",
-   "name": "철도노조 준법투쟁",
-   "topic": "society",
+   "name": "이스라엘 아이젠코트 정부 출범",
+   "topic": "international",
    "born": "2026-11-28",
    "events": [
     {
@@ -21686,6 +22070,50 @@
        "title": "코레일 노사, 잠정 합의안 도출...10일 파업 유보",
        "url": "https://www.chosun.com/national/transport-environment/2026/12/10/TEMVY4NASVCMLE2PEU4GXKEVQU/",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "새 정부 반대 시위가 3주째 폭력 사태로 이어짐",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "6c2c5fbde7924ec9"
+     ],
+     "sig": [
+      "anti-government",
+      "arab",
+      "create",
+      "netanyahu",
+      "냐후",
+      "네타",
+      "반정",
+      "타냐",
+      "흔드",
+      "citizen",
+      "protester",
+      "주째"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "이스라엘 새 정부 흔드는 네타냐후… 반정부 시위서 3주째 폭력 사태",
+       "url": "https://www.chosun.com/international/international_general/2026/12/28/GU3TQNJRG5TDMN3DMY3DKMRRMM/",
+       "lang": "ko"
+      },
+      {
+       "source": "New York Times",
+       "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+       "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Israel’s Netanyahu calls for more anti-government protests",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
+       "lang": "en"
       }
      ]
     }
@@ -23416,6 +23844,54 @@
        "source": "연합뉴스",
        "title": "탄핵 국면전환만 기다리나…김민석 리더십에 일각 \"무책임\" 비판(종합)",
        "url": "https://www.yna.co.kr/view/AKR20261226040151001",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "윤리심판원이 김민석 징계 청원을 기각하고 정청래가 반발함",
+     "note": "윤리심판원 김민석 징계 기각, 정청래 \"공정한가\" 반발",
+     "n_sources": 8,
+     "front": false,
+     "ids": [
+      "b5160a87ba783da8",
+      "3388cc92c4861164",
+      "be1dcb340fb10bdd",
+      "54dc54cda7441d6a",
+      "cae8778890fedd4c"
+     ],
+     "sig": [
+      "청원",
+      "징계",
+      "신천",
+      "기각",
+      "판원",
+      "천지",
+      "민석",
+      "김민",
+      "리심",
+      "윤리",
+      "의혹",
+      "심판"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 與윤리심판원, '신천지 의혹' 김민석 징계 청원 기각",
+       "url": "https://www.yna.co.kr/view/AKR20261228169200001",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "與윤리심판원, ‘신천지 의혹 제기’ 김민석 징계 심의…계파 갈등 분수령",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oZFAtV1RYM0dlZEE3bExlN1ZqbENZNFpyNVhpUlhZYVJxeUtvc09aRzRsTGFlaWtUYU9LX3N2N1RQUWRwakFxdlVlS3RoY0p0MzRJSlJn?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "민주당, ‘김민석 징계’ 심사…친청계 “당원권 정지 20년이 마땅”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/28/HE3TCNBXG4YGGZJRGFSDKNTBME/",
        "lang": "ko"
       }
      ]
@@ -27420,6 +27896,51 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "이 대통령이 논란 속 한준호에게 임명장을 수여함",
+     "note": "이 대통령, 논란 속 한준호 포함 9명에 임명장",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "3d35bbc2229967cb",
+      "ce0cc4c54d242e53"
+     ],
+     "sig": [
+      "한준",
+      "준호",
+      "명장",
+      "임명",
+      "강금",
+      "금실",
+      "수여",
+      "장차",
+      "관급",
+      "차관",
+      "명에",
+      "거운"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "李대통령, 한준호·강금실 등에 임명장 수여…임명 14일만(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261228067451001",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "李대통령, 한준호·강금실 등 장차관급 9명에 임명장 수여",
+       "url": "https://www.donga.com/news/Politics/article/all/20261228/135275381/1",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "이 대통령, 한준호·강금실 등 신임 장차관급 인사에 임명장",
+       "url": "https://www.hani.co.kr/arti/politics/politics_general/1293927.html",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -27891,6 +28412,51 @@
        "source": "연합뉴스",
        "title": "\"앤트로픽이 막으면 중국이 멈추겠나\" 암호학자들 공개서한",
        "url": "https://www.yna.co.kr/view/AKR20261212027700009",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "구글도 AI 암호 해독 연구를 제한하고 금융권은 새 암호 체계 전환에 나섬",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "70347ba4a57e1b3a",
+      "1660f540b6c0fea8"
+     ],
+     "sig": [
+      "컴퓨",
+      "퓨터",
+      "암호",
+      "자컴",
+      "양자",
+      "뱅킹",
+      "융권",
+      "꾼다",
+      "해독",
+      "바꾼",
+      "터넷",
+      "인터"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "금융권 “양자컴퓨터로도 해독 못하게”… 인터넷뱅킹 등 ‘새 암호’ 체계로 바꾼다",
+       "url": "https://www.donga.com/news/Economy/article/all/20261228/135279067/2",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "양자컴퓨터 ‘사후 해독’ 우려에…인터넷 뱅킹·카드 결제 암호 바꾼다",
+       "url": "https://www.hani.co.kr/arti/economy/finance/1293964.html",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "금융권 암호체계 대전환…인터넷뱅킹·카드결제부터",
+       "url": "https://www.yna.co.kr/view/AKR20261228107600002",
        "lang": "ko"
       }
      ]
@@ -29228,6 +29794,50 @@
        "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "이스라엘 공습으로 숨진 헤즈볼라 군사 수장을 지지자들이 추모함",
+     "note": "이스라엘 공습에 헤즈볼라 군사 수장 사망",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "c61b80a0ce021271"
+     ],
+     "sig": [
+      "hezbollah",
+      "frappant",
+      "hay",
+      "libanaise",
+      "madi",
+      "mourn",
+      "supporter",
+      "crise",
+      "invite",
+      "isra",
+      "ur",
+      "beirut"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "Hezbollah supporters mourn military chief killed in Israeli strike",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTVRWRlZZdlk4djhvazJMYWF1WjlUTU42ZHJ1Z21DcURETGhsWHVjYVpNOERoNnBTSkdLc1hkTEhfcDZPZVJoSmJOQVFtQV9PNzgtUFpEeDdzNHE4a3dmYWx5bTZJZmVkLU9VMnlrLV94RXBnaHhRMFZzdFdnUXNKZ1U3UmMwYm9PRWpZSDdNMzZuNFE1ODNLWUlzOHVWUnhzRElFelNiY1hjQ2hFLWlPa0o0QnZ6aEVTVURDRXFXQVctemZHN3lsUC1lUzMtTXl0Z0Rvby1XUjNZaVdxTU52c2M3cGd0QUE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Le Monde",
+       "title": "En frappant le Hezbollah, Israël s’invite au cœur de la crise libanaise",
+       "url": "https://www.lemonde.fr/international/article/2026/12/28/en-frappant-le-hezbollah-israel-s-invite-au-c-ur-de-la-crise-libanaise_6826041_3210.html",
+       "lang": "fr"
       }
      ]
     }
@@ -32793,7 +33403,7 @@
   {
    "id": "t146",
    "name": "트럼프 금리 인하 압박과 연준 인상",
-   "topic": "international",
+   "topic": "economy",
    "born": "2026-12-10",
    "events": [
     {
@@ -33021,6 +33631,50 @@
        "title": "トランプ氏、ウォーシュFRBに「失望」 議長と再び対立か?",
        "url": "https://www.asahi.com/articles/ASVDL0GH1VDLUHBI00FM.html",
        "lang": "ja"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "트럼프가 연준을 중국·러시아보다 위험한 적이라며 인하를 압박함",
+     "note": "트럼프, 연준을 중국·러시아보다 위험한 적이라며 금리 인하 압박",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "42f974476b0a817a"
+     ],
+     "sig": [
+      "enemy",
+      "reserve",
+      "federal",
+      "dangerou",
+      "ennemi",
+      "feind",
+      "gef",
+      "hrlichsten",
+      "pire",
+      "qualifie",
+      "ten",
+      "us-notenbank"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+       "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "CNBC",
+       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+       "lang": "en"
+      },
+      {
+       "source": "Le Figaro",
+       "title": "Trump qualifie la Fed d'«ennemi» pire que la Russie ou la Chine",
+       "url": "https://www.lefigaro.fr/international/trump-qualifie-la-fed-d-ennemi-pire-que-la-russie-ou-la-chine-20261228",
+       "lang": "fr"
       }
      ]
     }
@@ -38555,6 +39209,51 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "6개 기관 노조가 31일 지방 이전 반대 공동집회를 예고함",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "7f37c3d878ffaaa4",
+      "b4ecd173b71609fe"
+     ],
+     "sig": [
+      "경남",
+      "재검",
+      "기관",
+      "검토",
+      "이전",
+      "공기",
+      "공공",
+      "계획",
+      "촉구",
+      "시군",
+      "체장",
+      "남도"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "경남도·18개 시군 단체장, 공공기관 2차 이전계획 전면 재검토 촉구",
+       "url": "https://www.donga.com/news/Society/article/all/20261228/135274091/1",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "경남도·시군, 공공기관 2차 이전 재검토 촉구 공동 결의···책임론도 부상",
+       "url": "https://www.khan.co.kr/article/202612281336001/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "경남혁신도시 있는 진주, 2차 공공기관 이전 계획 반발 확산",
+       "url": "https://www.yna.co.kr/view/AKR20261228128800052",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -40976,6 +41675,84 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "미국이 쿠바 군사시설을 공습하자 쿠바가 단교와 외교관 추방으로 맞섬",
+     "note": "미국이 쿠바를 타격하자 쿠바는 단교로 맞섰다",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "8f2c5b4b0e30b156",
+      "4f8c1acbd9491308",
+      "22ea93683d016070",
+      "ca4f8cc29c2adbe0",
+      "fc68beaa812dfec4",
+      "1ad7cf5d566bd304",
+      "5f65cf2ebfa05c68",
+      "10fadf9bafc016bd",
+      "356b79fa191b3275",
+      "380e161b3d9f6f62",
+      "c3b532e428431691",
+      "da5f247996de5820",
+      "bd6015879df80b2d",
+      "78fbc6b134cd2d4e",
+      "62036c7ee4ea5407",
+      "7973c2edcb5e39ed",
+      "013b6a8dd3976270",
+      "085c8ba853bb85fb",
+      "09bf2f0d0e441d65",
+      "1246693beb1abce2",
+      "1527b7bcc8da803a",
+      "274ae5b544ddfa28",
+      "2a21eb5e590c3395",
+      "9199d019aa72cc88",
+      "a233ba9dabfbb43d",
+      "d3d57c75f5d3bbcd",
+      "d41ad542df96c635",
+      "ebab78acfd070b4c",
+      "ee39ac6c698a533c",
+      "f37dcbeae0c10892",
+      "f9f782933ea5c9a6",
+      "faeb75d1e9efd491",
+      "fcbbf39635335b59",
+      "ffd41c21fe2dd1b5",
+      "fff855931fa1a4b1"
+     ],
+     "sig": [
+      "launched",
+      "precision",
+      "drone",
+      "missile",
+      "against",
+      "programme",
+      "live",
+      "site",
+      "carrie",
+      "targeting",
+      "update",
+      "announce"
+     ],
+     "articles": [
+      {
+       "source": "Financial Times",
+       "title": "US attack targets Cuba’s drone and missile programme, Trump says",
+       "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Trump says US launched strike against Cuba",
+       "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "US carries out strike against Cuba targeting drone and missile programme: Trump",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -41809,6 +42586,44 @@
        "title": "Malaysia's king says resigned ministers must stay in government",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFl0anNKM09ONUVReUJNZEtnR1BDQXYxNGRxSUE0QndZNmNzb29SclA1MW9waW00eG95cTA2al9BZVJVVDJGM3pqODIxdWdSNEJFUWpIYWRELVZ0dzl0cDVGdkVIWWh1Qm1RTWVwNlUtdGFZUU5nZjRRcm8wVmZlcnNPZ2stdUVHOHdYMVZXZEZKLVE5RUIxNldIUW0?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "국왕이 국민전선 장차관에게 내각 복귀를 요구함",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "5ef7df08e6ff6a77"
+     ],
+     "sig": [
+      "副部",
+      "来西",
+      "西亚",
+      "马来",
+      "高元",
+      "元首",
+      "部长",
+      "最高",
+      "副",
+      "马",
+      "亚",
+      "来"
+     ],
+     "articles": [
+      {
+       "source": "차이신",
+       "title": "马来西亚政坛再现转折 最高元首要求国阵正副部长重返内阁",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sV3RlNW1aMU16aFhycHZMUXJYZGpFSlJvOF9ZNGh0SHY0OTVOcHFrUXVoeDA5SW5SamJIcUtkbEN3YjJqaV9qR19RU0FRbnBqak9YWnFqb01DOFoxWGRVVEdPMGlPWGFFc1E?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "신화통신",
+       "title": "马来西亚最高元首同意所有部长和副部长恢复职务",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41QlVOZ3JBWUFITHhEVi1TNTNFd2J2c0ZHUFFKSEVkQVJsQTdaUVBiREUxZFl1d29JQkhMSUtxMDZsLTdyOVJEcHg4ZkZjdmZxMmJoS1M5Z3RneDl3OEd5a1BXQnh0OU04aGM5MGpkVjJyRmdXeXk4UENha3RvdVE?oc=5",
+       "lang": "zh"
       }
      ]
     }
@@ -42744,6 +43559,51 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "푸틴이 러시아 미사일의 핀란드 영공 침범을 인정함",
+     "note": "푸틴이 핀란드 영공 침범 미사일을 인정하고 사과",
+     "n_sources": 9,
+     "front": false,
+     "ids": [
+      "6e4ffdf801e487e6",
+      "e78c7576920c8cbc"
+     ],
+     "sig": [
+      "missile",
+      "putin",
+      "russian",
+      "finland",
+      "finnish",
+      "admit",
+      "entered",
+      "airspace",
+      "president",
+      "strayed",
+      "cruise",
+      "confirm"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+       "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -42875,6 +43735,50 @@
        "source": "한겨레",
        "title": "장동혁·한동훈·오세훈 따로따로…‘조희대 탄핵 반대’ 주도권 다툼",
        "url": "https://www.hani.co.kr/arti/politics/politics_general/1293839.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "장동혁이 194km 도보투쟁을 마무리함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "3602cbf035dad5b1"
+     ],
+     "sig": [
+      "동혁",
+      "장동",
+      "도보",
+      "마친",
+      "보투",
+      "투쟁",
+      "한동",
+      "동훈",
+      "그은",
+      "다란",
+      "물의",
+      "창당"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "장동혁, 194㎞ 눈물의 도보투쟁…한동훈, 외신 앞 “국힘 복귀”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VUnhVNkFfR3FTUjdrOERmWlF2eGdMcXFuWTlib0RPdWpuR3VVcTlkR1VJVS1GTmg0Z08yZWItejVydzJYSndtTGU2b29FZ2dPN2h0eG1B?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "4박 5일 도보투쟁 마친 장동혁 “커다란 들불 만들 때”",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/28/67BYMQ3HFFBQDNAOHEWZCWGNUI/",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "신당 창당 선 그은 한동훈…도보행진 마친 장동혁",
+       "url": "https://www.hani.co.kr/arti/politics/politics_general/1294050.html",
        "lang": "ko"
       }
      ]
@@ -43016,6 +43920,158 @@
        "title": "Bangladesh : l’ex-première ministre risque l’arrestation immédiate en cas de retour au pays",
        "url": "https://www.lefigaro.fr/international/bangladesh-l-ex-premiere-ministre-risque-l-arrestation-immediate-en-cas-de-retour-au-pays-20261227",
        "lang": "fr"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "line": "하시나가 국경에서 입국을 저지당해 재시도를 예고함",
+     "note": "하시나, 국경에서 입국 저지당해 재시도 예고",
+     "n_sources": 12,
+     "front": true,
+     "ids": [
+      "e4f03a3fed3881ec",
+      "1ac94edd6ce0e785"
+     ],
+     "sig": [
+      "hasina",
+      "bangladesh",
+      "sheikh",
+      "return",
+      "attempt",
+      "ousted",
+      "pm",
+      "leader",
+      "former",
+      "india",
+      "exile",
+      "arrive"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "Ousted leader Sheikh Hasina attempts to return to Bangladesh, where she faces a death sentence",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWkwZDVfQXlYNWJEQ09sSmhsSDBRSDlNaE42WjBZaGprdjRJempxdTVrSl9mOUtpaHZPSS05WHJyeURQeTVXTGwzcnh0OUN0TXo1S0N1VGFET2dfQ1RRLXA4ZHh6dVlRX29sSWRfZk9XM2dBbm5zQ0tXZmZtU2piWXdLOU1YTjhHZ1BaLVROdw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "LIVE: Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "Bangladesh’s Former Leader Attempts to Return From Exile",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEZNek1BLV9ETWVzaDdGV1BianYyeWRaUnQ1eHR1WlJCMmF0M0NhSXZpZUg1bW5wNWN0QlpSUzYzVWRJNF9sNndlLUlzd2lDTnhsaXpoMGNDclZOTlF1clROdk8tX05RY08yVUdwVGtIRUVXNUV1ZlFqNm9aNE9iV2FYTXFiUThGVnVGdEFqdW1NOTNzelFmcE05NDFxQQ?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t220",
+   "name": "세르비아 대선 사이치치 당선",
+   "topic": "international",
+   "born": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "line": "학생운동 후보 사이치치가 세르비아 대선에서 승리를 선언함",
+     "note": "세르비아 대선 사이치치 당선, 투표율은 30%대",
+     "n_sources": 9,
+     "front": false,
+     "ids": [
+      "6c444d31c78ae7b2",
+      "bb4ff7a5eeb7f20e",
+      "f9500e3ce59926d3"
+     ],
+     "sig": [
+      "radomir",
+      "saicic",
+      "serbia",
+      "presidential",
+      "pr",
+      "student",
+      "sai",
+      "win",
+      "candidat",
+      "movement",
+      "serbie",
+      "serbien"
+     ],
+     "articles": [
+      {
+       "source": "SCMP",
+       "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+       "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Serbia’s student-backed Saicic projected to win presidential election",
+       "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVVxMnpYczNGTThZbkttSGo2a21LSEVJUTZwMFVzaW16QVRTTjlHUWdCQ0lXX3F3ODhHRVhScWlNRENCdFFrc19mVFlsMkx2Qk5NSDFZOHUtM1d2S3FOWEM1X3UzM1FLYzIwYVpVOUR1S1F3MHlhaldjcDA5NmRkcklSdlpQeW1fTW9UTjNnMHhrVHdRMThxZWpBVjZ5a1IwN0tVVmVjNGtGQm5fZHB6TThmMkUzWEY5M2MtT2dn?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t221",
+   "name": "일본 사형 집행 사가미하라 사건",
+   "topic": "international",
+   "born": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "line": "일본이 장애인 시설 살상범을 포함한 2명의 사형을 집행함",
+     "note": "일본, 장애인 19명 살해범 등 2명 사형 집행",
+     "n_sources": 10,
+     "front": false,
+     "ids": [
+      "3b8ca951925afa52",
+      "88d608155e3f35f5"
+     ],
+     "sig": [
+      "execute",
+      "japan",
+      "care",
+      "inmate",
+      "row",
+      "home",
+      "killer",
+      "death",
+      "murder",
+      "man",
+      "including",
+      "살해"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "日, 지적 장애인 19명 무참히 살해 전 시설 직원 사형 집행",
+       "url": "https://www.yna.co.kr/view/AKR20261228081300073",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "장애인 19명 살해범, 일본서 사형 집행…범행 10년 만",
+       "url": "https://www.hani.co.kr/arti/international/international_general/1293999.html",
+       "lang": "ko"
+      },
+      {
+       "source": "AP",
+       "title": "Japan executes 2 death row inmates including 2016 care home killer",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+       "lang": "en"
       }
      ]
     }
