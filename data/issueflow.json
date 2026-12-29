@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 221,
+ "seq": 225,
  "days": {
   "2026-11-23": "ai",
   "2026-11-24": "ai",
@@ -38,7 +38,8 @@
   "2026-12-26": "ai",
   "2026-12-27": "ai",
   "2026-12-28": "ai",
-  "2026-12-29": "ai"
+  "2026-12-29": "ai",
+  "2026-12-30": "ai"
  },
  "threads": [
   {
@@ -2101,6 +2102,61 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "헌재가 소추사유 6개 보완을 요구했고 2차 준비기일은 1월 12일로 잡힘",
+     "note": "헌재, 양측에 보완 요구…2차 준비기일 1월 12일",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "56f26ad47d943de7",
+      "796c0a28704e1f55",
+      "b68190ae03e13115",
+      "2bcdb2c95da350ef",
+      "fb446575948a9b40",
+      "5044f86f88e3161e",
+      "241dc03511ea8fb0",
+      "68d815b4bd59638a",
+      "6d5e2d82eeb64455",
+      "99989e07ca486e4a",
+      "ce420fa8c2040ac8",
+      "073a6cadc82922b3"
+     ],
+     "sig": [
+      "기일",
+      "비기",
+      "헌재",
+      "심판",
+      "핵심",
+      "론준",
+      "변론",
+      "준비",
+      "曺",
+      "사유",
+      "속보",
+      "보완"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "헌재, 曺탄핵 소추사유 6개 보완·계엄 당일 회의 목적 요구(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261229125251004",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "조희대 대법원장 탄핵심판 오늘 첫 준비기일…법관 증인 채택 등 쟁점",
+       "url": "https://www.khan.co.kr/article/202612290759001/",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "헌재, 조희대 탄핵 사유 6개 보완·계엄 당일 회의 목적 요구 [종합]",
+       "url": "https://www.hankyung.com/article/2026122989867",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -3170,6 +3226,50 @@
        "source": "한겨레",
        "title": "‘AI 부정 의혹' 관세사 수석 합격자 남편도 부정행위 입건",
        "url": "https://www.hani.co.kr/arti/society/society_general/1294052.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "경찰이 AI 커닝 세무사 수석의 여자친구를 공범 의심으로 압수수색함",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "6a893652165b5e9b"
+     ],
+     "sig": [
+      "세무",
+      "공범",
+      "수색",
+      "수석",
+      "수수",
+      "압수",
+      "무사",
+      "자친",
+      "친구",
+      "경찰",
+      "여자",
+      "정행"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "경찰, ‘AI 커닝’ 세무사 수석 여자친구 압수수색…공범 의심",
+       "url": "https://www.donga.com/news/Society/article/all/20261229/135282488/1",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "경찰, ‘관세사 수석’ 남편 수사... AI 부정행위 의혹",
+       "url": "https://www.chosun.com/national/national_general/2026/12/29/GO33MYPCKZB2JHXCSNMFBNK6VM/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "경찰, '세무사 수석' 여자친구 압수수색…부정행위 도운 혐의",
+       "url": "https://www.yna.co.kr/view/AKR20261229076800004",
        "lang": "ko"
       }
      ]
@@ -4336,6 +4436,52 @@
        "source": "조선일보",
        "title": "CU, 이번엔 점주·근무자 4만8000명 정보 유출… 이달만 두 번째",
        "url": "https://www.chosun.com/economy/market_trend/2026/12/28/G42TQMLCGBSDGMTDGQ2TGNZWGE/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "법무부 출입국 홈페이지와 카카오클라우드 등 개인정보 유출이 잇따라 드러남",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "2b562b4be356908a",
+      "20dbf32481dd4186",
+      "f4bd730f1c5ca72b"
+     ],
+     "sig": [
+      "입국",
+      "무부",
+      "법무",
+      "천건",
+      "출입",
+      "외국",
+      "개인",
+      "유출",
+      "인정",
+      "국인",
+      "정보",
+      "홈페"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
+       "url": "https://www.yna.co.kr/view/AKR20261229170300004",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "[속보]법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ESl92dHJ1WUxsY2MxYUlFcGF6RHpiWW82b2E0SGhITnVfMXJBM3VwQU52aGpYalkxcWZ1c09KSTlFQ3ZEbG10dFh3NzFyZXZEdlZwbg?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "법무부 출입국 누리집 해킹당해…외국인 개인정보 39만8천건 유출",
+       "url": "https://www.hani.co.kr/arti/society/society_general/1294229.html",
        "lang": "ko"
       }
      ]
@@ -6221,6 +6367,44 @@
        "title": "Trump says he will let export-control bill become law without his signature",
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "싱가포르가 엔비디아 서버 밀수와 관련해 메가스피드를 처음 기소함",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "34cb1c167fcd1ccd"
+     ],
+     "sig": [
+      "ア半",
+      "ィア",
+      "エヌ",
+      "ガス",
+      "ガポ",
+      "シン",
+      "スピ",
+      "ドを",
+      "ヌビ",
+      "ビデ",
+      "ピー",
+      "メガ"
+     ],
+     "articles": [
+      {
+       "source": "한국경제",
+       "title": "엔비디아 서버 2300억원어치 넘겼나…싱가포르, 메가스피드 첫 기소",
+       "url": "https://www.hankyung.com/article/202612297574i",
+       "lang": "ko"
+      },
+      {
+       "source": "아사히신문",
+       "title": "エヌビディア半導体迂回輸出疑惑、メガスピードを起訴 シンガポール",
+       "url": "https://www.asahi.com/articles/ASVDY04DQVDYUHBI00FM.html",
+       "lang": "ja"
       }
      ]
     }
@@ -9297,6 +9481,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "혁명수비대가 호르무즈에서 유조선 3척이 기뢰에 부딪혀 폭발했다고 주장함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "6ccedf8f1dc5abdc"
+     ],
+     "sig": [
+      "兹",
+      "兹海",
+      "命卫",
+      "在霍",
+      "尔木",
+      "峡",
+      "峡触",
+      "朗革",
+      "木兹",
+      "油轮",
+      "海峡",
+      "艘油"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "이란 혁명수비대 \"호르무즈서 유조선 3척 기뢰 부딪혀 폭발\"",
+       "url": "https://www.yna.co.kr/view/AKR20261230006000099",
+       "lang": "ko"
+      },
+      {
+       "source": "신화통신",
+       "title": "伊朗革命卫队称3艘油轮在霍尔木兹海峡触雷",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tTXV3WEdsZm5IdzYwWk9QdDZBd1hQaFlMSXFCdW92ZnRqeEVJSmlfRjJLLWZzWkhua0VxMEY5ZklFV0FoOTk1aVlOdGR6cUhPeFBsdjBWQjVnUkxsV2xOVXdfOTcyeXBMYnFhZjFkYlAwY1NUYzBtSUFHbGpheFU?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "인민일보",
+       "title": "伊朗革命卫队称3艘油轮在霍尔木兹海峡触雷",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVWHI2a01idk1uSXY0T1JqaFdSMm9EVjRTYWRaYU5wdnFXMmpHQTE0N0hLQV9vUkZCZEMwdFVBWThXN0FkV2ZLNzRxcW5sQ1dxa3pjQVQxTXFnOVFYeGQzUFd0bUtZVlJ4U3lCRQ?oc=5",
+       "lang": "zh"
+      }
+     ]
     }
    ]
   },
@@ -11103,6 +11331,50 @@
        "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
        "url": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
        "lang": "ja"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "트럼프가 포로 1400명 교환과 31일 새해 휴전 시작을 밝힘",
+     "note": "러·우크라 포로 1400명 교환, 31일 새해 휴전 시작",
+     "n_sources": 9,
+     "front": true,
+     "ids": [
+      "7c62173c1252bef9"
+     ],
+     "sig": [
+      "swap",
+      "prisoner",
+      "ukraine",
+      "ceasefire",
+      "russia",
+      "kyiv",
+      "pow",
+      "포로",
+      "휴전",
+      "major",
+      "교환",
+      "우크"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "트럼프 “러시아·우크라이나 새해 휴전… 포로 1400명 연내 교환”",
+       "url": "https://www.chosun.com/international/international_general/2026/12/30/GRTGIMTGMQ3GGODFGJTGKYZSGY/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "트럼프 \"러·우크라, 포로 1천400명 추가 교환…새해맞이 휴전\"",
+       "url": "https://www.yna.co.kr/view/AKR20261230001200071",
+       "lang": "ko"
+      },
+      {
+       "source": "AP",
+       "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+       "lang": "en"
       }
      ]
     }
@@ -16046,6 +16318,52 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "청해·아크·동명·한빛부대 파견연장 동의안이 본회의를 통과함",
+     "note": "일몰법 3건·파병안 통과, 나머지 5건은 필리버스터로 난항",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "69e47c4399c41f96",
+      "6ac76b357a0bd1a2",
+      "03e44f1af1d83dd6"
+     ],
+     "sig": [
+      "일몰",
+      "몰법",
+      "년고",
+      "용법",
+      "고용",
+      "파병",
+      "본회",
+      "필버",
+      "청년",
+      "통과",
+      "연장",
+      "회의"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "청년고용법 등 일몰법안 3건 본회의 통과…파병연장 동의안도",
+       "url": "https://www.donga.com/news/Politics/article/all/20261229/135286637/1",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "국힘, 청년고용법 비롯 일몰법 3건 필버 철회…\"나머지는 진행\"",
+       "url": "https://www.yna.co.kr/view/AKR20261229119900001",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "파병안 4건·민생법 3건 본회의 통과…일몰법 5건 막판 협상",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyUnBQVkhKRC16anZGakYzekppOGNaQi1wb1Z1UGQxRkNkcnZnZm9EVjFRMHV5UkNwcm4xSW9pdGVKOExtTGlSQWJzOGtqOUYyUVJmeUNR?oc=5",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -20216,6 +20534,50 @@
        "lang": "fr"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "스페인 국왕이 페이호를 총리 후보로 지명해 복스와 협상 중임",
+     "note": "스페인 국왕, 페이호 지명…복스와 협상 속 인준 앞둬",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "84c9c55a9e4ad0da"
+     ],
+     "sig": [
+      "feijoo",
+      "nominate",
+      "king",
+      "alberto",
+      "charg",
+      "ez",
+      "feij",
+      "prime",
+      "spanish",
+      "espagne",
+      "nu",
+      "droite"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "스페인 보수 국민당 집권 눈앞…국왕, 페이호 총리 후보 지명",
+       "url": "https://www.yna.co.kr/view/AKR20261229183600081",
+       "lang": "ko"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Spanish King Nominates Feijóo as Prime Minister Candidate",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/spanish-king-felipe-nominates-feijoo-as-prime-minister-candidate",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Spanish king nominates conservative Feijoo for premiership bid",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVQ4UUxySVlKdTZaY29kWVBhWTRsUHdRcGY3WFVqa19mZi0wendSTUp5Tmowb0ZyMW5ja2p6XzJXMEp0MHJLZloyM19YWGFVMFhXX3JBeFpsQklEY3Z2UGdfc1AxWDFiVWplVko4MFJ4UTVpSDczTExqaTRhZzF5TDhWaDNOWGtSN2NxT1ZtOVZ3MkdHQy1NeV9TQ0dSU3BIY3plU19sTGlRQUk?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -23892,6 +24254,52 @@
        "source": "조선일보",
        "title": "민주당, ‘김민석 징계’ 심사…친청계 “당원권 정지 20년이 마땅”",
        "url": "https://www.chosun.com/economy/economy_general/2026/12/28/HE3TCNBXG4YGGZJRGFSDKNTBME/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "김민석의 가점 발언에 책임론이 일고 정청래는 징계 기각을 비판함",
+     "note": "탄핵 앞장 의원 가점 언급에 당내 책임론",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "2d089132a1a35913",
+      "726bb7c84cbd4891",
+      "f6f4e03edec6d7ca"
+     ],
+     "sig": [
+      "가점",
+      "총선",
+      "앞장",
+      "민석",
+      "의원",
+      "김민",
+      "공천",
+      "장선",
+      "선때",
+      "원들",
+      "하며",
+      "曺"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "김민석, '曺탄핵추진 앞장' 의원 거명하며 \"내후년 총선때 가점\"",
+       "url": "https://www.yna.co.kr/view/AKR20261229024500001",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "김민석, “曺 탄핵 주도 의원들 총선 때 가점주겠다”",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/29/PWIEK4HCTVATTODIWNBPACRQSY/",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "김민석, 조희대 탄핵 앞장선 의원에 “총선 가점” 시사",
+       "url": "https://www.hani.co.kr/arti/politics/assembly/1294106.html",
        "lang": "ko"
       }
      ]
@@ -33677,6 +34085,42 @@
        "lang": "fr"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "트럼프가 중국·러시아가 아닌 연준이 가장 크고 위험한 적이라고 말함",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "d7620711b78a0e78"
+     ],
+     "sig": [
+      "연준",
+      "준이",
+      "험한",
+      "아닌",
+      "가장",
+      "위험",
+      "크고",
+      "압박",
+      "인하",
+      "금리"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\"",
+       "url": "https://www.yna.co.kr/view/AKR20261229023800009",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박",
+       "url": "https://www.khan.co.kr/article/202612291356001/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -36909,8 +37353,8 @@
   },
   {
    "id": "t170",
-   "name": "홍익표 통일장관 후보 청문회",
-   "topic": "politics",
+   "name": "한양도성 세계유산 등재 철회 검토",
+   "topic": "society",
    "born": "2026-12-15",
    "events": [
     {
@@ -37000,6 +37444,50 @@
        "source": "조선일보",
        "title": "홍익표 통일부 장관 취임… “北에 ‘작은 것부터’ 협력 제안”",
        "url": "https://www.chosun.com/economy/economy_general/2026/12/21/GBTDQZBXGM2WKNRRGQ2TAM3EGY/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "서울시가 주민 반대가 커 규제 개선이 없으면 등재 철회를 검토함",
+     "note": "서울시, 규제 개선 없으면 한양도성 등재 철회 검토",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "519aced7073a64ca"
+     ],
+     "sig": [
+      "도성",
+      "계유",
+      "한양",
+      "등재",
+      "유산",
+      "세계",
+      "울시",
+      "양도",
+      "철회",
+      "주민",
+      "산청",
+      "없으"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "주민 97% 반대…서울시 “한양도성 세계유산 등재 철회 검토”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yRXctTWFma0lyZGhONkVnSUxkUjNZd3dkbEx4V1lST21hLTRpYVBhVGx2UEJ4YnVsWExSVTNVMllSYi1fZlNzdFVvMHYtVjcxMjVrMFJR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "서울시 \"한양도성 세계유산 등재, 주민 97% 반대…자치구도 우려\"",
+       "url": "https://www.yna.co.kr/view/AKR20261228140300004",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "서울시 \"한양도성 세계유산 등재, 주민 97% 반대…자치구도 우려\"",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRcnp3NVVTTVFUTjlsMmRQZmdPOFl0R1VOZGplTWRrQUhLVThPOWFocGh3b3FpR2pvUGVDLU54WUotYWE4Tkg4X2daZEtQR2dpaEE?oc=5",
        "lang": "ko"
       }
      ]
@@ -37100,164 +37588,6 @@
        "source": "Al Jazeera",
        "title": "Thousands displaced by earthquake in northwest China face extreme cold",
        "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t172",
-   "name": "영국 러시아 에너지 사이버공격 제재",
-   "topic": "international",
-   "born": "2026-12-15",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "line": "영국이 에너지 부문 사이버공격 배후로 러시아 FSB를 지목하고 제재함",
-     "note": "영국이 FSB 센터16의 에너지 사이버공격을 지목하고 제재",
-     "n_sources": 10,
-     "front": null,
-     "ids": [
-      "762b18b5e0418441",
-      "3a5a81257e0a54ff"
-     ],
-     "sig": [
-      "cyberattack",
-      "energy",
-      "sector",
-      "russia",
-      "uk",
-      "accuse",
-      "behind",
-      "russian",
-      "certain",
-      "burnham",
-      "almost",
-      "leader"
-     ],
-     "articles": [
-      {
-       "source": "SCMP",
-       "title": "British leader accuses Russia of cyberattack on energy sector",
-       "url": "https://www.scmp.com/news/world/europe/article/3377990/british-leader-accuses-russia-cyberattack-energy-sector",
-       "lang": "en"
-      },
-      {
-       "source": "Bloomberg",
-       "title": "UK Accuses Russia’s FSB of Cyberattack on Energy Sector",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-14/uk-accuses-russia-s-fsb-of-cyberattack-on-energy-sector",
-       "lang": "en"
-      },
-      {
-       "source": "Financial Times",
-       "title": "Russian spies attacked UK energy sector this summer, says Burnham",
-       "url": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t173",
-   "name": "유승민 딸 교수채용 의혹",
-   "topic": "politics",
-   "born": "2026-12-15",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "line": "감사원이 청탁금지법 위반을 지적하자 유승민이 정치 보복이라고 반박함",
-     "note": "감사원 \"유승민 청탁금지법 위반\", 유승민 \"정치 보복\"",
-     "n_sources": 7,
-     "front": null,
-     "ids": [
-      "23d8be9366c602e4"
-     ],
-     "sig": [
-      "승민",
-      "유승",
-      "청탁",
-      "교수",
-      "감사",
-      "채용",
-      "사원",
-      "임용",
-      "보복",
-      "획된",
-      "정치",
-      "기획"
-     ],
-     "articles": [
-      {
-       "source": "중앙일보",
-       "title": "유승민 “딸 교수채용 청탁 자체 없었다…기획된 정치 보복”",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BOGZHckg3RG0wRkhmZzZJUEFfZHJCeUtXUXJ1RkpqdWRZcHFIN0pkQ09mUUoyQUlyTmQzaDB1MEhhM1FHbzR2XzJhWUxRUHB6RVA5TWZR?oc=5",
-       "lang": "ko"
-      },
-      {
-       "source": "동아일보",
-       "title": "감사원 “유승민, 서울대 동기 통해 딸 교수채용 청탁”",
-       "url": "https://www.donga.com/news/Society/article/all/20261214/135192466/2",
-       "lang": "ko"
-      },
-      {
-       "source": "한겨레",
-       "title": "감사원 “유승민, 딸 교수 채용과정서 부정청탁”",
-       "url": "https://www.hani.co.kr/arti/politics/politics_general/1291844.html",
-       "lang": "ko"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t174",
-   "name": "미 유엔대사 후임 인선",
-   "topic": "international",
-   "born": "2026-12-15",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "line": "트럼프가 딸 이방카를 유엔대사로 거론했으나 이방카가 고려하지 않는다고 답함",
-     "note": "이방카, 트럼프의 유엔대사 거론에 '고려 안 해'",
-     "n_sources": 6,
-     "front": null,
-     "ids": [
-      "8c436ed079656535",
-      "68d0344acf5c06f0"
-     ],
-     "sig": [
-      "ivanka",
-      "ambassador",
-      "un",
-      "considering",
-      "daughter",
-      "father",
-      "firmly",
-      "floating",
-      "herself",
-      "machen",
-      "nominee",
-      "orbit"
-     ],
-     "articles": [
-      {
-       "source": "SCMP",
-       "title": "Trump muses about daughter Ivanka as UN ambassador. She says no",
-       "url": "https://www.scmp.com/news/world/united-states-canada/article/3377954/trump-muses-about-daughter-ivanka-un-ambassador-she-says-no",
-       "lang": "en"
-      },
-      {
-       "source": "Bloomberg",
-       "title": "Trump Floats Ivanka Trump as Possible UN Ambassador Nominee",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-floats-ivanka-trump-as-possible-un-ambassador-nominee",
-       "lang": "en"
-      },
-      {
-       "source": "Fox News",
-       "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
-       "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
        "lang": "en"
       }
      ]
@@ -39254,6 +39584,54 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "대통령이 반발에도 공공기관 이전 강행 의지를 밝혔고 한은은 사전에 반대를 전했다고 반박함",
+     "note": "이 대통령, 한은 등 반발에도 공공기관 이전 강행 의지",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "0ee0a5c4cc0ac687",
+      "bad204a51f2ae403",
+      "5e68d1e15d5d6bde",
+      "dc44aa39588483c1",
+      "dae6c8bc02f8db20"
+     ],
+     "sig": [
+      "기주",
+      "이기",
+      "흔들",
+      "조직",
+      "주의",
+      "과도",
+      "도한",
+      "려선",
+      "들려",
+      "억지",
+      "의에",
+      "주장"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "李 “조직 이기주의에 흔들려선 안돼” 공공기관 이전 강행 의지",
+       "url": "https://www.donga.com/news/Politics/article/all/20261229/135282138/2",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 李대통령 \"과도한 조직 이기주의나 억지주장에 흔들려선 안 돼\"",
+       "url": "https://www.yna.co.kr/view/AKR20261229058500001",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "李대통령 \"과도한 조직 이기주의나 억지주장에 흔들려선 안 돼\"",
+       "url": "https://www.hankyung.com/article/2026122978217",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -39791,7 +40169,7 @@
   {
    "id": "t189",
    "name": "홈플러스 사태 MBK 김병주 수사",
-   "topic": "society",
+   "topic": "politics",
    "born": "2026-12-18",
    "events": [
     {
@@ -39922,6 +40300,50 @@
        "source": "연합뉴스",
        "title": "\"MBK 김병주 기소권고 의견 존중\"…검찰총장 대행, 서울공소청 지휘(종합)",
        "url": "https://www.yna.co.kr/view/AKR20261222133751004",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "MBK 부회장 등 7명은 기소되고 김병주 회장은 불기소됨",
+     "note": "김광일 등 7명 기소, 김병주 회장은 무혐의",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "193e96ccb7b3f4f4"
+     ],
+     "sig": [
+      "김병",
+      "병주",
+      "mbk",
+      "기소",
+      "홈플",
+      "러스",
+      "플러",
+      "불기",
+      "권고",
+      "사태",
+      "고에",
+      "수사"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "[속보] ‘홈플러스 사태’ MBK 부회장 등 기소…김병주는 불기소",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80dG13TFJhangyZkd2cV9FZWV3WEZJdTY0R3pTSUdrWE85NUVtMWZrRzJLZmZIMUhqQXoydzlSbm8taUZGSF9HdUFhTU52VFFEMDFuMEJR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "‘홈플러스 사태’ 1년 8개월 수사 마무리... MBK 김병주 회장만 빼고 경영진 7명 기소",
+       "url": "https://www.chosun.com/national/court_law/2026/12/29/YJROP7PKANGLPCXCND7IHKH3DU/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "기소 권고에도 '홈플러스 재판' 피한 MBK 김병주…불기소 이유는",
+       "url": "https://www.yna.co.kr/view/AKR20261229150800004",
        "lang": "ko"
       }
      ]
@@ -40356,7 +40778,7 @@
   {
    "id": "t193",
    "name": "자위대 사적 훈련 사망 사건",
-   "topic": "society",
+   "topic": "international",
    "born": "2026-12-18",
    "events": [
     {
@@ -40509,6 +40931,38 @@
        "source": "요미우리신문",
        "title": "「私的訓練」主催した陸自ＯＢのミリタリーグッズ会社、過去に自衛隊と取引…契約の経緯調査へ",
        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MemxEMkZFRm5oXzZRelhtV1l6STRsb3VhYktYMGFQc0hGamszYjVUSklNSXY3cDhrSlJOVFY4T1RKODBBZXFUTzM5OWRiZlE5VDZaODZQZGtVQ2RMRUZ4b0ZrcmpCMHBFSUVMLXFVY3M1dw?oc=5",
+       "lang": "ja"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "전직 대원이 숨진 대원 이송 중 의사 자격 관계자와 상담했다고 진술함",
+     "note": "전직 대원, 숨진 대원 이송 중 의사 자격 관계자와 상담",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "22a0f361f6f56fb0"
+     ],
+     "sig": [
+      "つ自",
+      "に相",
+      "元隊",
+      "医師",
+      "員死",
+      "師資",
+      "持つ",
+      "格持",
+      "相談",
+      "自隊",
+      "衛隊",
+      "資格"
+     ],
+     "articles": [
+      {
+       "source": "NHK",
+       "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
        "lang": "ja"
       }
      ]
@@ -41753,6 +42207,73 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "미국의 쿠바 공습에 안보리 긴급회의가 열리고 쿠바 대통령은 항복하지 않겠다고 밝힘",
+     "note": "영국, 미국의 쿠바 공습 지지 거부…명분 논란 확산",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "e5991f204f52fc56",
+      "2ef8731a6aa7f844",
+      "c3668c3860647ecc",
+      "cdc6093366dd8236",
+      "671c0ed822a86d95",
+      "7568fc891a7098d5",
+      "28774c7a17dc60d5",
+      "5d8bffb3d765effe",
+      "c1eb2cc1b8d071f1",
+      "14c331329f748f4a",
+      "632aef5ff2527b69",
+      "2a640517eeccf1b5",
+      "2f5a149befcf348d",
+      "507bee31435be839",
+      "5a63917aec50fe35",
+      "a2d79165a0c0e3c3",
+      "ac7cb48bce6f9e60",
+      "d490c69917e2b1f8",
+      "db560c81d269559a",
+      "dd9bbbc346a23ea4",
+      "e5df34622b51fd64",
+      "ed65660d7bc143eb",
+      "ef76d70c6df7d982",
+      "f31f5e2dea270179"
+     ],
+     "sig": [
+      "support",
+      "cannot",
+      "uk",
+      "britain",
+      "burnham",
+      "can't",
+      "intensify",
+      "miliband",
+      "citing",
+      "condemning",
+      "evidence",
+      "lack"
+     ],
+     "articles": [
+      {
+       "source": "Bloomberg",
+       "title": "UK Cannot Support Trump’s Strikes Against Cuba, Burnham Says",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/uk-cannot-support-trump-s-strikes-against-cuba-miliband-says",
+       "lang": "en"
+      },
+      {
+       "source": "Politico",
+       "title": "Miliband says UK can’t support Trump’s strikes on Cuba",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmRoQWh5Tk1JZ1hLNGNHbkxUaWxFanE5WnYxVHF5S2hDdUFCZ2NTQkptaUkycGs2VzBDdFJGbkU3UEZNaFNqRDFWbTRXdEN6d25QNTBGeHc5UmMzeno1VmNEN2dWM09EQ2YzdEVmeTF6dzJBZFZKcFA4dFVZV1lzVm1SRlluLWxydWpRSWtzQ2duT3ktaEE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -42624,6 +43145,50 @@
        "title": "马来西亚最高元首同意所有部长和副部长恢复职务",
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41QlVOZ3JBWUFITHhEVi1TNTNFd2J2c0ZHUFFKSEVkQVJsQTdaUVBiREUxZFl1d29JQkhMSUtxMDZsLTdyOVJEcHg4ZkZjdmZxMmJoS1M5Z3RneDl3OEd5a1BXQnh0OU04aGM5MGpkVjJyRmdXeXk4UENha3RvdVE?oc=5",
        "lang": "zh"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "안와르가 자히드의 부총리직 복귀를 거부하고 낮은 직책을 제안함",
+     "note": "안와르, 자히드 부총리 복귀 거부하고 낮은 직 제안",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "79e31d23b34c3acc"
+     ],
+     "sig": [
+      "zahid",
+      "role",
+      "anwar",
+      "offer",
+      "deputy",
+      "pm",
+      "malaysia",
+      "ahmad",
+      "malaysia'",
+      "drop",
+      "him",
+      "clout"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Malaysia’s Anwar Offers Zahid Lesser Role as Sarawak Gains Clout",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/malaysia-s-anwar-offers-zahid-lesser-role-as-sarawak-gains-clout",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Malaysia’s PM offers ousted deputy Zahid a demoted role after failed revolt",
+       "url": "https://www.scmp.com/week-asia/politics/article/3379630/malaysias-pm-offers-ousted-deputy-zahid-demoted-role-after-failed-revolt",
+       "lang": "en"
       }
      ]
     }
@@ -43604,6 +44169,52 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "푸틴이 핀란드 영공 침범을 기술적 결함 탓으로 인정했고 핀란드는 대드론 레이더를 사기로 함",
+     "note": "",
+     "n_sources": 9,
+     "front": false,
+     "ids": [
+      "2c960666277625e5",
+      "d6f8ebc3daca491a",
+      "419e7896b6fc6a33"
+     ],
+     "sig": [
+      "技",
+      "のミ",
+      "ミサ",
+      "技術",
+      "術的",
+      "영공",
+      "침범",
+      "チン",
+      "プー",
+      "ーチ",
+      "術",
+      "イル"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "푸틴, 핀란드 영공 침범한 러 미사일 인정…“기술적 결함 탓”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LeFpQX2pPd3VLbUtub1UxeFE3S1E2NmlXRU11aGxlY3lGSW9HaFFtTmYwTTM2d20ycVRkZkFOS2ZadDV5d2lWZmgwc1Q2V2hocHM1ZkNR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "푸틴, 러시아 순항미사일 핀란드 영공 침범 이례적 인정…“기술적 오작동”",
+       "url": "https://www.hani.co.kr/arti/international/europe/1294085.html",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
+       "url": "https://www.yna.co.kr/view/AKR20261230001100098",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -43779,6 +44390,51 @@
        "source": "한겨레",
        "title": "신당 창당 선 그은 한동훈…도보행진 마친 장동혁",
        "url": "https://www.hani.co.kr/arti/politics/politics_general/1294050.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "주호영이 장동혁에게 사퇴를 요구했으나 장동혁은 임기를 채우겠다며 일축함",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "2caf2f65d73fa728",
+      "cbc5989004c65cc8"
+     ],
+     "sig": [
+      "주호",
+      "호영",
+      "동혁",
+      "장동",
+      "어달",
+      "열어",
+      "대위",
+      "비대",
+      "표직",
+      "달라",
+      "사퇴",
+      "려놓"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "주호영, 장동혁에 대표직 사퇴 요구...“비대위 길 열어달라”",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/29/HKJ6CGGAOVGZBKHZGUVMYBX2QI/",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "주호영 “장동혁, 대표직 내려놓고 비대위 길로 가야···전대 재출마 부추기는 자 멀리해야”",
+       "url": "https://www.khan.co.kr/article/202612290838001/",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "주호영 “대표직 내려놓으라” 장동혁 “2년 임기 채울 것” 충돌",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54czZPM1c4ZG8yWmZjNmRfX1RGUUg4Q05hNHQ1ZVJNQmxnZWdWRXlLbXR3VzBsRXQ0bHFPeTJNZFo2X2N6Sm0tSElNYjlPSVBQVFVlMmFR?oc=5",
        "lang": "ko"
       }
      ]
@@ -43967,6 +44623,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "line": "하시나 귀국이 무산된 뒤 소요로 17명이 숨졌고 인도와 갈등이 커짐",
+     "note": "하시나 귀국 무산 뒤 소요로 17명 숨지고 인도와 갈등",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "89ca8a1d684444de",
+      "8123e07314e73489"
+     ],
+     "sig": [
+      "hasina",
+      "bangladesh",
+      "return",
+      "india",
+      "unrest",
+      "voluntarily",
+      "failed",
+      "death",
+      "want",
+      "rise",
+      "bangladesh'",
+      "ex-cricketer"
+     ],
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+       "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Bangladesh Calls India’s Role in Hasina Return Bid a Concern",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/bangladesh-tarique-rahman-india-sheikh-hasina-return-bid-a-concern",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -44072,6 +44773,217 @@
        "title": "Japan executes 2 death row inmates including 2016 care home killer",
        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
        "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t222",
+   "name": "앤스로픽 클로드 정보수집 논란",
+   "topic": "semis_ai",
+   "born": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "line": "앤스로픽이 클로드 PC앱의 이용자 정보 수집 테스트를 인정하고 삭제함",
+     "note": "앤스로픽, 클로드 PC앱 수집 테스트 인정·삭제",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "eec23669302abce6",
+      "9942d7825913a684"
+     ],
+     "sig": [
+      "anthropic",
+      "claude",
+      "test",
+      "backlash",
+      "collect",
+      "collection",
+      "desktop",
+      "disable",
+      "hidden",
+      "module",
+      "spyware",
+      "utilisateur"
+     ],
+     "articles": [
+      {
+       "source": "Financial Times",
+       "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+       "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
+       "lang": "en"
+      },
+      {
+       "source": "CNBC",
+       "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+       "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+       "lang": "en"
+      },
+      {
+       "source": "차이신",
+       "title": "Claude被指“偷窥”用户电脑数据 Anthropic称其为“测试”",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FMEZGdUMwdmNyb29PcHJmdEJWaGJqS0tOYXhVUE9ickdWTlVtNF9PVW41NVZuNEJEVk5BU3YwUnZaTlRfWjdHQ1pmVmhGbkYxcmM1WjdNaXVDTjZiZ2hDaFc1NXRjRzA?oc=5",
+       "lang": "zh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t223",
+   "name": "CXMT 중국 군사기업 명단 제외",
+   "topic": "semis_ai",
+   "born": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "line": "미 국방부가 창신메모리를 중국 군사기업 명단에서 제외함",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "2436266a6135a9d6",
+      "a73515d36d2bf59b"
+     ],
+     "sig": [
+      "단서",
+      "명단",
+      "제외",
+      "사기",
+      "군사",
+      "모리",
+      "메모",
+      "신메",
+      "창신",
+      "cxmt",
+      "방부",
+      "국방"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "美국방부, CXMT 中군사기업 명단서 제외…메모리주 약세",
+       "url": "https://www.yna.co.kr/view/AKR20261229010200009",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "CXMT 中군사기업 명단서 제외, 쿠바 공습…반도체주 약세[월가 업&다운]",
+       "url": "https://www.hankyung.com/article/202612297135i",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "美, 법원 판결 따라 中 창신메모리 군사기업 명단서 제외…K반도체 긴장",
+       "url": "https://www.chosun.com/economy/tech_it/2026/12/29/BOL4AEKCTZHURBNGVR2CLYGMUU/",
+       "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t224",
+   "name": "구글 제미나이 코드 유출",
+   "topic": "semis_ai",
+   "born": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "line": "구글 AI 모델 두 종의 코드가 해킹으로 유출돼 FBI가 수사함",
+     "note": "구글 AI 모델 두 종의 코드 해킹 유출, FBI 수사",
+     "n_sources": 9,
+     "front": true,
+     "ids": [
+      "05278eb8bc1cba35"
+     ],
+     "sig": [
+      "google",
+      "code",
+      "model",
+      "gemini",
+      "stole",
+      "attacker",
+      "breach",
+      "two",
+      "hacker",
+      "data",
+      "angreifer",
+      "art"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Google says attacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+       "lang": "en"
+      },
+      {
+       "source": "CNBC",
+       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+       "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t225",
+   "name": "조석래 사망의혹 수사",
+   "topic": "incidents",
+   "born": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "line": "경찰이 담당의 혐의를 살인으로 바꿨으나 영장심의위는 압수영장 청구가 부적정하다고 판단함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "2fe68e05716970bc",
+      "7969a6d5e270a6ce"
+     ],
+     "sig": [
+      "석래",
+      "조석",
+      "살인",
+      "과실",
+      "당의",
+      "실치",
+      "정결",
+      "치사",
+      "담당",
+      "문의",
+      "변경",
+      "감정"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "경찰, 檢자문의 감정결과 '조석래의혹' 담당의 과실치사→살인 변경",
+       "url": "https://www.yna.co.kr/view/AKR20261229019300004",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "경찰, ‘조석래’ 담당의 살인 혐의로 변경은 檢자문의 감정결과",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUzJNcmdUMG1MWFo2WjFvaUtFZ2xwM1RRSzFpXzlBX090NDhKc1JRYTZhVVJiWTY3c04zbW1VdzVndENBTHZOUTcwcXpuTTRzc3lNLWpR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "조석래 사망 '과실치사→살인'…검찰 자문의사 감정결과로 변경",
+       "url": "https://www.hankyung.com/article/2026122995271",
+       "lang": "ko"
       }
      ]
     }
