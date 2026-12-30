@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 225,
+ "seq": 236,
  "days": {
   "2026-11-23": "ai",
   "2026-11-24": "ai",
@@ -39,7 +39,8 @@
   "2026-12-27": "ai",
   "2026-12-28": "ai",
   "2026-12-29": "ai",
-  "2026-12-30": "ai"
+  "2026-12-30": "ai",
+  "2026-12-31": "ai"
  },
  "threads": [
   {
@@ -2154,6 +2155,58 @@
        "source": "한국경제",
        "title": "헌재, 조희대 탄핵 사유 6개 보완·계엄 당일 회의 목적 요구 [종합]",
        "url": "https://www.hankyung.com/article/2026122989867",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "김민석이 헌재 심리 공감을 확신했고 대학 규탄 결의가 100곳을 넘음",
+     "note": "제주대 학생들, 임기 하루 남긴 회장 탄핵",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "dd08b6db48477427",
+      "5eb0708e83548d2d",
+      "9274aecd499a45b7",
+      "465b42b5044636c8",
+      "016d1fa7a84e5d78",
+      "1afefda4c69c8049",
+      "1d7bbcc79bb797fb",
+      "3a4e1098127804a1",
+      "e690f5a3cfab267d"
+     ],
+     "sig": [
+      "주대",
+      "생회",
+      "총학",
+      "제주",
+      "회장",
+      "학생",
+      "규탄",
+      "뺐다",
+      "표현",
+      "핵됐",
+      "역풍",
+      "당했"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "대법원장 탄핵 ‘규탄’ 빼더니... 제주대 총학생회장 결국 탄핵됐다",
+       "url": "https://www.chosun.com/national/regional/2026/12/30/ODPY7ETIB5HJREOGUR6VZSFIYE/",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+       "url": "https://www.hankyung.com/article/2026123096577",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "‘규탄’ 뺐다가 결국 역풍…제주대 총학생회장 되레 탄핵당했다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUVlGTEhCUmZhYjgwOXVyRExRMnBLYzlpdFZEM0VUb2xKNk9VUU5uWXpldV9OR3lRS2lzNjZ3S2NRdUVKUDcwLWNrSGRlM05CVWtqalpR?oc=5",
        "lang": "ko"
       }
      ]
@@ -4483,6 +4536,51 @@
        "title": "법무부 출입국 누리집 해킹당해…외국인 개인정보 39만8천건 유출",
        "url": "https://www.hani.co.kr/arti/society/society_general/1294229.html",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "프랑스에서 하원과 총선 정보 사이트가 해킹 피해를 입고 총리가 경고함",
+     "note": "프랑스 하원·총선 사이트 변조로 접속 마비",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "e618af5c43ac7ef1",
+      "53ce042ea0bc39d3"
+     ],
+     "sig": [
+      "assembl",
+      "gislative",
+      "nationale",
+      "하원",
+      "lection",
+      "프랑",
+      "랑스",
+      "site",
+      "이트",
+      "사이",
+      "et",
+      "cyberangriffen"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "해킹 잇따르는 프랑스…하원·총선정보 사이트도 피해",
+       "url": "https://www.yna.co.kr/view/AKR20261230167700081",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "프랑스 하원 사이트 뚫렸다…검은 화면 남기고 마비",
+       "url": "https://www.hankyung.com/article/2026123021227",
+       "lang": "ko"
+      },
+      {
+       "source": "Le Figaro",
+       "title": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
+       "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230",
+       "lang": "fr"
       }
      ]
     }
@@ -11377,6 +11475,56 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "트럼프와 푸틴이 통화해 새해 휴전과 포로 교환을 밝히고 1월 협상 재개를 언급함",
+     "note": "러시아, 1월 아부다비서 우크라 협상 재개 언급",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "040b3222e8089c8b",
+      "49199ed13d184e1c",
+      "acc1227be2b78d7e",
+      "44076b33e082ca66",
+      "7721f18e6c75ed82",
+      "793f003aeb8922d6",
+      "c21827784cf8933c"
+     ],
+     "sig": [
+      "peace",
+      "round",
+      "talk",
+      "kremlin",
+      "january",
+      "russia-ukraine",
+      "working",
+      "possible",
+      "tout",
+      "kyiv",
+      "call",
+      "russia"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Russia Touts New Round of Peace Talks With Kyiv After Trump Call",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-touts-new-round-of-peace-talks-with-kyiv-after-trump-call",
+       "lang": "en"
+      },
+      {
+       "source": "Nikkei Asia",
+       "title": "US working on new round of Russia-Ukraine peace talks in January: Kremlin",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMzh5MWpkMTc5dlVDWGFqM1oxMjRDZmpyR056VVZxbExoWnkzaDRmYkE5ZUVGdnhGV3BRVXpDOHJrdTJHbFNzRjluTTdDSXVsUWZoSlNKdFRWUGNkeW1tc0ZfM2tOamZfQlA4b1NOQ0tPU2dHVVlGV2d0M09fUzhjbjdBN1VwRHVlVVhkUUNrX2VYWV8xS2dZQ201SzhHU0Rvd0ltcVBUV0V4QXhJVkt3UmpXekxUQ1hL?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -16364,6 +16512,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "이란이 파병연장 가결을 비판했고 외교부는 불개입을 재확인함",
+     "note": "이란, 청해부대 확대에 '책임질 것'…외교부 '불개입'",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "7e10daf01d79a6e7"
+     ],
+     "sig": [
+      "결에",
+      "근시",
+      "안적",
+      "장안",
+      "파병",
+      "이란",
+      "시안",
+      "가결",
+      "책임",
+      "연장",
+      "병연",
+      "임지"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "이란, 파병연장안 가결에 \"한국, 근시안적 결정 책임져야\"",
+       "url": "https://www.yna.co.kr/view/AKR20261230011700009",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "이란 “韓 파병지역 확대는 美전쟁 기여…책임지게 될것”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261230/135288368/1",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "이란, 한국 파병연장안 가결에 “근시안적 결정 책임지게 될 것”",
+       "url": "https://www.hani.co.kr/arti/international/arabafrica/1294265.html",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -20116,6 +20308,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "최민희가 징계 무효 소송과 효력정지 가처분을 신청함",
+     "note": "최민희, 징계무효 소송·효력정지 가처분 신청",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "1219ec47a7353587"
+     ],
+     "sig": [
+      "당원",
+      "가처",
+      "민희",
+      "정지",
+      "최민",
+      "효력",
+      "처분",
+      "신청",
+      "원권",
+      "징계",
+      "계효",
+      "력정"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "최민희, ‘당원권 정지 2년’ 징계 효력 정지 가처분 신청",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/30/EF3PIUVY7JG7ZJB4DU6Y4NKQLI/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 與최민희, '당원권 정지 2년' 징계효력 정지 가처분 신청",
+       "url": "https://www.yna.co.kr/view/AKR20261230139700001",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "[속보] 최민희, ‘당원자격정지 2년’ 징계효력정지 가처분 신청",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ieTZ0NWx3RkZnYUJONmRpOWhOeWowemhRZC15dHlKQ3VZODZMNGpyckh6MTdZdVhNNFQ4aDNvQUhTLUtOakZxLWxRWEFBbFN3THBESU1n?oc=5",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -22290,6 +22526,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "네타냐후가 관저 퇴거를 미뤄 새 총리가 호텔에 머묾",
+     "note": "네타냐후가 관저 퇴거를 미뤄 새 총리가 호텔에 머문다",
+     "n_sources": 8,
+     "front": false,
+     "ids": [
+      "37830ddb7512ff15"
+     ],
+     "sig": [
+      "냐후",
+      "네타",
+      "타냐",
+      "총리",
+      "호텔",
+      "리는",
+      "netanyahu",
+      "관저",
+      "생활",
+      "residence",
+      "vacate",
+      "실각"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "네타냐후, 총리 관저 퇴거 거부…신임 총리는 호텔 생활",
+       "url": "https://www.yna.co.kr/view/AKR20261230119400009",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "네타냐후, 실각 후에도 총리 관저 퇴거 거부… 신임 총리는 호텔 생활",
+       "url": "https://www.chosun.com/international/international_general/2026/12/30/GFSTQZLDGFSWEYRTGM4GMMBRMY/",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "네타냐후, 또 관저서 버틴다…현직 이스라엘 총리는 호텔 신세",
+       "url": "https://www.hani.co.kr/arti/international/international_general/1294375.html",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -24300,6 +24580,51 @@
        "source": "한겨레",
        "title": "김민석, 조희대 탄핵 앞장선 의원에 “총선 가점” 시사",
        "url": "https://www.hani.co.kr/arti/politics/assembly/1294106.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "김민석 징계 기각에 친청계가 반발하고 가점 발언에 줄 세우기 비판이 나옴",
+     "note": "친청계, 김민석 징계 기각 공개 반발…지도부 부담",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "854b1a39b3df0731",
+      "6a39dead962219ec"
+     ],
+     "sig": [
+      "청계",
+      "친청",
+      "고위",
+      "최고",
+      "기각",
+      "與",
+      "반발",
+      "징계",
+      "민석",
+      "마지",
+      "지막",
+      "김민"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "與, 올해 마지막 최고위까지 계파갈등…김민석 징계 기각에 친청계 반발",
+       "url": "https://www.donga.com/news/Politics/article/all/20261230/135291424/1",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "올해 마지막까지 충돌한 與 최고위…친청계 “尹 탄핵 외칠 때가 더 행복”",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/30/GE2DIMTGGRRTSZTFG5SDAMDGGQ/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "'김민석 징계기각' 후 첫 최고위…친청계 \"납득 불가\" 공개 반발",
+       "url": "https://www.yna.co.kr/view/AKR20261230092700001",
        "lang": "ko"
       }
      ]
@@ -28346,6 +28671,50 @@
        "source": "한겨레",
        "title": "이 대통령, 한준호·강금실 등 신임 장차관급 인사에 임명장",
        "url": "https://www.hani.co.kr/arti/politics/politics_general/1293927.html",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "한준호가 학력 표기 논란에 연세대 미래캠퍼스 총학생회에 사과문을 냄",
+     "note": "한준호, 학력 표기 논란에 미래캠 총학에 사과문 전달",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "be4ceab41a1df783"
+     ],
+     "sig": [
+      "래캠",
+      "한준",
+      "연세",
+      "학력",
+      "준호",
+      "미래",
+      "세대",
+      "사과",
+      "부풀",
+      "캠에",
+      "풀리",
+      "과문"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "'학력 부풀리기 논란' 한준호, 연세대 미래캠퍼스 총학에 사과문(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261230115551530",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "‘학력 부풀리기 논란’ 한준호, 결국 연세대 미래캠에 사과문",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WY2J0dDVUdEpLMEVvdkxBelllWUZjc005M01tRTV3d0N5WlVoU1FGeDhZVTUzcFVaczBfUS1Tcld3dUlFUEw1VXBWS2NFVl9BSVZvVjlB?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "‘연세대 서울’ 부풀린 한준호, 모교 연세대 미래캠에 사과…졸업증명서도 첨부",
+       "url": "https://www.donga.com/news/Politics/article/all/20261230/135291705/2",
        "lang": "ko"
       }
      ]
@@ -37691,60 +38060,6 @@
    ]
   },
   {
-   "id": "t176",
-   "name": "미국-인도·베트남 무역합의",
-   "topic": "economy",
-   "born": "2026-12-16",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "line": "미국이 G20에서 인도·베트남과 무역합의를 맺어 관세 압박이 누그러짐",
-     "note": "미국, G20서 인도·베트남과 잠정 무역합의 서명",
-     "n_sources": 8,
-     "front": null,
-     "ids": [
-      "3d21a68085ab1358",
-      "4e924fb2f32ca1db",
-      "eda29259ec2130ba"
-     ],
-     "sig": [
-      "vietnam",
-      "trade",
-      "deal",
-      "tariff",
-      "india",
-      "sign",
-      "boeing",
-      "good",
-      "reached",
-      "easing",
-      "include",
-      "tower"
-     ],
-     "articles": [
-      {
-       "source": "New York Times",
-       "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "Bloomberg",
-       "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods",
-       "lang": "en"
-      },
-      {
-       "source": "Washington Post",
-       "title": "Trump signs trade deal with Vietnam",
-       "url": "https://www.washingtonpost.com/politics/2026/12/14/trump-signs-trade-deal-with-vietnam/",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "t177",
    "name": "박상용 검사 면직",
    "topic": "politics",
@@ -38184,60 +38499,6 @@
        "title": "印度东北部一煤矿爆炸 至少5人死亡",
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93V1RnMzk4cVkxVVpFblVhX0pudm9FZDJuM2FYMkJQWTBuenNQTDlCR3F6YUxGeGk3aDlvYkhCLTk4eEJKTU4taFk0SkQ1OGFSeWU2RTBtSlVOaTRqNWEwYm9RU2xBdEZFMVRTeFdFT1BvYUpwT1RwRkRiZGdvTUE?oc=5",
        "lang": "zh"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t179",
-   "name": "김정은 핵기지 방문",
-   "topic": "politics",
-   "born": "2026-12-16",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "line": "김정은이 핵기지를 찾았고 연말 전원회의에서 핵태세 강화를 예고함",
-     "note": "김정은 핵기지 방문 공개, 연말 전원회의서 핵 강화 예고",
-     "n_sources": 4,
-     "front": null,
-     "ids": [
-      "55d701e577365be4",
-      "e6185a5e9521a3df",
-      "6e5c937307be25f7"
-     ],
-     "sig": [
-      "정은",
-      "기지",
-      "김정",
-      "맞춰",
-      "핵기",
-      "핵무",
-      "무기",
-      "방문",
-      "개의",
-      "막일",
-      "변천",
-      "시찰"
-     ],
-     "articles": [
-      {
-       "source": "동아일보",
-       "title": "G20 열린 날 美보란듯 핵기지 찾아간 김정은",
-       "url": "https://www.donga.com/news/Politics/article/all/20261216/135207494/2",
-       "lang": "ko"
-      },
-      {
-       "source": "연합뉴스",
-       "title": "김정은, G20 맞춰 핵기지 방문…\"핵활동 가속·목표 재설정\"(종합)",
-       "url": "https://www.yna.co.kr/view/AKR20261215014851504",
-       "lang": "ko"
-      },
-      {
-       "source": "경향신문",
-       "title": "북·미 대화 개의치 않는 김정은?…G20 맞춰 핵무기 기지 방문",
-       "url": "https://www.khan.co.kr/article/202612151616011/",
-       "lang": "ko"
       }
      ]
     }
@@ -42274,6 +42535,68 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "공습 뒤 쿠바는 굴복 않겠다 했고 미국은 물밑 대화를 주장함",
+     "note": "김정은, 쿠바 공습 규탄과 트럼프 호감 동시 표명",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "6f91e90e1f4465cc",
+      "b3d1dc653ec2d0a0",
+      "521dd3892126a7b1",
+      "398882b3dad4e364",
+      "72864438955d01d1",
+      "9410ed40bc18f7b4",
+      "a0648bf299340bb7",
+      "fd29abdc34209328",
+      "a185b468a6c589fe",
+      "a84987b6db438fbd",
+      "062fc851942a5069",
+      "3c33896619cef6ca",
+      "46fc1390d4492d31",
+      "4a4f4bdcb8919fe3",
+      "6b2a0a19adc41dfc",
+      "86060299315db491",
+      "95ec34d600c65185",
+      "9a6880c893be7abc",
+      "d29477ff1b4cb27a"
+     ],
+     "sig": [
+      "kim",
+      "feeling",
+      "good",
+      "north",
+      "jong",
+      "korea",
+      "toward",
+      "un",
+      "avow",
+      "korea'",
+      "slam",
+      "media"
+     ],
+     "articles": [
+      {
+       "source": "Financial Times",
+       "title": "North Korea’s Kim Jong Un avows ‘good feelings’ for Donald Trump",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMF9VRkN4VnIxczdqQzNubXk3aDBBdGVMOGR2dy1nbEZSb0FZQ0JBSUZoN3pMdUlWOFZrWVpIdE9Ndy1lZEtJVllpUnQtV2cweEJNMkFMcmw4eWRRQTh6aHd2eVhONXh0M2U0RlBpbUExblhoX1JWYmNEamUwZDRnTnNBSnE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "North Korea's Kim says he has 'good feelings' towards Trump, state media reports",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNndUMmhseFhjSnBlSWxmcWU5WjVUOVRqR0tVc2xUMXJ6X0hCVU8xZGsxZU1UempKVXM3RGlRSjVnVldlR2N0M0pBd0YzWTVkODB2VDJwOWphcUVaS28wX2VhbndaYTNsUjN4d2lfbm9xMy1qcnRGVTlBSWhKSnV3UFVUWldRNm1EeDdTbGVtVXA1dkp6NW13U1lIYnRHQklDTWZ3ODlJOUdiMDJ0bzlhbWtXN1dfRnp3SDhvcXc3Ri1uSnVJUktLTk5Qb3hMLU0yTEJ3cGtpVlNmM2s0UXc?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -44215,6 +44538,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "푸틴이 오작동을 인정했으나 실수였는지 의문이 남음",
+     "note": "러 순항미사일 핀란드서 격추, 푸틴 오작동 인정",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "be2fc6cf16444277"
+     ],
+     "sig": [
+      "핀란",
+      "란드",
+      "미사",
+      "사일",
+      "푸틴",
+      "finland",
+      "nuclear-capable",
+      "shoot",
+      "wwii",
+      "격추",
+      "닷새",
+      "말은"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "핀란드로 날아든 러 미사일, 진짜 실수였을까…푸틴, 이례적 ‘사과’했지만",
+       "url": "https://www.chosun.com/international/international_general/2026/12/30/W4HEFA6GONFH7BUCOVQEWSUI3I/",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "러시아 미사일 격추한 핀란드…닷새뒤 푸틴이 직접 전화해 한 말은?",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHh1R3J0R1pvempPNjVmd2pZdlRNbEJpaVA2NWFqRkRZVXRMUzJnSHRNM1piMUJ0YlVvTnVTekNLdWtHUVVVYVpVcG5UaW84a01kei1uX0RyR1p4WDlHMEtVRWJITWxnZVhRLTd0bno4OUR4LURpZzJ5OFl5Q3MtR2tET3lXbnJm?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "Fox News",
+       "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+       "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -44668,6 +45035,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "하시나 귀국이 무산된 뒤 방글라데시가 전국 보안작전을 시작함",
+     "note": "하시나 귀국 무산 뒤 방글라데시가 전국 보안작전 개시",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "49e756424035c798"
+     ],
+     "sig": [
+      "bangladesh",
+      "sheikh",
+      "launche",
+      "security",
+      "hasina",
+      "failed",
+      "crackdown",
+      "return",
+      "avort",
+      "dacca",
+      "dirigeante",
+      "hasina'"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Bangladesh Launches Security Operation After 17 Die in Hasina-Linked Unrest",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-30/bangladesh-launches-security-operation-after-17-die-in-hasina-linked-unrest",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+       "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -44828,6 +45239,44 @@
        "lang": "zh"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "이용자 반발에 앤트로픽이 숨겨진 추적 코드를 거둠",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "6f754f4d6e701995"
+     ],
+     "sig": [
+      "backlash",
+      "anthropic",
+      "desktop",
+      "pitch",
+      "tracking",
+      "user",
+      "claude",
+      "pull",
+      "hidden",
+      "privacy",
+      "safety",
+      "code"
+     ],
+     "articles": [
+      {
+       "source": "Bloomberg",
+       "title": "Anthropic Pulls Hidden Tracking Code After User Backlash",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+       "lang": "en"
+      },
+      {
+       "source": "CNBC",
+       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+       "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -44933,6 +45382,52 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "line": "구글이 제미나이 모델 2종의 코드가 해킹으로 빠져나갔다고 공개함",
+     "note": "구글, 제미나이 4 모델 2종 코드 유출 공개",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "5d710cc36d0c3851",
+      "3c58310e87355556",
+      "08ff92c7cb86c067"
+     ],
+     "sig": [
+      "gemini",
+      "google",
+      "code",
+      "hacker",
+      "stole",
+      "两款",
+      "代码",
+      "型代",
+      "模型",
+      "码被",
+      "谷歌",
+      "码"
+     ],
+     "articles": [
+      {
+       "source": "SCMP",
+       "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "Google says cutting-edge AI code stolen in Christmas hack",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Google says hackers stole code from Gemini AI models",
+       "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -44984,6 +45479,591 @@
        "title": "조석래 사망 '과실치사→살인'…검찰 자문의사 감정결과로 변경",
        "url": "https://www.hankyung.com/article/2026122995271",
        "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t226",
+   "name": "네이버-두나무 기업결합 불허",
+   "topic": "industry",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "공정위가 네이버와 두나무의 기업결합을 허용하지 않기로 함",
+     "note": "",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "ee2ce513f650d70b",
+      "c5c997de64c73a78",
+      "2e5a4d324e9b9385"
+     ],
+     "sig": [
+      "두나",
+      "나무",
+      "네이",
+      "이버",
+      "불허",
+      "결합",
+      "공정",
+      "정위",
+      "업결",
+      "무산",
+      "합병",
+      "버와"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "공정위, 네이버-두나무 기업결합 불허",
+       "url": "https://www.donga.com/news/Economy/article/all/20261231/135294794/2",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "공정위, 네이버·두나무 기업결합 불허…“경쟁 제한 우려 중대”",
+       "url": "https://www.hani.co.kr/arti/economy/economy_general/1294313.html",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "[속보]공정위, 네이버·두나무 기업결합 불허···간편결제·가상자산 ‘공룡 기업’ 탄생 무산",
+       "url": "https://www.khan.co.kr/article/202612301200001/",
+       "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t227",
+   "name": "김정은 연말 연설과 대외 메시지",
+   "topic": "politics",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "김정은이 미국과 대화 여지를 두면서 한국은 배척한다고 밝힘",
+     "note": "",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "9ef795ecd9264f26",
+      "ee80fd7ded109b43",
+      "998d3f6f804b0c43",
+      "603d08a55fa6d280",
+      "d1047537aa81dd59",
+      "faff8a6736bc2eed",
+      "2ef3841512b1da7e",
+      "a5e2b6996ee0714b"
+     ],
+     "sig": [
+      "감정",
+      "좋은",
+      "프에",
+      "배척",
+      "정은",
+      "김정",
+      "무조",
+      "조건",
+      "대정",
+      "지낼",
+      "회시",
+      "韓"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "김정은 \"美 적대정책 철회시 못지낼 것 없어…韓은 철저히 배척\"",
+       "url": "https://www.yna.co.kr/view/AKR20261230013900504",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "[속보] 김정은 \"트럼프에 좋은 감정…적대정책 철회시 못 지낼 이유 없다\"",
+       "url": "https://www.hankyung.com/article/2026123096747",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "[속보]김정은 “트럼프에 좋은 감정…무조건 배척할 대상은 한국”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261230/135288348/1",
+       "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t228",
+   "name": "이정현 검찰총장 후보 지명",
+   "topic": "politics",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "이정현이 첫 공소청 검찰총장 후보로 지명되고 공소취소 입장을 밝힘",
+     "note": "이정현, 첫 공소청 검찰총장 후보로 지명",
+     "n_sources": 6,
+     "front": true,
+     "ids": [
+      "ebbf6526f93c1bb9",
+      "faaa2b691fb5896d"
+     ],
+     "sig": [
+      "정현",
+      "이정",
+      "검찰",
+      "총장",
+      "찰총",
+      "후보",
+      "지명",
+      "보에",
+      "공소",
+      "보로",
+      "소취",
+      "대통"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "[1보] 李대통령, 신임 검찰총장 후보에 이정현 現직무대행 지명",
+       "url": "https://www.yna.co.kr/view/AKR20261230122100001",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "이 대통령, 초대 공소청장 후보로 이정현 지명···‘채널A 수사’ 때 윤석열과 대립",
+       "url": "https://www.khan.co.kr/article/202612301501001/",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "‘대북송금 수사 사과’ 이정현, 李정부 초대 검찰총장 후보로",
+       "url": "https://www.chosun.com/politics/politics_general/2026/12/30/M7QBZDLO5BCJHDCY7EHEESIIO4/",
+       "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t229",
+   "name": "메타 AI 총괄 인간 비하 발언",
+   "topic": "semis_ai",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "메타 AI 총괄이 인간을 멍청하다고 한 발언을 사과함",
+     "note": "메타 AI 총괄 왕, 사적 모임 비하 발언 사과",
+     "n_sources": 8,
+     "front": true,
+     "ids": [
+      "f0ab969819a175cb",
+      "ffc04fd1b98ac7cd"
+     ],
+     "sig": [
+      "meta",
+      "chief",
+      "human",
+      "apologize",
+      "slur",
+      "using",
+      "stupid",
+      "wang",
+      "describe",
+      "apologise",
+      "alexandr",
+      "attard"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSk53ODZ0TUhfd2RsdWl4ektqQjN6aGUxOUZCaktwaVdEV2pmQV8wWERtNkIzRFRjWTdYSUhaWl9LbWYtcEdBb3BON1NnYXdhWkpPcWNBZzNaY3lIRGpoUW5lc29ZM2F0blVzeEVwV3pibmRTVHBralNHUWpUVkhHbzBLYldHR3ZfOEY0?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Telegraph",
+       "title": "Meta AI chief said humans are ‘r----ds’ who will be replaced by tech",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUjJPSWxTWG1lRDJOLXpEdWtqLXNjOVd0dkNoU2FGQ1NfQXBBQTF6bkhsY0JzeVJVVTdOTTZYLW1leFlkc19kc3U1V1M0b25ENzZZRmtOTkRnelYyU3hPZTBfY3g2RjRBOHJLZGxzUXlzbGtFUkkwNExsekpzejg4eVczRm1sMmZweE84RnVTRQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t230",
+   "name": "케링 CEO 고객 비하 발언",
+   "topic": "industry",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "케링 CEO가 최상위 고객 비하 발언을 사과함",
+     "note": "케링 CEO가 최상위 고객 비하 발언을 사과했다",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "2605e85b73810eb9",
+      "fb76c58bc9348d60"
+     ],
+     "sig": [
+      "kering",
+      "client",
+      "meo",
+      "luca",
+      "gucci",
+      "ceo",
+      "ses",
+      "crazie",
+      "vache",
+      "propo",
+      "apologise",
+      "customer"
+     ],
+     "articles": [
+      {
+       "source": "Financial Times",
+       "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+       "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Gucci Owner’s CEO Calls Top Clients ‘Crazies’ in Leaked Clip",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlpKdVByWHlJSmVsSjNXeEZIeWdwaTI0T2dSb3lNQnRZZUc3UjFteW1qZjJzYTRndXc5dmNoYlhwdFNVbHhnMHlLVmNTamRWWUE1UV9PTTJ6VTAtc3hOOWNZcU5KUFhpSGJKWVpJYkpDTHN5bHlCZUcxTVR0cEFSaVhkNTgtcWNrMW82NVhCRUdtOGw3aDZEQUpuRWFWZURhYUhVb1ZDU1BPNklNUHNN?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients 'crazies'",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t231",
+   "name": "트럼프 SNS 유료 선공개 위헌 판단",
+   "topic": "international",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "법원이 트럼프 게시글 유료 선공개 계획에 제동을 걸음",
+     "note": "법원, 트럼프 게시글 유료 선공개는 위헌 소지 크다",
+     "n_sources": 10,
+     "front": false,
+     "ids": [
+      "c7cc85fd387ccc06",
+      "65b0bb8a780b84df"
+     ],
+     "sig": [
+      "judge",
+      "post",
+      "acces",
+      "likely",
+      "early",
+      "unconstitutional",
+      "social",
+      "constitution",
+      "truth",
+      "violate",
+      "rule",
+      "media"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "SCMP",
+       "title": "Trump ‘probably violates Constitution’ with early Truth Social feed to Wall Street: judge",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t232",
+   "name": "공소청 추미애 무혐의 처분",
+   "topic": "politics",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "공소청이 추미애와 아들의 군 휴가 의혹을 불기소함",
+     "note": "공소청, 추미애·아들 군 휴가 의혹 불기소",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "a87c174164f06461"
+     ],
+     "sig": [
+      "추미",
+      "무혐",
+      "미애",
+      "혐의",
+      "아들",
+      "휴가",
+      "특혜",
+      "소청",
+      "공소",
+      "군무",
+      "무이",
+      "의혹"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "[속보] 공소청, ‘군무이탈 및 방조’ 추미애·아들 모두 무혐의",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NNU5uTDY4dkFuZC1kTVh1ZEItLTVBWmtnWmFHR0tCQ1RfVUp1WS02a3hRdWx4WnBqUlRTSGxXOUVLR21wRW9Rc3NUeGdnQ05ZQjZrSHRn?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "[속보] 공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
+       "url": "https://www.yna.co.kr/view/AKR20261230090700004",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "[속보]공소청, 추미애 아들 ‘군복무 특혜 휴가 의혹’ 무혐의 처분",
+       "url": "https://www.khan.co.kr/article/202612301144001/",
+       "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t233",
+   "name": "튀르키예 S-400 반출과 F-35",
+   "topic": "international",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "튀르키예가 S-400 국외 반출을 마쳤다고 발표함",
+     "note": "튀르키예 S-400 반출 발표, 미국 확인 남아",
+     "n_sources": 9,
+     "front": false,
+     "ids": [
+      "6ded4c81d1c70987"
+     ],
+     "sig": [
+      "russian",
+      "system",
+      "turkey",
+      "left",
+      "country",
+      "defence",
+      "missile",
+      "hurdle",
+      "俄制",
+      "土耳",
+      "离",
+      "离土"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "튀르키예 \"러시아제 S-400 국외반출 완료\"…F-35 도입 길 열리나",
+       "url": "https://www.yna.co.kr/view/AKR20261230170200108",
+       "lang": "ko"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+       "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGN3RGdldU1CZnV6NG92eWdUZ29kNkpIa2lBeEhIbXlvVk1Ra05VZ2xtejdWR3pDV1ZtZDA4QkZseUliUG92MGJQUG5CbURxenZPZTc3RWNDNloyc3p3SHNRSjlKRFI1bWZpb2d5S2t6Q05lX05TbFlpTHJwcTkwcG44T0xEdDhZRy1oUXZGNVhzWWVXMWNzU1Zrcjk1NGxybTNaelJ4WGs?oc=5",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t234",
+   "name": "방미통위 YTN 최대주주 승인 취소",
+   "topic": "politics",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "방미통위가 유진이엔티의 YTN 최대주주 자격을 직권 취소함",
+     "note": "방미통위, 유진 YTN 최대주주 승인 직권취소",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "2a61828503fc67a0"
+     ],
+     "sig": [
+      "ytn",
+      "미통",
+      "방미",
+      "통위",
+      "직권",
+      "유진",
+      "취소",
+      "권취",
+      "민영",
+      "주주",
+      "대주",
+      "석열"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "방미통위, 유진이엔티 'YTN 최대주주' 자격 직권 취소",
+       "url": "https://www.yna.co.kr/view/AKR20261230138652017",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "[속보] 방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54MHZEOU1aSUFLVW52Ylp0c0dJNDg3THoybnZoRTVGaGhVdXo1NmtVQmlMUk1IUk5oWnpwdDdJVmFISFhpaDRCN19QTVVwS3Buc2dHV2xB?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+       "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/TDFDVJBF35HHJGRI6DB2YVDTHY/",
+       "lang": "ko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t235",
+   "name": "독일 레버쿠젠 아파트 붕괴",
+   "topic": "international",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "붕괴 사망자가 8명으로 늘었고 거주민 1명이 용의선상에 오름",
+     "note": "레버쿠젠 붕괴 사망 8명, 거주민 용의선상",
+     "n_sources": 8,
+     "front": false,
+     "ids": [
+      "31721c324a63a362"
+     ],
+     "sig": [
+      "leverkusen",
+      "allemagne",
+      "bilan",
+      "effondrement",
+      "habitant",
+      "huit",
+      "collapse",
+      "immeuble",
+      "ouverte",
+      "enqu",
+      "독일",
+      "붕괴"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "독일 아파트 붕괴 사망자 8명으로 늘어…거주민 1명 용의선상에",
+       "url": "https://www.yna.co.kr/view/AKR20261230168500098",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "‘2명 사망·6명 실종’ 독일 아파트 붕괴 사고, 고의 유발?···경찰 수사 착수",
+       "url": "https://www.khan.co.kr/article/202612300729001/",
+       "lang": "ko"
+      },
+      {
+       "source": "BBC",
+       "title": "Resident investigated after eight killed in German building collapse",
+       "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t236",
+   "name": "산투스 골키퍼 가족 보트 사고",
+   "topic": "entertainment_sports",
+   "born": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "line": "산투스 골키퍼가 가족과 함께 보트 사고로 숨진 채 발견됨",
+     "note": "산투스 GK 디오제네스, 가족과 함께 보트 사고로 사망",
+     "n_sources": 9,
+     "front": false,
+     "ids": [
+      "1b0cbe10d6ccb92f"
+     ],
+     "sig": [
+      "santo",
+      "accident",
+      "goalkeeper",
+      "diogene",
+      "speedboat",
+      "missing",
+      "brazilian",
+      "neymar",
+      "boat",
+      "dead",
+      "found",
+      "killed"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "[공식발표] \"나타나 줘, 친구야\" 네이마르 간절한 기도에도...산투스 25세 GK, 끝내 숨진 채 발견→11개월 아들·어머니까지 참변",
+       "url": "https://www.chosun.com/sports/world-football/2026/12/30/GIZDAOBVMI3WMZTFMY3DAYRVHE/",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "Santos goalkeeper Diogenes missing after speedboat accident",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1ZqS3BHSHNtTy1LSFVZVVllTVRwdV9Mbm5oQ0VPOVF2QmhyZTB5SVpzbHlOOWlfTS1VdXVFeWpQMXdITXU0aExDOVVKYlR6eVp5dTNzdG5qSVNwZHV1Ykl3eS1IdjFvT1hWdzN5cXI3eVFjc3FVTnZ5VlpFU255U2IyLTNNbHhjVDhYdGEtYVpIR2M5SE5NcEs0UWd1ZXlNMldpUDZIYkpwZllMUUE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "Brazilian player Diogenes missing after fatal boat accident",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
       }
      ]
     }
