@@ -22,8 +22,9 @@ import os
 import re
 import shutil
 import subprocess
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from .fsutil import read_json, write_atomic
 from .settings import Llm
@@ -162,13 +163,17 @@ def is_fatal(status: str) -> bool:
     return any(m.lower() in status.lower() for m in FATAL_MARKERS)
 
 
-def _kst_day(iso: str | None) -> str:
-    """기사 발행 시각(UTC ISO) → "2026-12-31(목) 07:00" 한국 시각 (S69 — 요약의 '언제'를 하루 어긋나지 않게)."""
+_ZONES = {"KR": "Asia/Seoul", "JP": "Asia/Tokyo", "CN": "Asia/Shanghai", "QA": "Asia/Qatar", "UK": "Europe/London", "DE": "Europe/Berlin",
+          "FR": "Europe/Paris", "BE": "Europe/Brussels", "US": "America/New_York"}
+
+
+def _local_time(iso: str | None, country: str | None) -> str:
+    """기사 발행 시각(UTC ISO) → 그 매체 나라의 현지 시각 "2026-12-30(수) 15:00" (S69 — 기사 속 "오늘·today"가 현지 날짜라서). 모르는 나라는 한국 시각."""
     try:
         t = datetime.fromisoformat(iso)
     except (ValueError, TypeError):
         return ""
-    t = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).astimezone(timezone(timedelta(hours=9)))
+    t = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).astimezone(ZoneInfo(_ZONES.get(country or "", "Asia/Seoul")))
     return f"{t:%Y-%m-%d}({'월화수목금토일'[t.weekday()]}) {t:%H:%M}"
 
 
@@ -192,7 +197,7 @@ ANALYSIS_PROMPT = """각 이슈(id)마다 여러 매체 기사(본문 또는 요
 - headline: 한국어 신문 제목 (25자 안팎, 기사 제목을 그대로 번역하지 말고 핵심을 담아)
 - summary: 무슨 일인지 육하원칙에 맞춰 3~5문장. 첫 문장에 누가·언제·어디서·무엇을 했는지(무슨 일이 났는지), 이어서 어떻게(경과·방법·규모·숫자)와 왜(직접 이유)를 쓰고, 다음 일정이 있으면 끝에 쓴다. 한 문장에 몰지 말고 짧게 끊고, 곁가지 사실은 뺀다.
   "누가:" 같은 이름표 없이 이어진 글로. 기사에 없는 요소는 짐작해 채우지 말고 뺀다("본문이 없다"·"확인되지 않는다"고 적지도 않는다).
-  언제는 기사 글에 나온 때만. "오늘·어제·화요일"은 기사 "시각"(기사가 나온 한국 시각)으로 따져 "15일"처럼 쓰고, 다른 달이면 "1월 6일"처럼 달도 쓴다. 기사가 나온 날을 일이 난 날로 쓰지 않는다 — 글에 때가 없으면 뺀다. 제목을 되풀이하지 말고 제목에 없는 사실을 담는다
+  언제는 기사 글에 나온 때만. "오늘·어제·화요일"은 기사 "시각"(기사가 나온 현지 시각)으로 따져 "15일"처럼 쓰고, "호 날짜"와 달이 다르면 "1월 6일"처럼 달도 쓴다. 기사가 나온 날을 일이 난 날로 쓰지 않는다 — 글에 때가 없으면 뺀다. 제목을 되풀이하지 말고 제목에 없는 사실을 담는다
 - background: 배경·지난 경과 1~2문장 (지난 경과가 있으면 그 흐름을 반영, 없으면 빈 문자열)
 - points: 쟁점이나 지켜볼 점 1~3개 (짧은 구)
 - stances: 매체가 둘 이상이고 관점·강조점이 실제로 다를 때만, 매체별로 [{{"source": 매체 이름, "view": 그 매체가 강조하는 점 한 문장}}]. 차이가 없으면 빈 배열
@@ -301,7 +306,7 @@ def prune_off(it: dict, off: list[str]) -> bool:
     return True
 
 
-def analyze(items: list[dict], bodies: dict, cfg: Llm, cache: dict, guarded) -> tuple[dict, dict]:
+def analyze(items: list[dict], bodies: dict, cfg: Llm, cache: dict, guarded, edition_date: str = "") -> tuple[dict, dict]:
     """지면 상위 묶음 분석. bodies: 기사 주소 → 본문(str|None) — 프롬프트에만 넣고 결과에는 LLM 글만 남긴다.
     돌려주는 것: ({issue_id: 분석}, 통계)"""
     from .bodies import copied_span
@@ -331,12 +336,12 @@ def analyze(items: list[dict], bodies: dict, cfg: Llm, cache: dict, guarded) -> 
                 stats["articles_with_body"] += first and body is not None
                 urls.append(a["url"])
                 arts.append({"번호": len(urls), "매체": a["source"], "성향": a.get("lean", ""), "국가": a.get("country", ""),
-                             "시각": _kst_day(a.get("published")), "제목": a["title"],
+                             "시각": _local_time(a.get("published"), a.get("country")), "제목": a["title"],
                              "본문": body[:ANALYSIS_BODY_CHARS] if body else f"(본문 없음) {a.get('lead', '')[:300]}"})
             stats["issues_with_body"] += first and any(bodies.get(a["url"]) for a in it["articles"])
             past = [{"날짜": t.get("date"), "제목": t.get("title"), "정리": t.get("summary") or ""}
                     for t in it.get("timeline") or []]
-            rows.append({"id": it["issue_id"], "지난 경과": past, "기사": arts})
+            rows.append({"id": it["issue_id"], "호 날짜": edition_date, "지난 경과": past, "기사": arts})
         stats["asked"] += len(batch) if first else 0
         res, st = guarded(ANALYSIS_PROMPT.format(data=_data_block(rows)), model=cfg.analysis_model,
                           timeout=cfg.analysis_timeout_sec, system=ANALYSIS_SYSTEM)
@@ -626,7 +631,7 @@ def enrich(edition: dict, cfg: Llm, display, cache_path: Path, budget: Budget, r
     # 0. 지면 상위 묶음 이슈 분석 (본문 기반)
     analysis, astats = {}, None
     if cfg.analysis_issues > 0:
-        analysis, astats = analyze(items, bodies or {}, cfg, cache, guarded)
+        analysis, astats = analyze(items, bodies or {}, cfg, cache, guarded, str(edition.get("edition") or ""))
         status["analysis"] = f"{astats['ok']}/{astats['asked']} ok" if astats["asked"] else "캐시"
         # 새 내용 없는 이슈는 지면에서 내린다 (S24d). 1면 톱은 그대로
         empty = {k for k, v in analysis.items() if v.get("empty")}
