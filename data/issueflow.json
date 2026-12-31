@@ -40,7 +40,8 @@
   "2026-12-28": "ai",
   "2026-12-29": "ai",
   "2026-12-30": "ai",
-  "2026-12-31": "ai"
+  "2026-12-31": "ai",
+  "2027-01-01": "ai"
  },
  "threads": [
   {
@@ -2207,6 +2208,53 @@
        "source": "중앙일보",
        "title": "‘규탄’ 뺐다가 결국 역풍…제주대 총학생회장 되레 탄핵당했다",
        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUVlGTEhCUmZhYjgwOXVyRExRMnBLYzlpdFZEM0VUb2xKNk9VUU5uWXpldV9OR3lRS2lzNjZ3S2NRdUVKUDcwLWNrSGRlM05CVWtqalpR?oc=5",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "소추단이 감사원 답변서를 공개했고 대학생들은 8일 2차 총궐기를 예고함",
+     "note": "대학 총학, 탄핵 철회 안 하면 8일 2차 총궐기 예고",
+     "n_sources": 8,
+     "front": true,
+     "ids": [
+      "bb4c58ca2b052055",
+      "1222ba4939298b1a",
+      "d0a92dc72f42a66e",
+      "ce62582d96c81d20"
+     ],
+     "sig": [
+      "궐기",
+      "총궐",
+      "탄핵",
+      "동행",
+      "행동",
+      "대학",
+      "철회",
+      "생들",
+      "하면",
+      "학생",
+      "으면",
+      "핵규"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "[속보] '탄핵규탄' 대학생들 \"민주당 변화없으면 1월8일 2차 총궐기\"",
+       "url": "https://www.yna.co.kr/view/AKR20261231118700004",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "[속보]공동행동 “탄핵소추 철회 않으면 8일 2차 총궐기···이 대통령, 입장 밝히라”",
+       "url": "https://www.khan.co.kr/article/202612311534011/",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "[속보]공동행동 ‘曺 탄핵 철회-李 입장 표명’ 요구…“1월 8일 2차 총궐기”",
+       "url": "https://www.donga.com/news/Society/article/all/20261231/135298632/1",
        "lang": "ko"
       }
      ]
@@ -4581,6 +4629,50 @@
        "title": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
        "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230",
        "lang": "fr"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "프랑스 신분증 발급 사이트가 사이버 공격으로 운영을 멈춤",
+     "note": "프랑스 ANTS 사이트 데이터 침해로 운영 중단",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "93a683fa9449f0d3"
+     ],
+     "sig": [
+      "id",
+      "agency",
+      "攻击",
+      "法国",
+      "络",
+      "络攻",
+      "网络",
+      "suspend",
+      "网",
+      "击",
+      "攻",
+      "法"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "프랑스 신분증 발급 사이트도 사이버 공격 받아",
+       "url": "https://www.yna.co.kr/view/AKR20270101004800081",
+       "lang": "ko"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "France’s ID Card Agency Suspends Site After Cyberattack",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "France's ID agency suspends services after data breach",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
+       "lang": "en"
       }
      ]
     }
@@ -6996,7 +7088,7 @@
   },
   {
    "id": "t8",
-   "name": "COP31 기후총회 결렬",
+   "name": "튀르키예 새해맞이 관광버스 추락",
    "topic": "international",
    "born": "2026-11-23",
    "events": [
@@ -7169,6 +7261,50 @@
        "title": "Bilanz der Klimakonferenz in Antalya: War das ein Scheitern?",
        "url": "https://www.spiegel.de/wissenschaft/bilanz-der-klimakonferenz-in-antalya-war-das-ein-scheitern-a-76f7b87f-327b-48cc-a183-e39a1309d8fb",
        "lang": "de"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "튀르키예 관광버스가 빙판길에서 추락해 23명이 숨짐",
+     "note": "튀르키예 관광버스 빙판길 추락, 23명 숨져",
+     "n_sources": 10,
+     "front": false,
+     "ids": [
+      "58ff9bec64de766d"
+     ],
+     "sig": [
+      "bus",
+      "turkey",
+      "tour",
+      "crash",
+      "kill",
+      "eastern",
+      "highway",
+      "injure",
+      "plunge",
+      "turkiye",
+      "土耳",
+      "耳其"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "튀르키예서 새해맞이 관광버스 빙판길 추락…23명 사망·26명 부상",
+       "url": "https://www.yna.co.kr/view/AKR20261231150000108",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "23 dead, more than two dozen injured in Turkey bus accident",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+       "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
       }
      ]
     }
@@ -9623,6 +9759,57 @@
        "lang": "zh"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "트럼프가 이란 대규모 공격 재개를 검토해 국가안보팀을 소집했고 이란은 전쟁 준비를 밝힘",
+     "note": "트럼프 이란 공습 재개 검토 보도에 유가·국채금리 동반 상승",
+     "n_sources": 7,
+     "front": true,
+     "ids": [
+      "d798bb4c8c2049b8",
+      "91075afc965a1ed5",
+      "6612761f08c1664d",
+      "8171abdbcf5305ff",
+      "cbf56712d98d7d6e",
+      "00d4419028993019",
+      "5a9fddec61aca52e",
+      "7e4b32f78fe040a2"
+     ],
+     "sig": [
+      "oil",
+      "iran",
+      "jump",
+      "report",
+      "price",
+      "weighing",
+      "weigh",
+      "drop",
+      "major",
+      "loaded",
+      "locked",
+      "prospect"
+     ],
+     "articles": [
+      {
+       "source": "Financial Times",
+       "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0trMWVVMDNYblBMMklDU0dac3duNjR6RXY1QWhfZjNzdF9EbGVuNWY5cFRid09IajVuRUhPMjZSeW9lNkROeGUzeEVyYmRuY3IwQ1lsajRsVk9fZVl6TTMwRnlWRHhZME5iTmZwR05PT3ptWHhzQlA2R21NSk1sYmo2cXk?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Oil prices up over 4% after report that US is weighing new Iran strikes",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -11525,6 +11712,53 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "러·우크라이나가 포로를 교환하고 새해 휴전에 들어갔으나 위반 공방이 이어짐",
+     "note": "새해 휴전 첫날 양측 위반 공방, 전투는 대체로 완화",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "e9949c596e747496",
+      "b2aa839122dc9745",
+      "58fb35854d0fdd7d",
+      "1f558487bc5f31f5"
+     ],
+     "sig": [
+      "ukraine",
+      "临时",
+      "俄国",
+      "全线",
+      "别军",
+      "动全",
+      "布新",
+      "年期",
+      "时停",
+      "线临",
+      "部宣",
+      "间特"
+     ],
+     "articles": [
+      {
+       "source": "BBC",
+       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "신화통신",
+       "title": "俄国防部宣布新年期间特别军事行动全线临时停火",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OeDUtSlNGb2E1a1ZXalpkRGVxajN2TlZFdV8zMDNzUmI2UkpLTnBEYmp0RGN6T21YQjFvdENQaHBPc29BbWR2NFNfSVQwWlJjbEtpR21GbHYyUFJ1XzlWT19LRUU5NTRPSm9JR3FPLVdJVF80cmpJ?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "Le Figaro",
+       "title": "Guerre en Ukraine : la trêve du Nouvel an a commencé",
+       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-treve-du-nouvel-an-a-commence-20261230",
+       "lang": "fr"
+      }
+     ]
     }
    ]
   },
@@ -12628,6 +12862,50 @@
        "source": "경향신문",
        "title": "한동훈 “이 대통령이 탄핵 취소 말해야…이런 식으로 가다간 끌려내려올 것”",
        "url": "https://www.khan.co.kr/article/202612261659001/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "국힘이 배현진 당원권 정지 무효 1심 판결에 항소함",
+     "note": "국힘이 배현진 징계무효 1심에 항소, 배 의원은 대표 비판",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "e54ae750fc70c5a2"
+     ],
+     "sig": [
+      "무효",
+      "배현",
+      "현진",
+      "항소",
+      "결에",
+      "판결",
+      "징계",
+      "당원",
+      "원권",
+      "정지",
+      "명쇼",
+      "연명"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "국힘, 배현진 ‘당원권 정지 무효’ 1심 판결에 항소",
+       "url": "https://www.donga.com/news/Politics/article/all/20261231/135298628/2",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "국힘, 배현진 '당원권 정지 징계 무효' 1심 판결에 항소키로",
+       "url": "https://www.yna.co.kr/view/AKR20261231103700001",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "배현진, 당원권정지 무효에 항소한 장동혁 향해 “거머리 정치,대표 연명쇼”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yT0ZkYXhEcUlzVVlQSDdxTmxiZkZ0dXlHV3JhdS1rQ1ZqTDd3aXFLWXgxSW9iN3RMcFpoYUtfS3ZYb3haUng4cG9kUm91OGFXQjI1TmNn?oc=5",
        "lang": "ko"
       }
      ]
@@ -14083,6 +14361,50 @@
        "source": "경향신문",
        "title": "[속보]선관위특검, ‘보안관리 부실 은폐·허위보고 의혹’ 선관위 2명 구속영장 청구",
        "url": "https://www.khan.co.kr/article/202612281602001/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "보안관리 부실 은폐 혐의 선관위 직원 2명의 구속영장이 기각됨",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "ab9d9cdb9f0b1028"
+     ],
+     "sig": [
+      "은폐",
+      "속영",
+      "관위",
+      "선관",
+      "기각",
+      "부실",
+      "영장",
+      "안관",
+      "구속",
+      "직원",
+      "보안",
+      "관리"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "‘보안관리 부실 은폐’ 혐의 선관위 직원 2명 구속영장 기각",
+       "url": "https://www.chosun.com/national/court_law/2026/12/31/YUI2BIHRXFBAPBT7US4RHCYIM4/",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "[속보] '선거시스템 보안 부실 은폐' 선관위 직원 2명 구속영장 기각",
+       "url": "https://www.hankyung.com/article/2026123143947",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "'부실 보안관리 은폐' 현직 선관위 직원 2명 구속영장 기각",
+       "url": "https://www.yna.co.kr/view/AKR20261231162900004",
        "lang": "ko"
       }
      ]
@@ -24628,6 +24950,52 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "김민석이 의총에서 탄핵 싸움을 이어가자 했고 정청래의 징계 비판을 문제 삼음",
+     "note": "탄핵 철회 일축, 의총에선 자성론 분출",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "a2779e9fd89ba272",
+      "27b83580545978b5",
+      "f04c15ce5e5a6bea"
+     ],
+     "sig": [
+      "걸자",
+      "모든",
+      "싸움",
+      "민석",
+      "김민",
+      "든걸",
+      "이미",
+      "시작",
+      "성론",
+      "자성",
+      "핵싸",
+      "작된"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "김민석, 의총서 “이미 시작된 탄핵 싸움, 모든걸 다 걸자”",
+       "url": "https://www.donga.com/news/Politics/article/all/20261231/135299749/1",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "[단독]“일방 독주” 與 의총 자성론에도…김민석 “탄핵 싸움 모든걸 걸자”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GRmRaLTJWckR6cndwaHZuaVRqQlR2Z2RnemI5WXF1dnhMcE1UdjBnVkJoSkFGOEFPZzFMOXZhVnk5TzEwbE1YRzd0djJ2X0NLYUdhT2Vn?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "김민석 “이미 시작된 탄핵 싸움, 모든 걸 다 걸자”",
+       "url": "https://www.chosun.com/politics/assembly/2026/12/31/T77ERICIEFAGZFOS22IRPD7L7A/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -29235,6 +29603,51 @@
        "title": "금융권 암호체계 대전환…인터넷뱅킹·카드결제부터",
        "url": "https://www.yna.co.kr/view/AKR20261228107600002",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "NSA가 암호체계 전환을 또 촉구했고 비트코인은 5만 달러를 회복함",
+     "note": "NSA, AI 위협에 취약 암호 지목하며 전환 촉구",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "16921a6cb5ddf7bf",
+      "7c565b795430ec5c"
+     ],
+     "sig": [
+      "encryption",
+      "warn",
+      "nsa",
+      "hrdet",
+      "internet",
+      "internetsicherheit",
+      "ki-zeitalter",
+      "messaging",
+      "sselungstechniken",
+      "standard",
+      "verschl",
+      "zisiert"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "미국 NSA \"암호체계 전환 시급\" 또 경고",
+       "url": "https://www.yna.co.kr/view/AKR20261231056700009",
+       "lang": "ko"
+      },
+      {
+       "source": "New York Times",
+       "title": "A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUJmZEl4bzZNUE5rbDByUXRMREdvZS1mc3ZzelprRGpWQWpqVDFFRzZrV2YyOXU0UkcwWUZHd0cxLTB2TTlHXzJhOTNqMDRjSmFfcFdZQUVFTUppbDdONFlTd3hlUjBjNG1LOW5QeXBzN3VqQ2Q4VmprZ2ZOZkFuTmFTZw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Financial Times",
+       "title": "US urges companies to accelerate efforts to upgrade encryption",
+       "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7",
+       "lang": "en"
       }
      ]
     }
@@ -34490,6 +34903,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "연준 12월 의사록에서 거의 전원이 추가 금리 인상을 지지함",
+     "note": "연준 의사록, 거의 전원 추가 금리 인상 지지",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "1db594ddc4a2d58c"
+     ],
+     "sig": [
+      "储",
+      "加息",
+      "月会",
+      "纪要",
+      "美联",
+      "联储",
+      "议纪",
+      "要",
+      "加",
+      "纪",
+      "息",
+      "联"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "12월 FOMC의사록 “금리 추가인상 거의 전원 지지…‘0.5%p↑’ 언급도”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcE1wVDdoRGxwXzd2ZXRqbEotcnpMMU1Kczc3c3ZILUxTWEpUMTRHMnJqckdXOGJoQ0QwV1RLR1h3OUFnX1BlUERxMDRmTHBVd0tIM2JR?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "신화통신",
+       "title": "美联储公布12月会议纪要 与会委员均支持加息",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05MVdXLS1uckpuQnllWjdIXy15Ti1pM0FHMUdURzBybUxqZHNtQ2gxYUpSYzJ2R3JPeGdPV1Fpd0N0M0Q3Vy1uOFR3djliWkJvNzJUQ3JjeUl6Yi1KRUdpZEt1Tzk4ZUFPOVpqUXlKX2hkc3JnazljUEc0LXRUd1E?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "NHK",
+       "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+       "lang": "ja"
+      }
+     ]
     }
    ]
   },
@@ -38202,7 +38659,7 @@
   },
   {
    "id": "t178",
-   "name": "인도 탄광 폭발 매몰",
+   "name": "카슈미르 눈사태 피해",
    "topic": "international",
    "born": "2026-12-16",
    "events": [
@@ -38499,6 +38956,51 @@
        "title": "印度东北部一煤矿爆炸 至少5人死亡",
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93V1RnMzk4cVkxVVpFblVhX0pudm9FZDJuM2FYMkJQWTBuenNQTDlCR3F6YUxGeGk3aDlvYkhCLTk4eEJKTU4taFk0SkQ1OGFSeWU2RTBtSlVOaTRqNWEwYm9RU2xBdEZFMVRTeFdFT1BvYUpwT1RwRkRiZGdvTUE?oc=5",
        "lang": "zh"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "인도령 카슈미르 눈사태로 28명이 숨지고 60명이 실종됨",
+     "note": "카슈미르 눈사태로 28명 사망·60명 실종, 일부는 65명 이상 보도",
+     "n_sources": 8,
+     "front": false,
+     "ids": [
+      "5d8b82b9e306159d",
+      "6d942054f5399cea"
+     ],
+     "sig": [
+      "미르",
+      "슈미",
+      "카슈",
+      "눈사",
+      "최소",
+      "사망",
+      "사태",
+      "도령",
+      "인도",
+      "indien",
+      "르에",
+      "실종"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "인도령 카슈미르, 폭설 눈사태로 최소 28명 사망·60명 실종",
+       "url": "https://www.yna.co.kr/view/AKR20261231160400084",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "나흘 만에 알려진 비극…카슈미르 눈사태로 60명 이상 사망 추정",
+       "url": "https://www.hani.co.kr/arti/international/asiapacific/1294586.html",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "카슈미르 마을 덮친 대규모 눈사태…“최소 65명 사망”",
+       "url": "https://www.donga.com/news/Inter/article/all/20261231/135300590/1",
+       "lang": "ko"
       }
      ]
     }
@@ -39227,62 +39729,9 @@
    ]
   },
   {
-   "id": "t183",
-   "name": "알렉스 프레티 사망 요원 기소",
-   "topic": "international",
-   "born": "2026-12-17",
-   "events": [
-    {
-     "date": "2026-12-17",
-     "line": "프레티를 총격 살해한 연방 국경순찰 요원이 살인 혐의로 기소됨",
-     "note": "프레티 사건 요원에 전국 체포영장, 연방 이송 변수",
-     "n_sources": 9,
-     "front": null,
-     "ids": [
-      "9274b8b459836d22",
-      "c0ef44b37cbc0436"
-     ],
-     "sig": [
-      "alex",
-      "pretti",
-      "agent",
-      "charged",
-      "murder",
-      "border",
-      "patrol",
-      "minnesota",
-      "immigration",
-      "shooting",
-      "killing",
-      "minneapoli"
-     ],
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "Bloomberg",
-       "title": "Border Patrol Agent Charged in Minnesota Killing of Alex Pretti",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0wyR3NFR2lsQkpiU180UW8xaGJWZzJZQmNXZW9KY2dsNkJDWnZjRnZuQmJ2azM5N0JET1JWbkpHTTVHZGFLNXRCLU9lRURRLTZMYTdXeXBQamtQZzJwamluZVY4a2xuaFlwcEVyTkhqdHVseWh2aUprbzBidzNnNGRDQWdoemh4a01YUUQ4S0VON0dKc1gwNnVNVWxIQjZrWFYyOTMwNE9ITm1ubVdpVkdRMXQ?oc=5",
-       "lang": "en"
-      },
-      {
-       "source": "CNBC",
-       "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-       "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-       "lang": "en"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "t184",
    "name": "공공기관 지방 이전과 한은 반발",
-   "topic": "politics",
+   "topic": "society",
    "born": "2026-12-17",
    "events": [
     {
@@ -39893,6 +40342,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "한은·예보 등 6개 기관 노조가 광화문에 모여 지방 이전 철회를 요구함",
+     "note": "6개 금융·경제 기관 노조, 지방 이전 철회 요구 집회",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "fa5b91244f8f122a"
+     ],
+     "sig": [
+      "예보",
+      "한은",
+      "노조",
+      "이전",
+      "지방",
+      "광화",
+      "화문",
+      "기관",
+      "집결",
+      "방이",
+      "집회",
+      "반대"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "한은·예보 등 6개 기관 노조 광화문 집결…지방이전 철회 촉구",
+       "url": "https://www.yna.co.kr/view/AKR20261231079500002",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회…법 개정 놓고 공방 확산",
+       "url": "https://www.donga.com/news/Economy/article/all/20261231/135296111/1",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "\"지방 이전 반대\"…한은 등 6개 기관 6000명 오늘 광화문 집결",
+       "url": "https://www.hankyung.com/article/2026123125207",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -40134,6 +40627,50 @@
        "lang": "fr"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "울워스가 최근 사이버 공격으로 매출 타격을 입었다고 밝힘",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "edec49da72557dd6"
+     ],
+     "sig": [
+      "woolworth",
+      "sale",
+      "hit",
+      "australia'",
+      "retailer",
+      "亚连",
+      "亿澳",
+      "击损",
+      "利亚",
+      "售额",
+      "因网",
+      "大利"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Financial Times",
+       "title": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
+       "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -40333,7 +40870,7 @@
   {
    "id": "t188",
    "name": "미국 중국차 판매금지법",
-   "topic": "economy",
+   "topic": "industry",
    "born": "2026-12-18",
    "events": [
     {
@@ -40421,6 +40958,52 @@
        "source": "Nikkei Asia",
        "title": "US set to wall off market from Chinese cars as analysts warn of pitfalls",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWY3S2lCcHNNVmRuUTJRbHREakxHbEcwdjJqVmM2RjVaV3E4RW4tMWxiRjR0YkpMWE1OTjhNdjRQdUFnbEhpVjhvbFlSM1gxREFSQXVTVElZR3poelBiUHFtS1kwY09yLUUwS2J6S0VHQjlBUjVnSExHWkxsd3VzMU0xQ3N1cVo4YnYtd25jU2xwcFpNVWJqOE04bG5IUkE4dGNwRTV0LXA3TE9vWE85aDM5VXJ6bDVm?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "트럼프가 2042년까지 중국차 판매·생산을 막는 법안에 서명함",
+     "note": "2042년까지 중국차 판매·생산 금지, 중국 반발",
+     "n_sources": 9,
+     "front": true,
+     "ids": [
+      "b8926e35bdeb4917",
+      "c002a89be8e0da0d",
+      "0c6a6ed2b5899db3"
+     ],
+     "sig": [
+      "sign",
+      "chinese",
+      "car",
+      "banning",
+      "bill",
+      "least",
+      "ban",
+      "legislation",
+      "auto",
+      "law",
+      "automaker",
+      "handing"
+     ],
+     "articles": [
+      {
+       "source": "Nikkei Asia",
+       "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVURjR1pzdXRQdkRRaTZmLUkxV2p6ZnB2dDA2ZHJ5SHBPdWdxbHFIRHlSMU03VTJvNHdnMm50NGRrek5JM2RpNlhCRGNnNGZhOWllaXRzRXFVWS04LVliZGhiaTRtd1dBRjlRNW9yOXdqNmVocmQ0QzBOZ2tpb3ZTUU05aWtRR2NpdnpPT19xVVBpMkJ0S2pXODZsV0YtZHVpUDlfR1gxTTV4NVFJeVlIMnVVRTA2TU9qcVkzcldjMmZxNmdQckNVYzBsV3B0UWNRZFlTVklxamFxTG8?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Trump Signs Bill Banning Chinese Cars From US, Reuters Says",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZzSDJmYnRTdldseC1DTU5wOXh5RjJ1OXVWUi1YR0w1eXBjeGtnYk8zbThUN1pSZ0pZTTJ2dGFxc3JlVXp3TFNVeTJEWGhxQUtSMURYOXhJMlBLTXdJMUliU3l6MUNmZHdOWU00MXdkNGtvcDlXMVlnd3pIR2VaY0Y5c3RINGtJQXBDOExpb3VCcDg5N0l3aVZhdXZRYjVDeE95ak1yMy05TmpuYnc?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
        "lang": "en"
       }
      ]
@@ -41039,7 +41622,7 @@
   {
    "id": "t193",
    "name": "자위대 사적 훈련 사망 사건",
-   "topic": "international",
+   "topic": "incidents",
    "born": "2026-12-18",
    "events": [
     {
@@ -41224,6 +41807,38 @@
        "source": "NHK",
        "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
        "url": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
+       "lang": "ja"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "체포된 전직 육상자위대원 등이 5개 안팎 규모 그룹으로 활동했다는 보도가 나옴",
+     "note": "",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "e5c07d26b92c1413"
+     ],
+     "sig": [
+      "で訓",
+      "の陸",
+      "ら活",
+      "プ化",
+      "人グ",
+      "前か",
+      "動・",
+      "員ら",
+      "屯",
+      "屯地",
+      "捕の",
+      "独"
+     ],
+     "articles": [
+      {
+       "source": "요미우리신문",
+       "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IYlF0bTM1SWNMNnotclkyV3FCWUNpaHBYUVZZbXFoRGtna0pUZDk1NzZvbzJTZXdNelI5Sm9YLTIwTmpWeWlISWNQU2hjQ3huYWlRYy1hTWo4QklWOVEyMk8wMFRZcmhLRktIbC1zYkNOQQ?oc=5",
        "lang": "ja"
       }
      ]
@@ -42594,6 +43209,57 @@
        "source": "SCMP",
        "title": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNndUMmhseFhjSnBlSWxmcWU5WjVUOVRqR0tVc2xUMXJ6X0hCVU8xZGsxZU1UempKVXM3RGlRSjVnVldlR2N0M0pBd0YzWTVkODB2VDJwOWphcUVaS28wX2VhbndaYTNsUjN4d2lfbm9xMy1qcnRGVTlBSWhKSnV3UFVUWldRNm1EeDdTbGVtVXA1dkp6NW13U1lIYnRHQklDTWZ3ODlJOUdiMDJ0bzlhbWtXN1dfRnp3SDhvcXc3Ri1uSnVJUktLTk5Qb3hMLU0yTEJ3cGtpVlNmM2s0UXc?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "공습 뒤 쿠바는 굴복하지 않겠다 했고 미 정보당국은 붕괴 조짐이 없다고 봄",
+     "note": "공습 후 체포된 쿠바 반체제 원로, 가택연금 석방",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "44d445c547872752",
+      "2ff5432598644e3e",
+      "b9ceb6c8535aa0ba",
+      "b4bcd0060052a370",
+      "1be25e45a788fd39",
+      "41484694bee8ed00",
+      "fd65225a445e89f1",
+      "9b55eb8d86869636"
+     ],
+     "sig": [
+      "cuesta",
+      "opposition",
+      "bombardement",
+      "freigelassen",
+      "morua",
+      "ngo",
+      "released",
+      "wieder",
+      "가택",
+      "난에",
+      "반체",
+      "제난"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "쿠바 반체제 인사 석방 후 가택연금…경제난에도 방첩예산↑",
+       "url": "https://www.yna.co.kr/view/AKR20270101001200087",
+       "lang": "ko"
+      },
+      {
+       "source": "AP",
+       "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+       "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
        "lang": "en"
       }
      ]
@@ -44214,6 +44880,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "트럼프가 미국발 소말리아 송금을 막는 행정명령에 서명함",
+     "note": "미국발 소말리아 송금 금지 행정명령, 생계 타격 우려",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "b026af0cf9ef4e90"
+     ],
+     "sig": [
+      "somalia",
+      "transfer",
+      "order",
+      "money",
+      "sign",
+      "prohibit",
+      "remittance",
+      "somalie",
+      "transfert",
+      "ver",
+      "argent",
+      "interdit"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Trump signs order to end money transfers to Somalia from US",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
+       "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-order-to-prohibit-money-transfers-to-somalia",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -45079,6 +45789,34 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "하시나 귀국 무산 뒤 소요가 의류 수출에 타격을 줄 수 있다는 우려가 나옴",
+     "note": "하시나 귀국 무산 여파로 소요, 의류 수출 우려",
+     "n_sources": 1,
+     "front": false,
+     "ids": [
+      "8d2297d0dad209e5"
+     ],
+     "sig": [
+      "bangladesh",
+      "failed",
+      "garment",
+      "hasina",
+      "unrest",
+      "hurt",
+      "sector",
+      "return"
+     ],
+     "articles": [
+      {
+       "source": "SCMP",
+       "title": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
+       "url": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -45647,6 +46385,50 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "이정현 후보자가 공소청은 인권옹호기관이 되어야 한다고 밝힘",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "324b4f5e34494f18"
+     ],
+     "sig": [
+      "검찰",
+      "이정",
+      "정현",
+      "찰총",
+      "총장",
+      "후보",
+      "권옹",
+      "무와",
+      "병행",
+      "뷰리",
+      "옹호",
+      "인권"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "이정현 검찰총장 후보자 “공소청, 인권옹호기관으로 거듭나야”",
+       "url": "https://www.donga.com/news/Society/article/all/20261231/135298483/1",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "[뷰리핑] 이 대통령, 검찰총장 후보에 이정현 지명",
+       "url": "https://www.hani.co.kr/arti/politics/politics_general/1294454.html",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "이정현 검찰총장 후보 청문 준비 돌입…직무대행 업무와 병행",
+       "url": "https://www.yna.co.kr/view/AKR20261231112700004",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -45750,6 +46532,50 @@
        "source": "Reuters",
        "title": "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients 'crazies'",
        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "케링과 구찌 CEO의 고객 비하·가격 발언 사과가 이어짐",
+     "note": "케링·구찌 CEO, 고객 비하·가격 발언 잇따라 사과",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "bab76d686978850c"
+     ],
+     "sig": [
+      "kering",
+      "ceo",
+      "cow",
+      "like",
+      "milked",
+      "saying",
+      "luca",
+      "meo",
+      "spender",
+      "client",
+      "gucci",
+      "apologise"
+     ],
+     "articles": [
+      {
+       "source": "경향신문",
+       "title": "구찌 CEO, 수천만원 쓰는 VIP에 “젖소 같다” 막말…명품업계 이상한 갑질은 왜 일어날까 [이윤정 기자의 소소월드]",
+       "url": "https://www.khan.co.kr/article/202612311026001/",
+       "lang": "ko"
+      },
+      {
+       "source": "SCMP",
+       "title": "Kering CEO apologises for saying Gucci’s biggest spenders were milked ‘like cows’",
+       "url": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
+       "url": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
        "lang": "en"
       }
      ]
@@ -45910,6 +46736,50 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "튀르키예가 S-400 반출을 마치고 F-35 복귀를 위한 제재 해제를 요구함",
+     "note": "튀르키예가 S-400을 반출하고 F-35 복귀를 위한 제재 해제를 요구",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "b849f0102918311e"
+     ],
+     "sig": [
+      "르키",
+      "키예",
+      "튀르",
+      "러시",
+      "expect",
+      "반출",
+      "시아",
+      "antia",
+      "batterie",
+      "dix",
+      "lifting",
+      "removal"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "[영상] \"러 S-400 국외반출 완료\" 튀르키예 F-35 도입 급물살 타나",
+       "url": "https://www.yna.co.kr/view/AKR20261231074700704",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "美 전투기 얻으려 러시아 미사일 반출한 튀르키예… 방산 협력 재개하나",
+       "url": "https://www.chosun.com/international/international_general/2026/12/31/MFRDCMRQMJSGMMLFG43DMZJQGE/",
+       "lang": "ko"
+      },
+      {
+       "source": "Reuters",
+       "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -46063,6 +46933,50 @@
        "source": "BBC",
        "title": "Brazilian player Diogenes missing after fatal boat accident",
        "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "line": "산투스 골키퍼가 보트 사고로 25세에 숨져 네이마르 등이 애도함",
+     "note": "",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "d7abb7526d0868e4"
+     ],
+     "sig": [
+      "accident",
+      "diogene",
+      "santo",
+      "bateau",
+      "gardien",
+      "accablant",
+      "boating",
+      "cit",
+      "co",
+      "da",
+      "di",
+      "gene"
+     ],
+     "articles": [
+      {
+       "source": "매일경제",
+       "title": "네이마르의 “힘내 친구” 메시지에도 끝내...브라질 산투스 골키퍼 디오제네스, 보트 사고로 25세에 요절",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92TUZVdTdSeFh2RnlUX3pSQ1pMemhmZEZRTUQwNGRFSjk2S2NPekFPNlhNMmtDSDFZNC1MRVA3N01fb0RPSlE?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "Fox News",
+       "title": "Santos goalkeeper Diogenes Vinicius da Silva among four lost in Brazil boating accident",
+       "url": "https://www.foxnews.com/outkick-sports/santos-goalkeeper-diogenes-vinicius-silva-among-four-lost-brazil-boating-accident",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Brazilian footballer Diogenes dies in speedboat accident",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
        "lang": "en"
       }
      ]
