@@ -22,7 +22,7 @@ import os
 import re
 import shutil
 import subprocess
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from .fsutil import read_json, write_atomic
@@ -162,6 +162,16 @@ def is_fatal(status: str) -> bool:
     return any(m.lower() in status.lower() for m in FATAL_MARKERS)
 
 
+def _kst_day(iso: str | None) -> str:
+    """기사 발행 시각(UTC ISO) → "2026-12-31(목) 07:00" 한국 시각 (S69 — 요약의 '언제'를 하루 어긋나지 않게)."""
+    try:
+        t = datetime.fromisoformat(iso)
+    except (ValueError, TypeError):
+        return ""
+    t = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).astimezone(timezone(timedelta(hours=9)))
+    return f"{t:%Y-%m-%d}({'월화수목금토일'[t.weekday()]}) {t:%H:%M}"
+
+
 def _data_block(rows: list[dict]) -> str:
     # S66: 기사 글의 "</data>" 가 칸막이를 닫지 못하게 < 를 \u003c 로 (JSON 으로는 같은 값)
     return "<data>\n" + json.dumps(rows, ensure_ascii=False, indent=0).replace("<", "\\u003c") + "\n</data>"
@@ -180,7 +190,9 @@ ANALYSIS_PROMPT = """각 이슈(id)마다 여러 매체 기사(본문 또는 요
 - 이름이 있는 꼭지·연재·형식 이름(Watch, Explainer, Analysis, Big Take, Takeaways, The Interview, Lexington, Charlemagne 등 로마자)은 옮기지 말고 원어 그대로 대괄호로 앞에: "Watch: Canada's Prime Minister on Trump" → "[Watch] 캐나다 총리가 말하는 트럼프와의 협상". 한자·가나로 된 연재 이름(天声人語)만 한글 소리로 ([천성인어])
 - 낱말을 반만 옮기지 않는다 (oligarch → 올리가르히, 'Big Take' 를 '빅테이크'로 쓰지 않음)
 - headline: 한국어 신문 제목 (25자 안팎, 기사 제목을 그대로 번역하지 말고 핵심을 담아)
-- summary: 무슨 일인지 3~5문장. 제목을 되풀이하지 말고 누가·무엇을·왜·숫자·다음 일정 등 제목에 없는 사실을 담는다
+- summary: 무슨 일인지 육하원칙에 맞춰 3~5문장. 첫 문장에 누가·언제·어디서·무엇을 했는지(무슨 일이 났는지), 이어서 어떻게(경과·방법·규모·숫자)와 왜(직접 이유)를 쓰고, 다음 일정이 있으면 끝에 쓴다. 한 문장에 몰지 말고 짧게 끊고, 곁가지 사실은 뺀다.
+  "누가:" 같은 이름표 없이 이어진 글로. 기사에 없는 요소는 짐작해 채우지 말고 뺀다("본문이 없다"·"확인되지 않는다"고 적지도 않는다).
+  언제는 기사 글에 나온 때만. "오늘·어제·화요일"은 기사 "시각"(기사가 나온 한국 시각)으로 따져 "15일"처럼 쓰고, 다른 달이면 "1월 6일"처럼 달도 쓴다. 기사가 나온 날을 일이 난 날로 쓰지 않는다 — 글에 때가 없으면 뺀다. 제목을 되풀이하지 말고 제목에 없는 사실을 담는다
 - background: 배경·지난 경과 1~2문장 (지난 경과가 있으면 그 흐름을 반영, 없으면 빈 문자열)
 - points: 쟁점이나 지켜볼 점 1~3개 (짧은 구)
 - stances: 매체가 둘 이상이고 관점·강조점이 실제로 다를 때만, 매체별로 [{{"source": 매체 이름, "view": 그 매체가 강조하는 점 한 문장}}]. 차이가 없으면 빈 배열
@@ -319,7 +331,7 @@ def analyze(items: list[dict], bodies: dict, cfg: Llm, cache: dict, guarded) -> 
                 stats["articles_with_body"] += first and body is not None
                 urls.append(a["url"])
                 arts.append({"번호": len(urls), "매체": a["source"], "성향": a.get("lean", ""), "국가": a.get("country", ""),
-                             "시각": a.get("published", ""), "제목": a["title"],
+                             "시각": _kst_day(a.get("published")), "제목": a["title"],
                              "본문": body[:ANALYSIS_BODY_CHARS] if body else f"(본문 없음) {a.get('lead', '')[:300]}"})
             stats["issues_with_body"] += first and any(bodies.get(a["url"]) for a in it["articles"])
             past = [{"날짜": t.get("date"), "제목": t.get("title"), "정리": t.get("summary") or ""}
@@ -808,7 +820,7 @@ KOREAN_PROMPT = """아래 기사마다 "필요"에 적힌 칸만 한국어로 �
 - 이름이 있는 꼭지·연재·형식 이름(Watch, Explainer, Analysis, Big Take, Takeaways, The Interview, Lexington, Charlemagne 등 로마자)은 옮기지 말고 원어 그대로 대괄호로 앞에: "Watch: Canada's Prime Minister on Trump" → "[Watch] 캐나다 총리가 말하는 트럼프와의 협상". 한자·가나로 된 연재 이름(天声人語)만 한글 소리로 ([천성인어])
 - 낱말을 반만 옮기지 않는다 (oligarch → 올리가르히, 'Big Take' 를 '빅테이크'로 쓰지 않음)
 - title: 원제목을 자연스러운 한국어 신문 제목으로
-- summary: 한국어 2~3문장 요약, 끝까지 완결된 문장으로 (리드가 중간에서 끊겼으면 있는 내용까지만 완결해서)
+- summary: 한국어 2~3문장 요약, 끝까지 완결된 문장으로 (리드가 중간에서 끊겼으면 있는 내용까지만 완결해서). 육하원칙에 맞춰 누가·언제·어디서·무엇을 먼저, 어떻게·왜를 이어서 — 이름표 없이 이어진 글로, 제목·리드에 없는 요소는 짐작해 채우지 말고 뺀다. 제목·리드에 나온 사람 이름과 숫자는 바꾸지 않는다("Trump signs"를 "미국이 서명"으로 쓰지 않음, tens of thousands = 수만). 언제는 날짜가 적혀 있을 때만 쓰고 "오늘·어제·화요일" 같은 말은 뺀다
 - deck: 신문 부제 한 줄(40자 이하). 제목을 되풀이하지 말고, 요약·정리에 이미 쓴 문장과 다른 핵심 사실·숫자·반응 하나. 근거가 없으면 빈 문자열
 출력 형식: {{"items": {{"<id>": {{"title": "", "summary": "", "deck": ""}}}}}}
 {data}"""
