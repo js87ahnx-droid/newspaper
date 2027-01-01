@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 236,
+ "seq": 237,
  "days": {
   "2026-11-23": "ai",
   "2026-11-24": "ai",
@@ -41,7 +41,8 @@
   "2026-12-29": "ai",
   "2026-12-30": "ai",
   "2026-12-31": "ai",
-  "2027-01-01": "ai"
+  "2027-01-01": "ai",
+  "2027-01-02": "ai"
  },
  "threads": [
   {
@@ -2258,6 +2259,57 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "김민석이 탄핵 의지를 재확인했고 소추단은 격려금 무관 주장을 반박함",
+     "note": "김민석, 신년인사회서 조희대 탄핵 의지 재확인",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "3a7f8f3f07e16bf3",
+      "65f1708acb83110a",
+      "bac154d8e1ff4d9b",
+      "e9f221501cd9ea49",
+      "6273cb24204ee70c",
+      "705ae0ab86eb9d38",
+      "e0cf49b00b74d983",
+      "e820968c538e4da8"
+     ],
+     "sig": [
+      "핵으",
+      "세울",
+      "탄핵",
+      "민석",
+      "헌정",
+      "김민",
+      "주주",
+      "바로",
+      "질서",
+      "민주",
+      "曺",
+      "조희"
+     ],
+     "articles": [
+      {
+       "source": "중앙일보",
+       "title": "김민석, 새해 첫날 “曺 탄핵으로 민주주의·헌정 질서 바로 세울 것”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41XzllemNRNThyUVA3NU5vNmhHY3JOU21vYWdnS0JMem8wMHEwRVEzRFRBN3N3Yy05NUNKWVRQaDlmaTRaSTVnaS04ZFRfdktfOTIyUGt3?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "金, 새해 첫날 \"曺탄핵으로 민주주의 세울 것\"…국민배당도 강조",
+       "url": "https://www.yna.co.kr/view/AKR20270101019700001",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "김민석 “조희대 대법원장 탄핵으로 헌정 질서 바로 세울 것”",
+       "url": "https://www.chosun.com/economy/economy_general/2027/01/01/GQ2TEMRQGAZGIYTGMM4DAMLDMU/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -2356,7 +2408,7 @@
   {
    "id": "t3",
    "name": "AI 커닝 시험 부정행위",
-   "topic": "incidents",
+   "topic": "society",
    "born": "2026-11-23",
    "events": [
     {
@@ -3371,6 +3423,50 @@
        "source": "연합뉴스",
        "title": "경찰, '세무사 수석' 여자친구 압수수색…부정행위 도운 혐의",
        "url": "https://www.yna.co.kr/view/AKR20261229076800004",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "경찰이 세무사 수석의 여자친구를 AI 부정행위 공범으로 수사함",
+     "note": "경찰, 세무사 수석의 여친을 AI 부정행위 공범으로 수사",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "5f6b1cc33c9cbe29"
+     ],
+     "sig": [
+      "세무",
+      "계정",
+      "빌려",
+      "여개",
+      "정행",
+      "가족",
+      "행위",
+      "부정",
+      "무냥",
+      "무사",
+      "수석",
+      "구글"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "‘AI 부정행위’ 세무사 수석, 여친·가족에게 구글·AI 계정 빌려",
+       "url": "https://www.chosun.com/national/national_general/2027/01/01/BYZDCUJ3HJGYNLMRIK4QCNRTEE/",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "[단독] ‘세무냥이’ 여친·가족, 구글·AI 계정 20여개 빌려줬다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tb2dtN0cxWlYwbFFZX25Bbnd2Zl9rX0VWTDM3STZLMXFsYXFRVnVGemstS1djMzl2QnBXeXBpUWZqaExIOHpmdEdpY3VYRmE3RV94X0Jn?oc=5",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "‘세무냥이’, 여친·가족에게 구글·AI 계정 20여개 빌려 시험 부정행위 활용",
+       "url": "https://www.khan.co.kr/article/202701011640001/",
        "lang": "ko"
       }
      ]
@@ -6603,7 +6699,7 @@
   {
    "id": "t7",
    "name": "FBI 범죄정보망 해킹",
-   "topic": "incidents",
+   "topic": "international",
    "born": "2026-11-23",
    "events": [
     {
@@ -7081,6 +7177,50 @@
        "title": "美 신규 실업수당 청구 57년 만에 최저…AI 해킹에 통계 왜곡 우려",
        "url": "https://www.chosun.com/international/international_general/2026/12/18/HFQTSMRTG42DENZTG5STOMZVGE/",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "버지니아도 사이버 비상사태를 선포해 AI 해킹 대응 주가 5곳으로 늘어남",
+     "note": "버지니아 비상사태 선포로 AI 해킹 대응 5개 주로 확대",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "b66215c4d51d8d77"
+     ],
+     "sig": [
+      "선포",
+      "상사",
+      "사태",
+      "비상",
+      "버지",
+      "지니",
+      "州",
+      "니아",
+      "이버",
+      "사이",
+      "fifth",
+      "virginia"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "美버지니아도 ‘사이버 비상사태’ 선포… 한달새 5개州로 늘어",
+       "url": "https://www.donga.com/news/Economy/article/all/20270101/135304302/2",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포",
+       "url": "https://www.yna.co.kr/view/AKR20270102003100071",
+       "lang": "ko"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+       "lang": "en"
       }
      ]
     }
@@ -9810,6 +9950,56 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "트럼프가 이란 공격은 임박하지 않았다고 했고 이란은 역내 회담을 추진함",
+     "note": "",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "dd7e7712e2122c12",
+      "265fd1bbaea4209c",
+      "297cd283b1dfd0b6",
+      "556d7b2d82dfc0cc",
+      "b65b789e1c5c5b30",
+      "d640df7ef8fe3d05",
+      "c3cb46d8662ff488"
+     ],
+     "sig": [
+      "결정",
+      "아직",
+      "폭격",
+      "이란",
+      "재개",
+      "고심",
+      "두에",
+      "격하",
+      "내려",
+      "벽두",
+      "대규",
+      "재공"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "트럼프, 새해 벽두에 이란 폭격하나… “아직 결정 안 해”",
+       "url": "https://www.chosun.com/international/us/2027/01/01/35DZHOJ5YZBOBAUJZNVLQOCT34/",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "트럼프, 이란 대규모 재공격 고심…“아직 결정 안 내려”",
+       "url": "https://www.donga.com/news/Inter/article/all/20270101/135301256/1",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "트럼프 “이란 폭격 재개 아직 결정 안 해”",
+       "url": "https://www.khan.co.kr/article/202701010843001/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -11757,6 +11947,50 @@
        "title": "Guerre en Ukraine : la trêve du Nouvel an a commencé",
        "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-treve-du-nouvel-an-a-commence-20261230",
        "lang": "fr"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "새해 휴전 중 위반 공방이 이어지며 민간인 6명이 숨졌다고 우크라이나가 밝힘",
+     "note": "새해 휴전 중 위반 공방 속 민간인 6명 사망",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "7c32fbeb01dcd5fe"
+     ],
+     "sig": [
+      "ceasefire",
+      "ukraine",
+      "russia",
+      "six",
+      "kill",
+      "violation",
+      "attack",
+      "russian",
+      "during",
+      "bookend",
+      "civilian",
+      "respite"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Russia kills six in violation of ceasefire, Ukraine says",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Politico",
+       "title": "Russia is breaking ceasefire, Ukraine says",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcWpGN1BoUzRXVHA3dkV6MVE4M1Nwa0lJU1hqY0RvRUFMck80YWYyYlJheGR2UmdRNTBCSVJJWjN1dVkyM0FTNjRxcHJBRDM2dmNBVTlxc3hvaEx4Y2NYRHlXeGFxd3l5R0ZqdEVrb2tZV0ZWZWV4NENkallOY1VPOVlPelczR2ZMQkE?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Ukraine reports six civilians killed during new year truce with Russia",
+       "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+       "lang": "en"
       }
      ]
     }
@@ -22892,6 +23126,51 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "새해 첫날 가자지구 공습으로 십수 명이 숨짐",
+     "note": "휴전 중인 가자에서 새해 첫날 공습으로 십수 명 사망",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "fc71100ca9c149c5",
+      "036fd9f618bce8e6"
+     ],
+     "sig": [
+      "gaza",
+      "israeli",
+      "kill",
+      "strike",
+      "official",
+      "palestinian",
+      "health",
+      "least",
+      "highest",
+      "took",
+      "eisenkot",
+      "office"
+     ],
+     "articles": [
+      {
+       "source": "New York Times",
+       "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+       "lang": "en"
+      },
+      {
+       "source": "AP",
+       "title": "Israeli strikes kill 14 Palestinians, and other Mideast news",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -26400,7 +26679,7 @@
   {
    "id": "t86",
    "name": "군 총격범 사형 집행 제동",
-   "topic": "incidents",
+   "topic": "international",
    "born": "2026-12-02",
    "events": [
     {
@@ -26654,6 +26933,50 @@
        "source": "Fox News",
        "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
        "url": "https://www.foxnews.com/politics/trump-declares-2009-fort-hood-shooting-act-terrorism-updates-death-toll-14",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "캘리포니아 대법원이 사형수 감형 요청을 거부함",
+     "note": "대법원이 사형수 약 380명 감형 권고 거부",
+     "n_sources": 9,
+     "front": false,
+     "ids": [
+      "3e04fdcea8da081f"
+     ],
+     "sig": [
+      "death",
+      "commute",
+      "court",
+      "california",
+      "newsom",
+      "reject",
+      "sentence",
+      "supreme",
+      "request",
+      "row",
+      "hundred",
+      "block"
+     ],
+     "articles": [
+      {
+       "source": "CNN",
+       "title": "California Supreme Court rejects Gov. Newsom’s request to commute hundreds of death penalty sentences",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lTjVjVTF4blZNcEZMTHdZVHBsWGw2eTZOcXlwckJLOExsWmlWeGE2czdjUUktRHFRRi1mWFMwTGw1UXFlNllFb2Z3S1dXZGx5MVFveEJCajdyYjZRdkFDZEwtUFEtRmdBdDVDb1FYN3VBaTFQbnZ3?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+       "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+       "lang": "en"
+      },
+      {
+       "source": "Politico",
+       "title": "California Supreme Court rejects Newsom commutation push",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWko3a2ItM0VVQUloRm9EcW9aSDVHb3ZDWkhKMDRhR091UVppUEEteDhaNWhjMG9Fcmk2djBoZHpyby12Q2ZqanZjYXhnZjAzOUVaWmMtZlptLUxfa0hpaXhqdWNSOHFjTFJtWmNxR25XZGl0U1VrMTFkZkNvWnBBTVRnZllRN2poTTlDa0NXS19FcEQyRlMzN1hPMExTQnl4T0oxTzlJQ2R1dw?oc=5",
        "lang": "en"
       }
      ]
@@ -29086,6 +29409,51 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "행안부가 학력 오기 노출을 사과했고 임명 부적절 여론이 높게 나옴",
+     "note": "행안부, 영문 프로필 오류는 수정 중 임시파일 노출이라며 사과",
+     "n_sources": 5,
+     "front": true,
+     "ids": [
+      "c16cd55dfef0afcb",
+      "4babe0423e2ac440"
+     ],
+     "sig": [
+      "안부",
+      "행안",
+      "철학",
+      "학과",
+      "준호",
+      "한준",
+      "노출",
+      "파일",
+      "울대",
+      "로필",
+      "수정",
+      "영문"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "한준호 장관이 ‘서울대 철학과 학사’?…행안부 “홈피에 前장관 이력 노출” 사과",
+       "url": "https://www.donga.com/news/Society/article/all/20270101/135303560/1",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "행안부, 한준호 영문 프로필 오류 해명…\"수정 중 파일 노출\"",
+       "url": "https://www.yna.co.kr/view/AKR20270101056900530",
+       "lang": "ko"
+      },
+      {
+       "source": "경향신문",
+       "title": "한준호 장관 학력, 이번엔 ‘서울대 철학과’?···행안부 “장관 프로필 수정 중 전임자 파일 노출” 해명",
+       "url": "https://www.khan.co.kr/article/202701011757001/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -31030,6 +31398,50 @@
        "lang": "fr"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "베이루트 헤즈볼라 지지 시위에서 군경 24명이 다침",
+     "note": "베이루트 헤즈볼라 지지 시위서 군경 24명 부상",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "1023c786996ee4cd"
+     ],
+     "sig": [
+      "lebanon",
+      "hezbollah",
+      "security",
+      "protest",
+      "personnel",
+      "wounded",
+      "supporter",
+      "eve",
+      "beirut",
+      "protester",
+      "disarmament",
+      "hurt"
+     ],
+     "articles": [
+      {
+       "source": "Bloomberg",
+       "title": "Hezbollah Supporters Attack Security Forces in Lebanon’s Capital",
+       "url": "https://www.bloomberg.com/news/articles/2027-01-01/hezbollah-supporters-attack-security-forces-in-lebanon-s-capital",
+       "lang": "en"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+       "lang": "en"
+      },
+      {
+       "source": "Reuters",
+       "title": "Lebanon says 24 security personnel were wounded in New Year's Eve protests",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -31725,6 +32137,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "젤딘 EPA청장이 유엔대사 대행을 맡게 됨",
+     "note": "젤딘 EPA청장, 유엔대사 대행 겸임",
+     "n_sources": 11,
+     "front": false,
+     "ids": [
+      "2be11c016d90d7d2",
+      "edb4d10bfd1b279a"
+     ],
+     "sig": [
+      "acting",
+      "zeldin",
+      "ambassador",
+      "epa",
+      "lee",
+      "un",
+      "tap",
+      "waltz",
+      "mike",
+      "name",
+      "chief",
+      "administrator"
+     ],
+     "articles": [
+      {
+       "source": "SCMP",
+       "title": "Trump taps EPA chief Zeldin as acting US ambassador to UN",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkN5NkM1R0Z5d25QZWxUY1R0MGVlM3BVeDMzaWN3Ri1ldTlKRkk3Zkd4ZzR5eFh0QXRqWVZsaHZRYmpoYW5GR2VTV0l2NXYxSWhBeHFwZURhU1pSUU5Lc2NSU3dLVFVDUWxRLV9nRDVWSFY4WlgtM2plN3pPNFhXU2YyZ2JLX0pIM0dzeWwtbzh6UVVEVFI1QlpGc2owR3cwN25UbzVmUTRNZDhGRk9QdUxPNXh5RVd0WUh0Q0dtbDFyZ2d4OWZZVXVSTUppMHBHSVHSAdIBQVVfeXFMTmh0LTZYdm1zZEtNc0RMOFhTUVZhc2szYS1nbWVBOFJqY1d6ZE9LTk00d0c2X1lfNEdJR052YmlYREdpTzdGNHFmT3ZOQXBsWERrdTlzcTBaN0JRTE5CZUNtY29pa0VwU3JlMHZaSV9BTnZSZHNmeWRXS3JoVGhPaWFpZTRaNTBSQXU2bU9rbDdrVWxBU2tscnRGM29iVEVzVl9Ld0xQV0I4X1BDeUh2OGszU24xcllCVmdHQXdIVlE1dnZWX1dCV3ZQNW5GR0xoeFR3?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "CNBC",
+       "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+       "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Trump Names EPA Chief Zeldin as Acting Ambassador to the UN",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-names-epa-chief-zeldin-as-acting-ambassador-to-the-un",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -32034,6 +32491,50 @@
        "source": "BBC",
        "title": "Al Jazeera network banned from operating in Pakistan",
        "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "발루치스탄 군 초소가 공격받아 군인 18명이 숨짐",
+     "note": "발루치스탄 초소 습격으로 군인 18명 숨져",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "044f82e0e239d779"
+     ],
+     "sig": [
+      "pakistan",
+      "province",
+      "초소",
+      "스탄",
+      "파키",
+      "soldier",
+      "무장",
+      "군인",
+      "키스",
+      "killed",
+      "공격",
+      "사망"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "파키스탄, 무장세력이 군 초소 드론 공격…군인 18명 사망",
+       "url": "https://www.donga.com/news/Inter/article/all/20270101/135304648/1",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "파키스탄 분리주의 무장단체, 치안초소 공격…군인 18명 사망",
+       "url": "https://www.yna.co.kr/view/AKR20270101055900084",
+       "lang": "ko"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+       "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
        "lang": "en"
       }
      ]
@@ -33245,6 +33746,50 @@
        "source": "경향신문",
        "title": "정부, LG 계열사 3곳 해킹 ‘중대사고’ 판단…민관조사단 구성, 본격 조사 착수",
        "url": "https://www.khan.co.kr/article/202612101928001/",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "볼보코리아가 해킹으로 고객정보가 유출됐는지 조사함",
+     "note": "볼보코리아, 해킹으로 고객정보 유출 가능성 조사",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "a4fde7e3f2781a26"
+     ],
+     "sig": [
+      "보코",
+      "볼보",
+      "코리",
+      "고객",
+      "유출",
+      "리아",
+      "러관",
+      "리시",
+      "정보",
+      "해킹",
+      "딜러",
+      "스템"
+     ],
+     "articles": [
+      {
+       "source": "조선일보",
+       "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
+       "url": "https://www.chosun.com/economy/industry-company/2027/01/01/GI4DQNRYME2TOZLBGI4GCNZUMQ/",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
+       "url": "https://www.yna.co.kr/view/AKR20270101064500003",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
+       "url": "https://www.hankyung.com/article/2027010153657",
        "lang": "ko"
       }
      ]
@@ -38174,6 +38719,51 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "트럼프 주도 계획위가 골프장 개조를 승인함",
+     "note": "",
+     "n_sources": 3,
+     "front": false,
+     "ids": [
+      "b9ffe9a3f6f59cf4",
+      "05f187e74bb579a8"
+     ],
+     "sig": [
+      "golf",
+      "arc",
+      "bal",
+      "greenlight",
+      "heated",
+      "luxe",
+      "obsession",
+      "overhaul",
+      "salle",
+      "terrain",
+      "travaux",
+      "triomphe"
+     ],
+     "articles": [
+      {
+       "source": "Politico",
+       "title": "Trump-led planning board greenlights the president’s golf course overhaul",
+       "url": "https://www.politico.com/news/2026/12/31/trump-led-planning-board-greenlights-the-presidents-golf-course-overhaul-01232081",
+       "lang": "en"
+      },
+      {
+       "source": "신화통신",
+       "title": "国会换届在即 美首都规划委员会赶批特朗普改建项目",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpM1BhQjVHbEUzYVFDeEdmT1prOXZRZ1I0SlE0TlpBeWNSbkxiME1XY0JrQVJ2WnUzUldWVFZNbkxNMlBJeTlGS1dZX3Q5QUNQQ1YzdTR0cDY1TUhPSjVicm96cXVBYURITDhrYWVod1BvNU85aVgw?oc=5",
+       "lang": "zh"
+      },
+      {
+       "source": "Le Figaro",
+       "title": "Salle de bal, arc de triomphe, terrain de golf de luxe… Washington abîmée par l’obsession des « grands travaux » de Donald Trump",
+       "url": "https://www.lefigaro.fr/international/salle-de-bal-arc-de-triomphe-terrain-de-golf-de-luxe-washington-abimee-par-l-obsession-des-grands-travaux-de-donald-trump-20270101",
+       "lang": "fr"
+      }
+     ]
     }
    ]
   },
@@ -39001,6 +39591,52 @@
        "title": "카슈미르 마을 덮친 대규모 눈사태…“최소 65명 사망”",
        "url": "https://www.donga.com/news/Inter/article/all/20261231/135300590/1",
        "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "카슈미르 눈사태 사망자가 늘었고 폭설과 악천후로 구조가 어려움",
+     "note": "카슈미르 눈사태 사망 72명, 실종 10명",
+     "n_sources": 7,
+     "front": false,
+     "ids": [
+      "c1d2021a7b8120b1",
+      "4c033353dea2983d",
+      "b33749f7b106ed1f"
+     ],
+     "sig": [
+      "avalanche",
+      "kashmir",
+      "village",
+      "burie",
+      "survivor",
+      "rescuer",
+      "search",
+      "least",
+      "dead",
+      "dozen",
+      "indian-administered",
+      "mourn"
+     ],
+     "articles": [
+      {
+       "source": "AP",
+       "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXYzLXhmREJvSWo5V3FneGZhZ01UcnR6eTM4OHp3V1JDS1Q0OEg2NVpHT1dicXoyOVduZGNnbmhzN2JseGg5NVkwUnNhcURfRk53a0FxS0lZY0dvQ1ZqR2pqdm1MTy1MT3FfZHZ3S01YdEZDREZERjNDXzdpZTA3dmlwWndIcDQ2T3lsMjhPM0ZPUFJhSGhOUWZ3RHVOcjFsV3g3Smhn?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Washington Post",
+       "title": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+       "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+       "lang": "en"
+      },
+      {
+       "source": "BBC",
+       "title": "At least 60 dead after avalanche buries Kashmir village",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+       "lang": "en"
       }
      ]
     }
@@ -40870,7 +41506,7 @@
   {
    "id": "t188",
    "name": "미국 중국차 판매금지법",
-   "topic": "industry",
+   "topic": "economy",
    "born": "2026-12-18",
    "events": [
     {
@@ -41005,6 +41641,51 @@
        "title": "Trump signs legislation to ban Chinese cars through at least 2042",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "중국이 미국의 중국차 금지법에 적절한 시점의 보복 조치를 예고함",
+     "note": "중국, 미 중국차 금지법에 '적시 보복' 예고",
+     "n_sources": 6,
+     "front": false,
+     "ids": [
+      "adbf92378146c9e8",
+      "2083ecc2a1361e50"
+     ],
+     "sig": [
+      "금지",
+      "국차",
+      "보복",
+      "지법",
+      "판매",
+      "법에",
+      "예고",
+      "중국",
+      "조치",
+      "발표",
+      "서명",
+      "적시"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"",
+       "url": "https://www.yna.co.kr/view/AKR20270101043900083",
+       "lang": "ko"
+      },
+      {
+       "source": "한국경제",
+       "title": "트럼프의 중국차 판매 금지법 서명에…中 \"매우 악질적\" 보복 예고",
+       "url": "https://www.hankyung.com/article/2027010150267",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "“적절한 시기에 보복 조치 발표”…中, 자국산 차 美 판매 금지법에 반발",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40VVRYQl9KaE1xUHprcmQxOVdMNlo4U29oa3NNeldoNk5lTFVQWnYxME12UUdvMTlyZldFeWJPUlFRZl9mQVE?oc=5",
+       "lang": "ko"
       }
      ]
     }
@@ -41470,59 +42151,6 @@
    ]
   },
   {
-   "id": "t191",
-   "name": "이스라엘 서안 정착촌 확대 승인",
-   "topic": "international",
-   "born": "2026-12-18",
-   "events": [
-    {
-     "date": "2026-12-18",
-     "line": "이스라엘이 정착촌 3천 가구를 승인한 뒤 극단 정착민 단속을 지시함",
-     "note": "",
-     "n_sources": 4,
-     "front": null,
-     "ids": [
-      "cbf5d548a48797bc",
-      "67fc432db5a99ed8"
-     ],
-     "sig": [
-      "israel",
-      "neuer",
-      "siedlungsbau",
-      "sst",
-      "westjordanland",
-      "一周",
-      "上台",
-      "仅",
-      "仅一",
-      "准扩",
-      "台仅",
-      "周"
-     ],
-     "articles": [
-      {
-       "source": "연합뉴스",
-       "title": "정권 바뀌어도 정착촌 확대는 그대로…이스라엘, 3천가구 승인",
-       "url": "https://www.yna.co.kr/view/AKR20261217191900079",
-       "lang": "ko"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-       "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-       "lang": "en"
-      },
-      {
-       "source": "Der Spiegel",
-       "title": "Israel: Neuer Premier Eisenkot lässt Siedlungsbau im Westjordanland zu",
-       "url": "https://www.spiegel.de/ausland/israel-neuer-premier-eisenkot-laesst-siedlungsbau-im-westjordanland-zu-a-50ac1a9a-c75f-4018-a126-5f7152e942cd",
-       "lang": "de"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "t192",
    "name": "여당 국민배당 추진",
    "topic": "politics",
@@ -41613,6 +42241,44 @@
        "source": "한국경제",
        "title": "조국, '국민 배당' 재차 비판…\"100만원 준다고 표 주겠나\"",
        "url": "https://www.hankyung.com/article/2026121903957",
+       "lang": "ko"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "국민배당에 반대하는 여론이 66%로 나옴",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "9e78176d4760a9e7"
+     ],
+     "sig": [
+      "민배",
+      "배당",
+      "與",
+      "국민",
+      "민심",
+      "이웨",
+      "심은",
+      "마이",
+      "니라",
+      "曺",
+      "웨이",
+      "해에"
+     ],
+     "articles": [
+      {
+       "source": "한국경제",
+       "title": "與의 국민배당…국민 66% 반대",
+       "url": "https://www.hankyung.com/article/2027010152561",
+       "lang": "ko"
+      },
+      {
+       "source": "매일경제",
+       "title": "민심은 아니라는데 … 與 새해에도 '국민배당·曺탄핵' 마이웨이",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YN1d5NXk0T3RmMjdQcEpCVnp0MW5wVWQ0dTFkUUJ4YVhPelhPaUFncEQ3S0Rfakk4MXl1WnFmVGQ3NmJ6MHpfNXdaUGJMN1lLVkRJc2Jn?oc=5",
        "lang": "ko"
       }
      ]
@@ -41840,59 +42506,6 @@
        "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も",
        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IYlF0bTM1SWNMNnotclkyV3FCWUNpaHBYUVZZbXFoRGtna0pUZDk1NzZvbzJTZXdNelI5Sm9YLTIwTmpWeWlISWNQU2hjQ3huYWlRYy1hTWo4QklWOVEyMk8wMFRZcmhLRktIbC1zYkNOQQ?oc=5",
        "lang": "ja"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "t194",
-   "name": "군 원로 성명 국방개혁 논란",
-   "topic": "politics",
-   "born": "2026-12-18",
-   "events": [
-    {
-     "date": "2026-12-18",
-     "line": "군 원로들이 사관학교 통폐합과 전작권 전환 중단을 촉구해 민주당이 반발함",
-     "note": "군 원로 143명 성명에 민주당 반발, 국방개혁 논란",
-     "n_sources": 6,
-     "front": null,
-     "ids": [
-      "e8f73708dbf686e3",
-      "229c826201eb66af"
-     ],
-     "sig": [
-      "원로",
-      "통폐",
-      "폐합",
-      "관학",
-      "전작",
-      "작권",
-      "학교",
-      "전환",
-      "사관",
-      "성명",
-      "중단",
-      "리한"
-     ],
-     "articles": [
-      {
-       "source": "중앙일보",
-       "title": "군 원로 142명 성명 “사관학교 통폐합·무리한 전작권 전환 중단하라”",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jVlRLbDVXOHlpMkhCY3NrbXVfTDZOaWxmSE1IVjZSRFkwX2VwaHVvbmpLRDRWeFJWc3FKRlNYcjhuVTBscEszSXRyVEtucUVpdHJqS1dB?oc=5",
-       "lang": "ko"
-      },
-      {
-       "source": "연합뉴스",
-       "title": "군 원로 142명 성명 \"사관학교 통폐합·무리한 전작권전환 중단\"",
-       "url": "https://www.yna.co.kr/view/AKR20261217096900504",
-       "lang": "ko"
-      },
-      {
-       "source": "동아일보",
-       "title": "군 원로 142명 “사관학교 통폐합 철회, 무리한 전작권 전환 중단해야”",
-       "url": "https://www.donga.com/news/Politics/article/all/20261217/135218659/1",
-       "lang": "ko"
       }
      ]
     }
@@ -43263,6 +43876,60 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "쿠바 드론 위협 공방 속 트럼프가 쿠바 연계 세력 조사를 지시하고 쿠바는 대화를 제안함",
+     "note": "미 정보당국, 쿠바 드론 개발에 중국 지원 평가했으나 임박한 위협은 언급 안 해",
+     "n_sources": 9,
+     "front": true,
+     "ids": [
+      "ad8dbd2a7f6545ef",
+      "97c509a4e75edfb1",
+      "b6abb7a9a9dcaf37",
+      "cbb8b0e001674893",
+      "cdf27bb85676c1f6",
+      "9f5e74735a78cf73",
+      "d5e10f1b0bd810c5",
+      "454b4813dbdd4c8b",
+      "55cd0921d6d999c6",
+      "590345ed689badb1",
+      "cf9fa036e067a562"
+     ],
+     "sig": [
+      "drone",
+      "intelligence",
+      "bombard",
+      "depending",
+      "fensif",
+      "nicaragua",
+      "당국",
+      "보당",
+      "system",
+      "의존",
+      "국에",
+      "드론"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "美정보당국 \"쿠바, 중국에 의존해 드론 개발…美군사행동 대비\"",
+       "url": "https://www.yna.co.kr/view/AKR20270102002100071",
+       "lang": "ko"
+      },
+      {
+       "source": "동아일보",
+       "title": "美정보당국 “쿠바, 드론 전력 강화…중국에 기술·부품 의존”",
+       "url": "https://www.donga.com/news/Inter/article/all/20270102/135304768/1",
+       "lang": "ko"
+      },
+      {
+       "source": "Fox News",
+       "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+       "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -43538,6 +44205,51 @@
        "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0hkSXVlNFYtRUtaVW1zQnFZb2FvZ0R1WGhJa0IxWkxQZGE3TVNnOGtZVjNvX3VNY200bUNfVG1EUExwb3EwSjZHR1VOeHNEaFFxVjlzbVJVQ2R6eHVJQmEyZDJxQXRYSmtmendreENrV3pTb2RDSVFmeXVJNWhZeU5hVHdEbGFmQ2xtY3Jja2xCZFFIM18yWVM4WDFVMXhOUFZjWGlFdTlTc0QwY0tPMVNTd0ZLSUkxMThqZ0pzWmZ1ekxvZ3c?oc=5",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "김정은이 미사일 공장을 시찰하고 요격 성공을 주장함",
+     "note": "北 김정은, 지대공미사일 요격 성공 주장",
+     "n_sources": 4,
+     "front": false,
+     "ids": [
+      "43a3aae515ce4906",
+      "e0e64fb43db55a2c"
+     ],
+     "sig": [
+      "도미",
+      "요격",
+      "탄도",
+      "사일",
+      "성공",
+      "미사",
+      "공미",
+      "공장",
+      "김정",
+      "정은",
+      "주장",
+      "대공"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "北, 지대공미사일 공장 공개…김정은 \"탄도미사일 요격 성공\"(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20270101024151504",
+       "lang": "ko"
+      },
+      {
+       "source": "한겨레",
+       "title": "군수공장 찾은 김정은 “탄도미사일 요격 성공…첨단 기술력 도달”",
+       "url": "https://www.hani.co.kr/arti/politics/politics_general/1294644.html",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "北, 새해 첫날 ‘탄도미사일 요격 성공’ 주장…방공 능력 과시",
+       "url": "https://www.chosun.com/politics/diplomacy-defense/2027/01/01/KG4LCINFHNF5PHZP2CANSKBDUQ/",
+       "lang": "ko"
       }
      ]
     }
@@ -45515,6 +46227,51 @@
        "lang": "ko"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "장동혁이 사퇴론을 일축하고 한동훈 복당 시 재징계를 시사함",
+     "note": "장동혁, 사퇴론 일축하고 한동훈 재징계 시사",
+     "n_sources": 5,
+     "front": false,
+     "ids": [
+      "901fa8dfe5388eb5",
+      "bb620175e7c6437f"
+     ],
+     "sig": [
+      "징계",
+      "동혁",
+      "장동",
+      "동훈",
+      "한동",
+      "대위",
+      "비대",
+      "반드",
+      "재징",
+      "드시",
+      "나가",
+      "가라"
+     ],
+     "articles": [
+      {
+       "source": "동아일보",
+       "title": "장동혁 “당 살만하니 나가라 하는것, 韓 복당해도 재징계”",
+       "url": "https://www.donga.com/news/Politics/article/all/20270101/135304503/2",
+       "lang": "ko"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
+       "url": "https://www.yna.co.kr/view/AKR20270101032700001",
+       "lang": "ko"
+      },
+      {
+       "source": "조선일보",
+       "title": "장동혁 “임기 반드시 채울 것”… 한동훈 재징계도 시사",
+       "url": "https://www.chosun.com/economy/economy_general/2027/01/01/MEZWIZRUMJSWEOBSMY3WEZBVMQ/",
+       "lang": "ko"
+      }
+     ]
     }
    ]
   },
@@ -46015,6 +46772,44 @@
        "lang": "en"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "앤트로픽이 개인정보 사고를 사과하고 감사에 착수함",
+     "note": "앤트로픽, 개인정보 사고 사과하고 감사 착수",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "f8ebe6eb58dd9ff8"
+     ],
+     "sig": [
+      "anthropic",
+      "data",
+      "audit",
+      "claude",
+      "location",
+      "privacy",
+      "sharing",
+      "vendor",
+      "apologize",
+      "chat",
+      "practice",
+      "incident"
+     ],
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+       "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+       "lang": "en"
+      }
+     ]
     }
    ]
   },
@@ -46480,6 +47275,44 @@
        "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
        "lang": "en"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "line": "메타 AI 수장이 불법 녹음이라 주장해 비판이 나옴",
+     "note": "",
+     "n_sources": 2,
+     "front": false,
+     "ids": [
+      "8783fd3f6aeac347"
+     ],
+     "sig": [
+      "녹음",
+      "메타",
+      "비판",
+      "불법",
+      "수장",
+      "인간",
+      "주장",
+      "장에",
+      "남불",
+      "내로",
+      "로남",
+      "멍청"
+     ],
+     "articles": [
+      {
+       "source": "연합뉴스",
+       "title": "'인간 비하' 논란 메타 AI수장 \"불법녹음\" 주장에 내로남불 비판",
+       "url": "https://www.yna.co.kr/view/AKR20270101026100091",
+       "lang": "ko"
+      },
+      {
+       "source": "중앙일보",
+       "title": "“인간은 멍청” 메타 AI 수장, 불법 녹음 주장에 비판 쏟아졌다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tZjJVaHY3RnZkdEFQTjR5bDdaVFgtVVNKTS0zMzQtVXpzQm5uTE9ZUFVaRkVFM0NaeEgxaEM0Q3RHM3BhVXk1NUZoWHNlSkZSY3NWblN3?oc=5",
+       "lang": "ko"
       }
      ]
     }
@@ -46977,6 +47810,61 @@
        "source": "Al Jazeera",
        "title": "Brazilian footballer Diogenes dies in speedboat accident",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t237",
+   "name": "미국 캐나다 자동차 관세 인상",
+   "topic": "economy",
+   "born": "2027-01-02",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "line": "미국이 캐나다산 차·부품 관세를 35%로 올리고 캐나다는 보복을 예고함",
+     "note": "미국이 캐나다산 차·부품 관세를 35%로 올리고 캐나다는 보복을 예고했다",
+     "n_sources": 12,
+     "front": true,
+     "ids": [
+      "ed667064be0c1aa9",
+      "921c038b8a64dece",
+      "ff7a12bceca2da3c",
+      "f02831c07f853799"
+     ],
+     "sig": [
+      "tariff",
+      "auto",
+      "canadian",
+      "raise",
+      "canada",
+      "trade",
+      "part",
+      "car",
+      "battered",
+      "war",
+      "percent",
+      "escalation"
+     ],
+     "articles": [
+      {
+       "source": "SCMP",
+       "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
+       "lang": "en"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+       "lang": "en"
+      },
+      {
+       "source": "New York Times",
+       "title": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
+       "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
        "lang": "en"
       }
      ]
